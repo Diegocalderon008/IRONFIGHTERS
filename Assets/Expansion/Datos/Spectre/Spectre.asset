@@ -1,0 +1,212 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d51a50627a2939cccea9567cd864b82, type: 3}
+  m_Name: Spectre
+  m_EditorClassIdentifier:
+  id: spectre
+  nombre: Spectre
+  origen: 'Dron de vigilancia nocturna · serie S-0, 1995'
+  descripcion: 'Dron de vigilancia convertido en luchador. Armadura negra mate, placas estilizadas y emisores violeta que proyectan copias holográficas de sí mismo.'
+  estilo: 'Evasión y contraataque. Movimientos imprevisibles, esquivas larguísimas y contras que pegan mucho más fuerte. Poco alcance y poca resistencia: vive de no recibir.'
+  colorAcento: {r: 0.62, g: 0.28, b: 1, a: 1}
+  prefab: {fileID: 1709254077376921, guid: 2ed445bab7acc443fe03ca24681db209, type: 3}
+  potencia: 3
+  velocidad: 5
+  alcanceUI: 2
+  resistencia: 2
+  vida: 94
+  energiaMax: 110
+  regeneracionEnergia: 13
+  radioCuerpo: 0.47
+  altura: 2.2
+  empujeRecibido: 1.15
+  vulnerabilidadBorde: 1.35
+  velocidadAvance: 2.6
+  velocidadRetroceso: 2.2
+  velocidadLateral: 2.5
+  aceleracion: 12
+  frenado: 15
+  giroGradosSeg: 420
+  anguloGiro: 80
+  zancadaCiclo: 1.4
+  derivaMaximaPie: 0.3
+  duracionPasoCorrectivo: 0.16
+  alturaPaso: 0.06
+  frecuenciaTorso: 3.4
+  amortiguacionTorso: 0.65
+  limiteCintura: 80
+  ligero: {fileID: 11400000, guid: 20c64fef24a7b8e0eeb67a1201064e12, type: 2}
+  pesado: {fileID: 11400000, guid: 768be35d5441ff205982b76aa4bd4fc1, type: 2}
+  patada: {fileID: 11400000, guid: 6848752e2f763efd9d9ecb7f9bfb9bc5, type: 2}
+  tecnica: {fileID: 11400000, guid: 02929f4b573c43ba1c84a934ee159400, type: 2}
+  esquivaIzq: {fileID: 11400000, guid: b7ff08b8025621aa4b58ce96f6d0f508, type: 2}
+  esquivaDer: {fileID: 11400000, guid: b7ff08b8025621aa4b58ce96f6d0f508, type: 2}
+  esquivaAtras: {fileID: 11400000, guid: de09794107d770910bde661eeeccdcb6, type: 2}
+  costeEsquiva: 8
+  super: {fileID: 11400000, guid: 3bb6445a321929f6475c0eee7922e16f, type: 2}
+  superMax: 100
+  superPorGolpeLigero: 7
+  superPorGolpePesado: 11
+  superPorGolpeRecibido: 5
+  superPorBloqueado: 3
+  superPorBloquear: 5
+  superPorEsquiva: 8
+  superPorContra: 6
+  cancelSuperVentana: 0.25
+  ventanaContra: 0.8
+  multiplicadorContra: 1.45
+  clips:
+  - {fileID: 7400000, guid: 012f6c81353b14402faf11da5e6db9d5, type: 2}
+  - {fileID: 7400000, guid: 034b06c67ccea829099dc54797adc066, type: 2}
+  - {fileID: 7400000, guid: 05ef81b7faafa37e03d1537d351c46c9, type: 2}
+  - {fileID: 7400000, guid: 061d4f2de7caca31fce6312a60d3525a, type: 2}
+  - {fileID: 7400000, guid: 065dd737577afd87bc875c6a4b85d4bf, type: 2}
+  - {fileID: 7400000, guid: 194170f07a1998f5734de248d12cd210, type: 2}
+  - {fileID: 7400000, guid: 1c108452fe92e775d13ce339867f8234, type: 2}
+  - {fileID: 7400000, guid: 29645ee369b7f19bfe742f4c3d421bab, type: 2}
+  - {fileID: 7400000, guid: 2d2911465a595da2e12ffcf326887080, type: 2}
+  - {fileID: 7400000, guid: 32dd10a0f1558b7868b20a16f2d26c48, type: 2}
+  - {fileID: 7400000, guid: 33c795a50a1d58b1f726285979a9ee58, type: 2}
+  - {fileID: 7400000, guid: 3a748dc1425e9b66fe92c788274c4b70, type: 2}
+  - {fileID: 7400000, guid: 3d0012785b726cbe28253271b4544f98, type: 2}
+  - {fileID: 7400000, guid: 482881204a116902995d067122bf0348, type: 2}
+  - {fileID: 7400000, guid: 4ee5d10ae848cc8ed95bbde30b1f98c0, type: 2}
+  - {fileID: 7400000, guid: 4fb1b719b1edaec5cadcc95f18757a98, type: 2}
+  - {fileID: 7400000, guid: 5b88f703a45e85812da75480f9ad26fb, type: 2}
+  - {fileID: 7400000, guid: 5faec2bc91a4b24df490e0573ac72161, type: 2}
+  - {fileID: 7400000, guid: 67321470ebad1540354020494f84e412, type: 2}
+  - {fileID: 7400000, guid: 688bfdae8b6196c5ac9c91088a72809f, type: 2}
+  - {fileID: 7400000, guid: 6fe8d585c64191cc283aa6f90b45c83c, type: 2}
+  - {fileID: 7400000, guid: 73dd9d1bd765ec2e26d1385157c5b6a1, type: 2}
+  - {fileID: 7400000, guid: 773f775a7277f6b42957db5489b14d62, type: 2}
+  - {fileID: 7400000, guid: 7d3726ef0fa4ccb063ab591ee7edccba, type: 2}
+  - {fileID: 7400000, guid: 8036808a8cf8766130d11b620fcd4e03, type: 2}
+  - {fileID: 7400000, guid: 8731f489317450c75fcbf99026813185, type: 2}
+  - {fileID: 7400000, guid: 8dbe07eb78810ac5608369d6f3c88a49, type: 2}
+  - {fileID: 7400000, guid: 8f9a7e49623156055551d854f94f12c4, type: 2}
+  - {fileID: 7400000, guid: 9a3cdef9332dc2384e79a3e53770320b, type: 2}
+  - {fileID: 7400000, guid: a04f58f5d80098964f29f613869229b2, type: 2}
+  - {fileID: 7400000, guid: a20f9c01e59c6fb152d9f27eaa6a9f5f, type: 2}
+  - {fileID: 7400000, guid: a6ed1941525a9ec85ca79750120ca9ca, type: 2}
+  - {fileID: 7400000, guid: a752850cef810ba3be80144ebe3b98ed, type: 2}
+  - {fileID: 7400000, guid: abd996eca08282429e812f1f1ed820d7, type: 2}
+  - {fileID: 7400000, guid: b1fa9b1f46e228f8946d8ec8a1ac8780, type: 2}
+  - {fileID: 7400000, guid: ba3447baa2adea9289a57adae628931f, type: 2}
+  - {fileID: 7400000, guid: c7761a3f808a9f013c4ce2796dc741b8, type: 2}
+  - {fileID: 7400000, guid: c82c2fc1c824f1e848fee2e25303ff88, type: 2}
+  - {fileID: 7400000, guid: c96e30e12b3f0c57643273880cf5d0f2, type: 2}
+  - {fileID: 7400000, guid: cedb9d4c70d8a5f47f83e2ae117d223e, type: 2}
+  - {fileID: 7400000, guid: d09e3bc31def1294ed82df2d1a388fb3, type: 2}
+  - {fileID: 7400000, guid: d55b2f1946257f498c30ee045bf699ef, type: 2}
+  - {fileID: 7400000, guid: df95ce40354c505ada00dd81e94c539a, type: 2}
+  - {fileID: 7400000, guid: e01cd6ca0c746a381f5937248c3087a6, type: 2}
+  - {fileID: 7400000, guid: e392b0cc570061cea10b2c59f429c414, type: 2}
+  - {fileID: 7400000, guid: e89a02503d4490ad25c1a77deb565489, type: 2}
+  - {fileID: 7400000, guid: ed85967f5cf5a63d1ede356f46e036e2, type: 2}
+  - {fileID: 7400000, guid: ee2af5a1aa6585d386e69d31564c0bd6, type: 2}
+  - {fileID: 7400000, guid: f73c0cd88cbdb4217949aff607ccbd23, type: 2}
+  - {fileID: 7400000, guid: fdf79a087a0307ad99767d68f6d4c433, type: 2}
+  - {fileID: 7400000, guid: feb054c489923b8ccfea6ffe3d79f6e5, type: 2}
+  mezclaDefecto: 0.1
+  transiciones:
+  - desde: '*'
+    hacia: BloqueoImpacto
+    segundos: 0.03
+  - desde: '*'
+    hacia: Bloqueo
+    segundos: 0.06
+  - desde: Levantada
+    hacia: '*'
+    segundos: 0.18
+  - desde: LevantadaEspalda
+    hacia: '*'
+    segundos: 0.18
+  - desde: Intro
+    hacia: '*'
+    segundos: 0.25
+  - desde: Victoria
+    hacia: '*'
+    segundos: 0.3
+  zonas:
+  - hueso: Torso
+    desde: {x: 0, y: 0.08, z: 0}
+    hasta: {x: 0, y: 0.36, z: 0.01}
+    radio: 0.21
+    pieza: Pecho
+    rol: 0
+  - hueso: Pelvis
+    desde: {x: -0.1, y: -0.02, z: 0}
+    hasta: {x: 0.1, y: -0.02, z: 0}
+    radio: 0.17
+    pieza: Cadera
+    rol: 0
+  - hueso: Cintura
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: 0.12, z: 0}
+    radio: 0.13
+    pieza: Cintura
+    rol: 0
+  - hueso: Cabeza
+    desde: {x: 0, y: 0.06, z: -0.08}
+    hasta: {x: 0, y: 0.06, z: 0.14}
+    radio: 0.12
+    pieza: Cabeza
+    rol: 0
+  - hueso: Brazo.L
+    desde: {x: 0, y: 0, z: 0}
+    hasta: {x: 0, y: -0.32, z: 0}
+    radio: 0.09
+    pieza: PlacaBrazoL
+    rol: 1
+  - hueso: Antebrazo.L
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.1
+    pieza: PlacaAntebrazoL
+    rol: 1
+  - hueso: Muslo.L
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.44, z: 0}
+    radio: 0.11
+    pieza: PlacaMuslos
+    rol: 2
+  - hueso: Pierna.L
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.46, z: 0}
+    radio: 0.1
+    pieza: PlacaEspinillas
+    rol: 2
+  - hueso: Brazo.R
+    desde: {x: 0, y: 0, z: 0}
+    hasta: {x: 0, y: -0.32, z: 0}
+    radio: 0.09
+    pieza: PlacaBrazoR
+    rol: 1
+  - hueso: Antebrazo.R
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.1
+    pieza: PlacaAntebrazoR
+    rol: 1
+  - hueso: Muslo.R
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.44, z: 0}
+    radio: 0.11
+    pieza: PlacaMuslos
+    rol: 2
+  - hueso: Pierna.R
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.46, z: 0}
+    radio: 0.1
+    pieza: PlacaEspinillas
+    rol: 2
+  prefijoSonido: Spectre

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c7cde5e7b833ec14d114ad85d941800, type: 3}
+  m_Name: Catalogo
+  m_EditorClassIdentifier:
+  robots:
+  - {fileID: 11400000, guid: e6f6ca151e3982246930853882fcf54b, type: 2}
+  - {fileID: 11400000, guid: 1121cf7e75e187d48bba7512cc9f1be5, type: 2}
+  - {fileID: 11400000, guid: d42ed95918c775812f535f9d3635c4a0, type: 2}
+  - {fileID: 11400000, guid: 8fab9b430602fd652e101c01eb529eef, type: 2}
+  - {fileID: 11400000, guid: 9978ab358ba35663ca4091b6649a6103, type: 2}
+  - {fileID: 11400000, guid: 532a61c9ec21dac7cef48476e905d525, type: 2}
+  - {fileID: 11400000, guid: 75505947ffddf86f9fdf7f3e3427c9cd, type: 2}
+  - {fileID: 11400000, guid: 91d11872e30dd66fdea164a8e6326904, type: 2}
+  arenas:
+  - id: astillero
+    nombre: Dique seco
+    escena: Astillero
+    descripcion: Astillero de noche. Luz de sodio a un lado, focos fríos al otro, charcos en los bordes y una grúa que no para.
+    vista: {fileID: 2800000, guid: ef066634ad31235408a4165fd8898fbb, type: 3}
+  - id: taller
+    nombre: Taller de prensas
+    escena: TallerPrensas
+    descripcion: Nave cerrada entre prensas hidráulicas. Columnas cerca del borde y el golpe sordo de las matrices.
+    vista: {fileID: 2800000, guid: d5c1139a8dba11a4aa7b52a4daa862ef, type: 3}
+  - id: estacion
+    nombre: Estación de carga
+    escena: EstacionCarga
+    descripcion: Andén de mercancías bajo la lluvia. Vagones a un lado, catenaria encima y trenes que pasan.
+    vista: {fileID: 2800000, guid: 029634222451e3e4db200220e379fe57, type: 3}
+  escenaMenu: Menu

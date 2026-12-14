@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03fe2323046f4247117b58251fb217fd, type: 3}
+  m_Name: Volt_Tormenta
+  m_EditorClassIdentifier:
+  id: volt_tormenta
+  nombre: Tormenta relámpago
+  funcion: 'Arranque del súper: carrera relámpago.'
+  entrada: 5
+  tipo: 3
+  altura: 1
+  clip: Tormenta_Inicio
+  clipFallo: Tormenta_Fallo
+  clipBloqueado: Tormenta_Fallo
+  mezclaEntrada: 0.05
+  inicioEnlace: 0
+  anticipacion: 0.22
+  activo: 0.2
+  recuperacion: 0.3
+  recuperacionExtraFallo: 0.14
+  recuperacionExtraBloqueo: 0
+  hueso: Mano.R
+  offsetHueso: {x: 0, y: -0.08, z: 0.01}
+  radio: 0.16
+  alcance: 3.93
+  alcances:
+  - rival: remache
+    alcance: 4.03
+  - rival: vertice
+    alcance: 3.93
+  - rival: titan
+    alcance: 4.03
+  - rival: volt
+    alcance: 3.93
+  - rival: pyrax
+    alcance: 4.03
+  - rival: frost
+    alcance: 3.93
+  - rival: spectre
+    alcance: 3.93
+  - rival: gravitas
+    alcance: 4.03
+  avance: 0
+  avanceFallo: 0
+  seguimiento: 240
+  seguimientoHasta: 0.65
+  danio: 4
+  danioBloqueo: 1
+  aturdimiento: 0.5
+  aturdimientoBloqueo: 0.14
+  empuje: 0.4
+  empujeBloqueo: 0.1
+  costeEnergia: 0
+  desgasteGuardia: 5
+  pesado: 0
+  derriba: 0
+  derribaEnContra: 0
+  imparable: 0
+  armadura: 0
+  barridoLateral: 0
+  desplazamiento: {x: 0.5, y: 2.4}
+  rodear: 0
+  invulnerableDesde: 0.2
+  invulnerableHasta: 0.34
+  enlaces: []
+  cancelEsquivaDesde: -1
+  sonidoCarga: 
+  sonidoBarrido: 
+  clipAnticipacion: 0.22
+  clipActivo: 0.2

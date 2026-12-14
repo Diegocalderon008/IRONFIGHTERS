@@ -1,0 +1,272 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 923a2c3907bfd5f4cf6fc2ab316bf8aa, type: 3}
+  m_Name: Super_Singularidad
+  m_EditorClassIdentifier:
+  id: gravitas_singularidad
+  nombre: Singularidad
+  descripcion: 'Junta las manos, crea una esfera de masa concentrada y la lanza. Si atrapa al rival, lo arrastra hasta él y lo mantiene flotando y girando dentro de la esfera mientras la comprime tres veces; después abre los brazos y libera toda la energía de golpe (32 de daño).'
+  resumen: 'Atrapa al rival en una esfera, lo comprime tres veces y libera la energía de golpe.'
+  golpe: {fileID: 11400000, guid: 40ec2ccac8cbdac5cc00b0ee0d7ac8d2, type: 2}
+  sonidosArranque:
+  - t: 0
+    nombre: Gravitas_SuperActiva
+    quien: atacante
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 0.2
+    nombre: Gravitas_SuperCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.25
+    intensidad: 0
+  efectosArranque:
+  - t: 0.15
+    nombre: GravitasCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.3
+    intensidad: 0
+  - t: 0.45
+    nombre: GravitasProyectil
+    quien: atacante
+    hueso: Mano.R
+    duracion: 0.14
+    intensidad: 0
+  sonidosFallo:
+  - t: 0
+    nombre: Gravitas_SuperFallo
+    quien: atacante
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  efectosFallo:
+  - t: 0
+    nombre: GravitasPulso
+    quien: atacante
+    hueso: Mano.R
+    duracion: 0
+    intensidad: 0
+  sonidosBloqueo: []
+  duracion: 2.5
+  distanciaInicial: 2.1
+  clipAtacante: Singularidad_Secuencia
+  clipVictima: Recibe_Singularidad
+  clipRecuperacion:
+  impactos:
+  - t: 0
+    danio: 4
+    huesoAtacante: Mano.R
+    huesoVictima: Torso
+    direccion: {x: 0, y: 0, z: 1}
+    pausa: 3
+    remate: 0
+    sonido: Gravitas_SuperPulso
+    sacudida: 0.4
+  - t: 0.8
+    danio: 4
+    huesoAtacante: Mano.L
+    huesoVictima: Torso
+    direccion: {x: 0, y: 1, z: 0}
+    pausa: 2
+    remate: 0
+    sonido: Gravitas_SuperPulso
+    sacudida: 0.3
+  - t: 1.1
+    danio: 4
+    huesoAtacante: Mano.R
+    huesoVictima: Torso
+    direccion: {x: 0, y: 1, z: 0}
+    pausa: 2
+    remate: 0
+    sonido: Gravitas_SuperPulso
+    sacudida: 0.3
+  - t: 1.4
+    danio: 4
+    huesoAtacante: Mano.L
+    huesoVictima: Torso
+    direccion: {x: 0, y: 1, z: 0}
+    pausa: 2
+    remate: 0
+    sonido: Gravitas_SuperPulso
+    sacudida: 0.35
+  - t: 1.85
+    danio: 16
+    huesoAtacante: Mano.R
+    huesoVictima: Torso
+    direccion: {x: 0, y: 0.299983, z: 0.953945}
+    pausa: 8
+    remate: 1
+    sonido: Super_Explosion_Gravitas
+    sacudida: 1
+  pistaAtacante:
+  - t: 0
+    pos: {x: 0, y: 0, z: 0}
+    yaw: 0
+    suave: 0
+  - t: 1.8
+    pos: {x: 0, y: 0, z: 0}
+    yaw: 0
+    suave: 0
+  - t: 1.88
+    pos: {x: 0, y: 0, z: 0.12}
+    yaw: 0
+    suave: 1
+  - t: 2.5
+    pos: {x: 0, y: 0, z: 0.12}
+    yaw: 0
+    suave: 0
+  pistaVictima:
+  - t: 0
+    pos: {x: 0, y: 0, z: 2.1}
+    yaw: 180
+    suave: 0
+  - t: 0.5
+    pos: {x: 0, y: 0.5, z: 1.5}
+    yaw: 180
+    suave: 1
+  - t: 0.8
+    pos: {x: 0, y: 0.58, z: 1.48}
+    yaw: 250
+    suave: 1
+  - t: 1.05
+    pos: {x: 0, y: 0.62, z: 1.48}
+    yaw: 320
+    suave: 1
+  - t: 1.3
+    pos: {x: 0, y: 0.6, z: 1.48}
+    yaw: 30
+    suave: 1
+  - t: 1.55
+    pos: {x: 0, y: 0.62, z: 1.48}
+    yaw: 100
+    suave: 1
+  - t: 1.78
+    pos: {x: 0, y: 0.6, z: 1.46}
+    yaw: 180
+    suave: 1
+  - t: 1.85
+    pos: {x: 0, y: 0.6, z: 1.46}
+    yaw: 180
+    suave: 0
+  - t: 2.1
+    pos: {x: 0, y: 1, z: 2.9}
+    yaw: 180
+    suave: 1
+  - t: 2.34
+    pos: {x: 0, y: 0, z: 3.75}
+    yaw: 180
+    suave: 0
+  - t: 2.5
+    pos: {x: 0, y: 0, z: 3.85}
+    yaw: 180
+    suave: 1
+  planos:
+  - t: 0
+    posicion: {x: 4.3, y: 1, z: 0.9}
+    mira: {x: 0, y: 1.4, z: 1.4}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 0.45
+    posicion: {x: 0.9, y: 0.8, z: -2.2}
+    mira: {x: 0, y: 1.8, z: 1.5}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 1.2
+    posicion: {x: 2.6, y: 1.6, z: 3.6}
+    mira: {x: 0, y: 1.75, z: 1.4}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: -0.8, y: 0, z: 0}
+  - t: 1.8
+    posicion: {x: 5, y: 1.3, z: 1.8}
+    mira: {x: 0, y: 1.5, z: 2.4}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0.35}
+  sonidos:
+  - t: 0
+    nombre: Gravitas_SuperEsfera
+    quien: victima
+    hueso: Torso
+    duracion: 1.8
+    intensidad: 0
+  - t: 1.6
+    nombre: Gravitas_SuperCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.25
+    intensidad: 0
+  - t: 1.85
+    nombre: Super_Explosion_Gravitas
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 2.34
+    nombre: Caida_Super
+    quien: victima
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  efectos:
+  - t: 0
+    nombre: GravitasEsfera
+    quien: victima
+    hueso: Torso
+    duracion: 1.85
+    intensidad: 0
+  - t: 0.8
+    nombre: GravitasPulso
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 1.1
+    nombre: GravitasPulso
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 1.4
+    nombre: GravitasPulso
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 1.6
+    nombre: GravitasCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.25
+    intensidad: 0
+  - t: 1.85
+    nombre: GravitasLiberacion
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 1.2
+  - t: 2.34
+    nombre: PolvoCaida
+    quien: victima
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  victimaDerribada: 1
+  vueltaCamara: 0.35

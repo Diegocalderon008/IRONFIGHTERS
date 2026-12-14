@@ -1,0 +1,24 @@
+1. Comprobar el render integrado
+   Abrir la escena Menu y pulsar Play: debe verse el hangar con los robots. Si algún material sale rosa o la consola muestra errores de shader, enviar la captura.
+
+2. Volver a HDRP (opcional)
+   Restaurar ProjectSettings/GraphicsSettings.asset y QualitySettings.asset desde la copia previa al QA. Después, en Unity 6000.0.5f1, Package Manager: instalar High Definition RP 17.0.x e Input System 1.14.2. Borrar de Assets/Plugins las DLL Unity.RenderPipelines.*, Unity.InputSystem*, Unity.VisualEffectGraph.Runtime, Unity.Burst*, Unity.Collections*, Unity.Mathematics, Unity.TextMeshPro y UnityEngine.UI (los paquetes las aportan). Reasignar los materiales de Assets/Shader a los shaders HDRP reales (HDRP/Lit, HDRP/LayeredLit, HDRP/Unlit) y borrar los dummy. Asignar el HDRP Asset en Project Settings > Graphics.
+
+3. Compilar
+   Comprobar la consola: 0 errores. Aviso esperado: BuildColumn sin usar.
+
+4. Generar el .exe
+   File > Build Profiles > Windows > Build.
+
+5. Pruebas originales
+   IronFighters.exe -qa  → Resultados/qa_resultados.txt. Todas deben seguir en [OK].
+
+6. Pruebas de la expansión
+   IronFighters.exe -qa -qaexpansion  → catálogo, clips, espejo del súper de cada robot nuevo y combate contra Remache y Vértice (4 golpes, combo, súper, recuperación).
+
+7. Rendimiento
+   IronFighters.exe -perf -robot1 titan -robot2 gravitas (el par más pesado) y -perf sin argumentos (referencia original). Comparar FPS medio, percentil 1 % y memoria del informe que genera.
+
+8. Manual
+   Selección con ratón, teclado y dos mandos; resoluciones 1280×720, 1920×1080, 2560×1080 y 1920×1200; IA en dificultad alta con cada robot nuevo.
+

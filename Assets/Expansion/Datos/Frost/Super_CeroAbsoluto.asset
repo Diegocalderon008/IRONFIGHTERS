@@ -1,0 +1,255 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 923a2c3907bfd5f4cf6fc2ab316bf8aa, type: 3}
+  m_Name: Super_CeroAbsoluto
+  m_EditorClassIdentifier:
+  id: frost_cero
+  nombre: Cero absoluto
+  descripcion: 'Golpe de palma con el núcleo a temperatura criogénica. Si entra, el rival queda congelado dentro de un bloque de escarcha; Frost lo rodea, golpea dos veces por los costados agrietando el hielo y lo revienta con una doble palma que lo lanza entre esquirlas (32 de daño).'
+  resumen: 'Congela al rival, lo agrieta por los dos costados y revienta el hielo con una doble palma.'
+  golpe: {fileID: 11400000, guid: 9be357ab7d09520d94b89f57e618642a, type: 2}
+  sonidosArranque:
+  - t: 0
+    nombre: Frost_SuperActiva
+    quien: atacante
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 0.12
+    nombre: Frost_SuperCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.2
+    intensidad: 0
+  efectosArranque:
+  - t: 0.05
+    nombre: FrostCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.27
+    intensidad: 0
+  sonidosFallo:
+  - t: 0
+    nombre: Frost_SuperFallo
+    quien: atacante
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  efectosFallo:
+  - t: 0
+    nombre: PolvoPie
+    quien: atacante
+    hueso: Pie.L
+    duracion: 0
+    intensidad: 0
+  sonidosBloqueo: []
+  duracion: 2.2
+  distanciaInicial: 1.3
+  clipAtacante: CeroAbsoluto_Secuencia
+  clipVictima: Recibe_CeroAbsoluto
+  clipRecuperacion:
+  impactos:
+  - t: 0
+    danio: 4
+    huesoAtacante: Mano.R
+    huesoVictima: Torso
+    direccion: {x: 0, y: 0, z: 1}
+    pausa: 3
+    remate: 0
+    sonido: Frost_SuperHielo
+    sacudida: 0.4
+  - t: 0.55
+    danio: 5
+    huesoAtacante: Mano.L
+    huesoVictima: Torso
+    direccion: {x: 1, y: 0, z: 0}
+    pausa: 3
+    remate: 0
+    sonido: Frost_SuperCristal
+    sacudida: 0.35
+  - t: 0.95
+    danio: 5
+    huesoAtacante: Mano.R
+    huesoVictima: Torso
+    direccion: {x: -1, y: 0, z: 0}
+    pausa: 3
+    remate: 0
+    sonido: Frost_SuperCristal
+    sacudida: 0.4
+  - t: 1.55
+    danio: 18
+    huesoAtacante: Mano.R
+    huesoVictima: Torso
+    direccion: {x: 0, y: 0.19996, z: 0.979804}
+    pausa: 8
+    remate: 1
+    sonido: Super_Explosion_Frost
+    sacudida: 1
+  pistaAtacante:
+  - t: 0
+    pos: {x: 0, y: 0, z: 0}
+    yaw: 0
+    suave: 0
+  - t: 0.3
+    pos: {x: 0, y: 0, z: 0}
+    yaw: 0
+    suave: 0
+  - t: 0.45
+    pos: {x: -0.95, y: 0, z: 1.25}
+    yaw: 90
+    suave: 1
+  - t: 0.72
+    pos: {x: -0.95, y: 0, z: 1.25}
+    yaw: 90
+    suave: 0
+  - t: 0.8
+    pos: {x: -0.5, y: 0, z: 0.45}
+    yaw: 40
+    suave: 1
+  - t: 0.88
+    pos: {x: 0.95, y: 0, z: 1.3}
+    yaw: -90
+    suave: 1
+  - t: 1.12
+    pos: {x: 0.95, y: 0, z: 1.3}
+    yaw: -90
+    suave: 0
+  - t: 1.26
+    pos: {x: 0, y: 0, z: 0.25}
+    yaw: 0
+    suave: 1
+  - t: 1.55
+    pos: {x: 0, y: 0, z: 0.3}
+    yaw: 0
+    suave: 0
+  - t: 2.2
+    pos: {x: 0, y: 0, z: 0.3}
+    yaw: 0
+    suave: 0
+  pistaVictima:
+  - t: 0
+    pos: {x: 0, y: 0, z: 1.3}
+    yaw: 180
+    suave: 0
+  - t: 0.1
+    pos: {x: 0, y: 0, z: 1.34}
+    yaw: 180
+    suave: 1
+  - t: 1.55
+    pos: {x: 0, y: 0, z: 1.34}
+    yaw: 180
+    suave: 0
+  - t: 1.8
+    pos: {x: 0, y: 0.75, z: 2.4}
+    yaw: 180
+    suave: 1
+  - t: 2.02
+    pos: {x: 0, y: 0, z: 3.1}
+    yaw: 180
+    suave: 0
+  - t: 2.2
+    pos: {x: 0, y: 0, z: 3.2}
+    yaw: 180
+    suave: 1
+  planos:
+  - t: 0
+    posicion: {x: 4, y: 1, z: 0.5}
+    mira: {x: 0, y: 1.3, z: 1.1}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 0.38
+    posicion: {x: 2.5, y: 2.5, z: 3.7}
+    mira: {x: 0, y: 1.25, z: 1.3}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: -0.7, y: 0, z: 0}
+  - t: 1.2
+    posicion: {x: -0.9, y: 0.9, z: 3.4}
+    mira: {x: 0, y: 1.4, z: 0.4}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 1.6
+    posicion: {x: 4.6, y: 1.2, z: 1.4}
+    mira: {x: 0, y: 1.3, z: 1.9}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0.35}
+  sonidos:
+  - t: 0.04
+    nombre: Frost_SuperCongelar
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 1.28
+    nombre: Frost_SuperCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.25
+    intensidad: 0
+  - t: 1.55
+    nombre: Super_Explosion_Frost
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 2.02
+    nombre: Caida_Super
+    quien: victima
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  efectos:
+  - t: 0
+    nombre: FrostCongelar
+    quien: victima
+    hueso: Torso
+    duracion: 1.55
+    intensidad: 0
+  - t: 0.55
+    nombre: FrostGrieta
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 0.95
+    nombre: FrostGrieta
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 1.28
+    nombre: FrostCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.27
+    intensidad: 0
+  - t: 1.55
+    nombre: FrostEstallido
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 1.2
+  - t: 2.02
+    nombre: PolvoCaida
+    quien: victima
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  victimaDerribada: 1
+  vueltaCamara: 0.35

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 250344640, guid: 57c9a3e5193e26c4b968cc86e528416d, type: 3}
+  m_Name: Volumen_Astillero
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: 595d9e626e30ab345bd3f7093e2af5f7, type: 2}
+  - {fileID: 11400000, guid: 434d2fc3ed0594d47bdd3787de827729, type: 2}
+  - {fileID: 11400000, guid: b736a4ada4e14ed4381301f77e8e63f1, type: 2}
+  - {fileID: 11400000, guid: 709b149f3eb065a42b31bb67a455cbd0, type: 2}
+  - {fileID: 11400000, guid: 6b2e3501521d99341b2a48e131d10f69, type: 2}
+  - {fileID: 11400000, guid: ffc2f0f75daa08b40a4cd2c4b3072770, type: 2}
+  - {fileID: 11400000, guid: caefdb982df468c4eac0833a59f35171, type: 2}
+  - {fileID: 11400000, guid: 1effc9a2d13e8ac408212bc39f299fca, type: 2}
+  - {fileID: 11400000, guid: cfd2d9ec93046c94d85d71001b6f8182, type: 2}
+  - {fileID: 11400000, guid: 6f9172790d903614581e982153e1d94b, type: 2}
+  - {fileID: 11400000, guid: 29f565934d556db49a1ecb8c00b2d810, type: 2}

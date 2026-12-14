@@ -1,0 +1,296 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 923a2c3907bfd5f4cf6fc2ab316bf8aa, type: 3}
+  m_Name: Super_Vectorial
+  m_EditorClassIdentifier:
+  id: vertice_vectorial
+  nombre: Corte vectorial
+  descripcion: Baja el centro de gravedad, enciende las articulaciones y sale en una carrera diagonal que atraviesa los golpes al arrancar. Si el primer corte entra limpio, encadena tres cortes desde ángulos distintos y remata con un golpe ascendente que lanza al rival (30 de daño).
+  resumen: 'Carrera diagonal que atraviesa golpes: tres cortes desde ángulos distintos y un remate que lanza.'
+  golpe: {fileID: 11400000, guid: ad308c64093e82d4c9530ce2f5ec38d3, type: 2}
+  sonidosArranque:
+  - t: 0
+    nombre: Vertice_SuperAgacha
+    quien: atacante
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  - t: 0.1
+    nombre: Vertice_SuperCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.20000002
+    intensidad: 0
+  - t: 0.3
+    nombre: Vertice_SuperCarrera
+    quien: atacante
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  efectosArranque:
+  - t: 0.18
+    nombre: ChispasArticulacion
+    quien: atacante
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  - t: 0.3
+    nombre: PolvoArranque
+    quien: atacante
+    hueso: Pie.R
+    duracion: 0
+    intensidad: 0
+  sonidosFallo:
+  - t: 0
+    nombre: Vertice_SuperFrenazo
+    quien: atacante
+    hueso: Pie.L
+    duracion: 0
+    intensidad: 0
+  efectosFallo:
+  - t: 0
+    nombre: PolvoDerrape
+    quien: atacante
+    hueso: Pie.L
+    duracion: 0.3
+    intensidad: 0
+  sonidosBloqueo: []
+  duracion: 2
+  distanciaInicial: 1.25
+  clipAtacante: Vectorial_Secuencia
+  clipVictima: Recibe_Vectorial
+  clipRecuperacion:
+  impactos:
+  - t: 0
+    danio: 6
+    huesoAtacante: Mano.R
+    huesoVictima: Torso
+    direccion: {x: 0.24957606, y: 0, z: 0.9683552}
+    pausa: 3
+    remate: 0
+    sonido: Golpe_Corte
+    sacudida: 0.35
+  - t: 0.38
+    danio: 6
+    huesoAtacante: Mano.L
+    huesoVictima: Hombro.L
+    direccion: {x: -0.74129844, y: 0, z: -0.6711756}
+    pausa: 3
+    remate: 0
+    sonido: Golpe_Corte
+    sacudida: 0.35
+  - t: 0.76
+    danio: 6
+    huesoAtacante: Pie.L
+    huesoVictima: Hombro.R
+    direccion: {x: 0.99493724, y: 0, z: -0.100498706}
+    pausa: 3
+    remate: 0
+    sonido: Golpe_Corte
+    sacudida: 0.4
+  - t: 1.2
+    danio: 12
+    huesoAtacante: Mano.R
+    huesoVictima: Cabeza
+    direccion: {x: 0, y: 0.86193424, z: 0.5070201}
+    pausa: 6
+    remate: 1
+    sonido: Golpe_Remate
+    sacudida: 0.8
+  pistaAtacante:
+  - t: 0
+    pos: {x: -0.3, y: 0, z: 0.05}
+    yaw: 12
+    suave: 0
+  - t: 0.3
+    pos: {x: 0.95, y: 0, z: 2.15}
+    yaw: -150
+    suave: 1
+  - t: 0.38
+    pos: {x: 0.95, y: 0, z: 2.1}
+    yaw: -150
+    suave: 0
+  - t: 0.68
+    pos: {x: -1, y: 0, z: 1.4}
+    yaw: 95
+    suave: 1
+  - t: 0.76
+    pos: {x: -1, y: 0, z: 1.35}
+    yaw: 95
+    suave: 0
+  - t: 1.08
+    pos: {x: 0, y: 0, z: 0.35}
+    yaw: 0
+    suave: 1
+  - t: 1.2
+    pos: {x: 0, y: 0, z: 0.45}
+    yaw: 0
+    suave: 0
+  - t: 1.4
+    pos: {x: 0, y: 0.25, z: 0.6}
+    yaw: 0
+    suave: 1
+  - t: 1.7
+    pos: {x: 0, y: 0, z: 0.55}
+    yaw: 0
+    suave: 1
+  - t: 2
+    pos: {x: 0, y: 0, z: 0.55}
+    yaw: 0
+    suave: 0
+  pistaVictima:
+  - t: 0
+    pos: {x: 0, y: 0, z: 1.25}
+    yaw: 180
+    suave: 0
+  - t: 0.2
+    pos: {x: 0.05, y: 0, z: 1.33}
+    yaw: 170
+    suave: 1
+  - t: 0.38
+    pos: {x: 0.05, y: 0, z: 1.33}
+    yaw: 170
+    suave: 0
+  - t: 0.55
+    pos: {x: -0.05, y: 0, z: 1.25}
+    yaw: 195
+    suave: 1
+  - t: 0.76
+    pos: {x: -0.05, y: 0, z: 1.25}
+    yaw: 195
+    suave: 0
+  - t: 0.95
+    pos: {x: 0.08, y: 0, z: 1.3}
+    yaw: 175
+    suave: 1
+  - t: 1.2
+    pos: {x: 0.08, y: 0, z: 1.3}
+    yaw: 180
+    suave: 0
+  - t: 1.45
+    pos: {x: 0.05, y: 0.75, z: 1.9}
+    yaw: 180
+    suave: 1
+  - t: 1.74
+    pos: {x: 0.05, y: 0, z: 2.45}
+    yaw: 180
+    suave: 0
+  - t: 2
+    pos: {x: 0.05, y: 0, z: 2.6}
+    yaw: 180
+    suave: 1
+  planos:
+  - t: 0
+    posicion: {x: 4.28, y: 0.73, z: 0.61}
+    mira: {x: 0.12, y: 1.03, z: 1.35}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 0.36
+    posicion: {x: 2.8, y: 1.63, z: -1.77}
+    mira: {x: 0.04, y: 0.95, z: 1.51}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 0.62
+    posicion: {x: 0.46, y: 1.12, z: -3.37}
+    mira: {x: -0.32, y: 0.88, z: 1.06}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 0.96
+    posicion: {x: 5.09, y: 0.94, z: 0.81}
+    mira: {x: 0.06, y: 1.3, z: 1.7}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 1.6
+    posicion: {x: 4.47, y: 1.25, z: 1.14}
+    mira: {x: 0.05, y: 1.02, z: 1.92}
+    fov: 40
+    corte: 0
+    mezcla: 0.2
+    deriva: {x: 0, y: 0, z: 0}
+  sonidos:
+  - t: 0.14
+    nombre: Vertice_SuperCarrera
+    quien: atacante
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  - t: 0.52
+    nombre: Vertice_SuperCarrera
+    quien: atacante
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  - t: 0.92
+    nombre: Vertice_SuperCarrera
+    quien: atacante
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  - t: 1.06
+    nombre: Vertice_SuperCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.14
+    intensidad: 0
+  - t: 1.74
+    nombre: Caida_Super
+    quien: victima
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  efectos:
+  - t: 0
+    nombre: OndaImpacto
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 0.16
+    nombre: PolvoArranque
+    quien: atacante
+    hueso: Pie.R
+    duracion: 0
+    intensidad: 0
+  - t: 0.54
+    nombre: PolvoArranque
+    quien: atacante
+    hueso: Pie.L
+    duracion: 0
+    intensidad: 0
+  - t: 0.94
+    nombre: PolvoArranque
+    quien: atacante
+    hueso: Pie.R
+    duracion: 0
+    intensidad: 0
+  - t: 1.2
+    nombre: OndaImpacto
+    quien: victima
+    hueso: Cabeza
+    duracion: 0
+    intensidad: 0
+  - t: 1.74
+    nombre: PolvoCaida
+    quien: victima
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  victimaDerribada: 1
+  vueltaCamara: 0.35

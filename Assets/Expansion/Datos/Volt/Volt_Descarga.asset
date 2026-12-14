@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03fe2323046f4247117b58251fb217fd, type: 3}
+  m_Name: Volt_Descarga
+  m_EditorClassIdentifier:
+  id: volt_descarga
+  nombre: Descarga
+  funcion: Junta las palmas y suelta un rayo que alcanza al rival a media distancia. Lo deja electrocutado un instante. Cuesta energía.
+  entrada: 4
+  tipo: 0
+  altura: 1
+  clip: Descarga
+  clipFallo: 
+  clipBloqueado: 
+  mezclaEntrada: 0.05
+  inicioEnlace: 0
+  anticipacion: 0.22
+  activo: 0.08
+  recuperacion: 0.3
+  recuperacionExtraFallo: 0.08
+  recuperacionExtraBloqueo: 0
+  hueso: Mano.R
+  offsetHueso: {x: -0.06496, y: -1.24383, z: 0.009039}
+  radio: 0.42
+  alcance: 2.72
+  alcances:
+  - rival: remache
+    alcance: 2.91
+  - rival: vertice
+    alcance: 2.72
+  - rival: titan
+    alcance: 2.91
+  - rival: volt
+    alcance: 2.72
+  - rival: pyrax
+    alcance: 2.91
+  - rival: frost
+    alcance: 2.72
+  - rival: spectre
+    alcance: 2.72
+  - rival: gravitas
+    alcance: 2.91
+  avance: 0.08
+  avanceFallo: 0
+  seguimiento: 260
+  seguimientoHasta: 0.65
+  danio: 12
+  danioBloqueo: 1
+  aturdimiento: 0.62
+  aturdimientoBloqueo: 0.14
+  empuje: 0.3
+  empujeBloqueo: 0.1
+  costeEnergia: 25
+  desgasteGuardia: 8
+  pesado: 0
+  derriba: 0
+  derribaEnContra: 0
+  imparable: 0
+  armadura: 0
+  barridoLateral: 0
+  desplazamiento: {x: 0, y: 0}
+  rodear: 0
+  invulnerableDesde: 0
+  invulnerableHasta: 0
+  enlaces: []
+  cancelEsquivaDesde: -1
+  sonidoCarga: Volt_Carga
+  sonidoBarrido: 
+  clipAnticipacion: 0.22
+  clipActivo: 0.08

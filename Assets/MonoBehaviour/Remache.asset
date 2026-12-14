@@ -1,0 +1,226 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d51a50627a2939cccea9567cd864b82, type: 3}
+  m_Name: Remache
+  m_EditorClassIdentifier:
+  id: remache
+  nombre: Remache
+  origen: Grúa de estiba del puerto · serie R-3, 1981
+  descripcion: Máquina de carga del muelle, reconvertida para el turno de noche. Ancha y baja, con contrapesos a la espalda, hombrera de protección y un antebrazo prensa con pistón hidráulico.
+  estilo: 'Avanza decidido y castiga de cerca. Aguanta golpes ligeros mientras carga el martillo y el puño pistón, y remata sus cadenas cortas con el martillo: si lo esquivas, queda expuesto.'
+  colorAcento: {r: 0.88, g: 0.62, b: 0.2, a: 1}
+  prefab: {fileID: 1709254077376921, guid: d5a0670367e3b3248b1fb1069b29bcaa, type: 2}
+  potencia: 5
+  velocidad: 2
+  alcanceUI: 2
+  resistencia: 5
+  vida: 120
+  energiaMax: 100
+  regeneracionEnergia: 10
+  radioCuerpo: 0.55
+  altura: 2
+  empujeRecibido: 0.7
+  vulnerabilidadBorde: 1
+  velocidadAvance: 1.9
+  velocidadRetroceso: 1.45
+  velocidadLateral: 1.6
+  aceleracion: 16
+  frenado: 24
+  giroGradosSeg: 480
+  anguloGiro: 70
+  zancadaCiclo: 0.8
+  derivaMaximaPie: 0.24
+  duracionPasoCorrectivo: 0.22
+  alturaPaso: 0.07
+  frecuenciaTorso: 2.4
+  amortiguacionTorso: 0.8
+  limiteCintura: 30
+  ligero: {fileID: 11400000, guid: 5a76ac0989827f54c80198c8f495773a, type: 2}
+  pesado: {fileID: 11400000, guid: a576bf1694c562b40b92d23abf0037b7, type: 2}
+  patada: {fileID: 11400000, guid: e41bb5b09c5b9764fb86a2a625357916, type: 2}
+  tecnica: {fileID: 11400000, guid: 4a9242a413dcd1147abd1661e1b673a4, type: 2}
+  esquivaIzq: {fileID: 11400000, guid: 3678ac9369d35c245ada642d089b9e61, type: 2}
+  esquivaDer: {fileID: 11400000, guid: 3678ac9369d35c245ada642d089b9e61, type: 2}
+  esquivaAtras: {fileID: 11400000, guid: 1d63f3ddd2f7921459ab22e9155100f6, type: 2}
+  costeEsquiva: 10
+  super: {fileID: 11400000, guid: e9d56a4a21b0ed946b94d4d2476bb798, type: 2}
+  superMax: 100
+  superPorGolpeLigero: 7
+  superPorGolpePesado: 11
+  superPorGolpeRecibido: 5
+  superPorBloqueado: 3
+  superPorBloquear: 5
+  superPorEsquiva: 8
+  superPorContra: 6
+  cancelSuperVentana: 0.25
+  ventanaContra: 0.6
+  multiplicadorContra: 1.3
+  clips:
+  - {fileID: 7400000, guid: 1e3a1dfa2dcd4354f931f12c7996b68a, type: 2}
+  - {fileID: 7400000, guid: 669308db71d980b4c899387922219502, type: 2}
+  - {fileID: 7400000, guid: 35dfcaedc432f754997e57d6422358b0, type: 2}
+  - {fileID: 7400000, guid: 4558767a604891b45925b073f6701e00, type: 2}
+  - {fileID: 7400000, guid: 0b39ee24be94ced499035293f326c29a, type: 2}
+  - {fileID: 7400000, guid: b515c57bf77f7ac4e967edf681ac9a50, type: 2}
+  - {fileID: 7400000, guid: 1d790426327df644bbf1b3400476da39, type: 2}
+  - {fileID: 7400000, guid: 1dc57873ae5ed3744a442b1a35422c4f, type: 2}
+  - {fileID: 7400000, guid: fe61f3f815d411f49bf5ec2093c23a87, type: 2}
+  - {fileID: 7400000, guid: 8003fdb21d6b62c459f65c9f85001ab0, type: 2}
+  - {fileID: 7400000, guid: 669bea11f016900489781e814f0c3cf5, type: 2}
+  - {fileID: 7400000, guid: 637aea95d62278843b9e7f6b49c3a366, type: 2}
+  - {fileID: 7400000, guid: 4ffc2f6ccb6db354481cb17a7bfa6130, type: 2}
+  - {fileID: 7400000, guid: 7a41e922e816d8440b943bb475837ba5, type: 2}
+  - {fileID: 7400000, guid: aa3ab562975d3c748a2fc11fea55fa0e, type: 2}
+  - {fileID: 7400000, guid: 412fc346d8072a9459151563fd005b10, type: 2}
+  - {fileID: 7400000, guid: 5be0422e9f06f0f47be1e90835bd40c3, type: 2}
+  - {fileID: 7400000, guid: be8125ae35e2ff44fab0b58a2c12539e, type: 2}
+  - {fileID: 7400000, guid: 26e0f66de1fc8984986678bbbdadd5a3, type: 2}
+  - {fileID: 7400000, guid: adaf2be3e5937754792b686a78325858, type: 2}
+  - {fileID: 7400000, guid: ce85688fd3d37464a85d5bac1c0bc262, type: 2}
+  - {fileID: 7400000, guid: e3211eab1e75cd9409caa5598e80274e, type: 2}
+  - {fileID: 7400000, guid: e4eb547ae91c00e469354f34b209693d, type: 2}
+  - {fileID: 7400000, guid: 1cfde43fe0fde7547964f1add9a0297a, type: 2}
+  - {fileID: 7400000, guid: e6531e6f80686054e982b62c0d55a3bc, type: 2}
+  - {fileID: 7400000, guid: efa04217e980a3c4e8a1d86de40f38f3, type: 2}
+  - {fileID: 7400000, guid: ad7bb741bfcb9a240a087bd564af7143, type: 2}
+  - {fileID: 7400000, guid: d5e090e2453e3b343844ea3e7cc30abe, type: 2}
+  - {fileID: 7400000, guid: eee294cb157efdc4faaa388f3694395b, type: 2}
+  - {fileID: 7400000, guid: 9307436d252d633449544ca8a94da2c7, type: 2}
+  - {fileID: 7400000, guid: 83a9dc445b5fb2f47baf533a24179166, type: 2}
+  - {fileID: 7400000, guid: 19688fb9e68cbfe4b9d0ba92c1edbf57, type: 2}
+  - {fileID: 7400000, guid: 04ce4bb799f18d44498bad1410ddae7c, type: 2}
+  - {fileID: 7400000, guid: 1dc57e32f59b4764f97c93d5d3e31d07, type: 2}
+  - {fileID: 7400000, guid: 2705ca6e283fe6841993c5a3ce7d1383, type: 2}
+  - {fileID: 7400000, guid: 86317d67498809f4d9199f19695ae1c5, type: 2}
+  - {fileID: 7400000, guid: 2d3702281599c5f4694eca63fa5944f2, type: 2}
+  - {fileID: 7400000, guid: 62adbfe301a4d264aa25d27af39ed275, type: 2}
+  - {fileID: 7400000, guid: f1580d8463f1e3744b789889c8d796fc, type: 2}
+  - {fileID: 7400000, guid: 11fa97ec8aae90f4e86458a826ddeed6, type: 2}
+  - {fileID: 7400000, guid: f2e51c678b92df44fa60a8c608231145, type: 2}
+  - {fileID: 7400000, guid: 401132c52cf070544a6ae2b0ccf9f053, type: 2}
+  - {fileID: 7400000, guid: 1ba529015eac1604abdb94d567750c69, type: 2}
+  - {fileID: 7400000, guid: 79db47536c6bf2c4d9cbb9fbf960f889, type: 2}
+  - {fileID: 7400000, guid: 4071ac928091f0544b5a78df75bac632, type: 2}
+  - {fileID: 7400000, guid: 31e5e569fc8b2f64d82450dfe84f9b12, type: 2}
+  - {fileID: 7400000, guid: 186f1e9b1c7cb7b4a945df4d2aed6535, type: 2}
+  - {fileID: 7400000, guid: 528cab0b62ba6df9a6af52e59a33cee8, type: 2}
+  - {fileID: 7400000, guid: 8038ca3ded6250f1dd4e1c21b9d60919, type: 2}
+  - {fileID: 7400000, guid: 528bef112a895aa328eeefd206a62a1b, type: 2}
+  - {fileID: 7400000, guid: 189ad4f16bcf5ff80c39c6e380edf295, type: 2}
+  - {fileID: 7400000, guid: af4d9ffd05f384ead0279dc52cec387b, type: 2}
+  - {fileID: 7400000, guid: 4e24125ae5ad32154ccf00987e46a670, type: 2}
+  mezclaDefecto: 0.1
+  transiciones:
+  - desde: '*'
+    hacia: BloqueoImpacto
+    segundos: 0.03
+  - desde: '*'
+    hacia: Bloqueo
+    segundos: 0.06
+  - desde: Levantada
+    hacia: '*'
+    segundos: 0.18
+  - desde: LevantadaEspalda
+    hacia: '*'
+    segundos: 0.18
+  - desde: Intro
+    hacia: '*'
+    segundos: 0.25
+  - desde: Victoria
+    hacia: '*'
+    segundos: 0.3
+  zonas:
+  - hueso: Torso
+    desde: {x: -0.3, y: 0.22, z: 0}
+    hasta: {x: 0.3, y: 0.22, z: 0}
+    radio: 0.34
+    pieza: Pecho
+    rol: 0
+  - hueso: Torso
+    desde: {x: 0, y: 0.02, z: 0}
+    hasta: {x: 0, y: 0.02, z: 0}
+    radio: 0.3
+    pieza: Vientre
+    rol: 0
+  - hueso: Pelvis
+    desde: {x: -0.18, y: -0.02, z: 0}
+    hasta: {x: 0.18, y: -0.02, z: 0}
+    radio: 0.26
+    pieza: Cadera
+    rol: 0
+  - hueso: Cabeza
+    desde: {x: 0, y: 0.06, z: 0}
+    hasta: {x: 0, y: 0.14, z: 0.02}
+    radio: 0.19
+    pieza: Cabeza
+    rol: 0
+  - hueso: Hombro.L
+    desde: {x: -0.12, y: 0.06, z: 0}
+    hasta: {x: -0.3, y: 0.06, z: 0}
+    radio: 0.2
+    pieza: Hombrera
+    rol: 0
+  - hueso: Hombro.R
+    desde: {x: 0.1, y: 0.04, z: 0}
+    hasta: {x: 0.26, y: 0.04, z: 0}
+    radio: 0.17
+    pieza: HombroR
+    rol: 0
+  - hueso: Brazo.L
+    desde: {x: 0, y: 0, z: 0}
+    hasta: {x: 0, y: -0.34, z: 0}
+    radio: 0.13
+    pieza: BrazoL
+    rol: 1
+  - hueso: Brazo.R
+    desde: {x: 0, y: 0, z: 0}
+    hasta: {x: 0, y: -0.34, z: 0}
+    radio: 0.13
+    pieza: BrazoR
+    rol: 1
+  - hueso: Antebrazo.L
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.32, z: 0}
+    radio: 0.15
+    pieza: AntebrazoL
+    rol: 1
+  - hueso: Antebrazo.R
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.18
+    pieza: Prensa
+    rol: 1
+  - hueso: Muslo.L
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.34, z: 0}
+    radio: 0.15
+    pieza: Muslos
+    rol: 2
+  - hueso: Muslo.R
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.34, z: 0}
+    radio: 0.15
+    pieza: Muslos
+    rol: 2
+  - hueso: Pierna.L
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.14
+    pieza: Espinillas
+    rol: 2
+  - hueso: Pierna.R
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.14
+    pieza: Espinillas
+    rol: 2
+  prefijoSonido: Remache

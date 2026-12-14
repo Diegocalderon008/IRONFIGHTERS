@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03fe2323046f4247117b58251fb217fd, type: 3}
+  m_Name: Vertice_Quiebro
+  m_EditorClassIdentifier:
+  id: vertice_quiebro
+  nombre: Quiebro
+  funcion: 'Paso lateral con energía: rodea al rival más rápido y más lejos que la esquiva y deja medio segundo para golpear por el flanco, donde la guardia no cubre.'
+  entrada: 4
+  tipo: 1
+  altura: 0
+  clip: Quiebro
+  clipFallo:
+  clipBloqueado:
+  mezclaEntrada: 0.03
+  inicioEnlace: 0
+  anticipacion: 0.04
+  activo: 0.18
+  recuperacion: 0.14
+  recuperacionExtraFallo: 0
+  recuperacionExtraBloqueo: 0
+  hueso: Pie.L
+  offsetHueso: {x: 0, y: 0, z: 0}
+  radio: 0.1
+  alcance: 0.6
+  alcances: []
+  avance: 0
+  avanceFallo: 0
+  seguimiento: 220
+  seguimientoHasta: 0.6
+  danio: 0
+  danioBloqueo: 1
+  aturdimiento: 0
+  aturdimientoBloqueo: 0
+  empuje: 0
+  empujeBloqueo: 0
+  costeEnergia: 20
+  desgasteGuardia: 0
+  pesado: 0
+  derriba: 0
+  derribaEnContra: 0
+  imparable: 0
+  armadura: 0
+  barridoLateral: 0
+  desplazamiento: {x: 1.4, y: 0.1}
+  rodear: 1
+  invulnerableDesde: 0.048000004
+  invulnerableHasta: 0.17
+  enlaces: []
+  cancelEsquivaDesde: -1
+  sonidoCarga:
+  sonidoBarrido:
+  clipAnticipacion: 0.04
+  clipActivo: 0.18

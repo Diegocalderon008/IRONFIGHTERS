@@ -1,0 +1,759 @@
+{
+ "remache": {
+  "ligero": {
+   "nombre": "Directo de guardia",
+   "alcance": 1.34,
+   "por_rival": {
+    "remache": 1.64,
+    "vertice": 1.34
+   },
+   "danio": 6,
+   "tot": 0.38,
+   "coste": 0
+  },
+  "pesado": {
+   "nombre": "Martillo de prensa",
+   "alcance": 1.64,
+   "por_rival": {
+    "remache": 1.89,
+    "vertice": 1.64
+   },
+   "danio": 16,
+   "tot": 0.82,
+   "coste": 0
+  },
+  "patada": {
+   "nombre": "Coz",
+   "alcance": 1.14,
+   "por_rival": {
+    "remache": 1.25,
+    "vertice": 1.14
+   },
+   "danio": 10,
+   "tot": 0.57,
+   "coste": 0
+  },
+  "tecnica": {
+   "nombre": "Puño pistón",
+   "alcance": 2.21,
+   "por_rival": {
+    "remache": 2.37,
+    "vertice": 2.21
+   },
+   "danio": 24,
+   "tot": 0.9,
+   "coste": 30
+  },
+  "ligero2": {
+   "nombre": "Directo de prensa",
+   "alcance": 1.52,
+   "por_rival": {
+    "remache": 1.66,
+    "vertice": 1.52
+   },
+   "danio": 9,
+   "tot": 0.43,
+   "coste": 0
+  },
+  "super": {
+   "nombre": "Martillo de fundición",
+   "alcance": 2.17,
+   "por_rival": {
+    "remache": 2.3799999,
+    "vertice": 2.17
+   },
+   "danio": 12,
+   "tot": 1.0,
+   "coste": 0
+  }
+ },
+ "vertice": {
+  "ligero": {
+   "nombre": "Punzón",
+   "alcance": 1.38,
+   "por_rival": {
+    "remache": 1.47,
+    "vertice": 1.38
+   },
+   "danio": 5,
+   "tot": 0.35,
+   "coste": 0
+  },
+  "pesado": {
+   "nombre": "Gancho de cintura",
+   "alcance": 1.63,
+   "por_rival": {
+    "remache": 1.7,
+    "vertice": 1.63
+   },
+   "danio": 15,
+   "tot": 0.74,
+   "coste": 0
+  },
+  "patada": {
+   "nombre": "Compás",
+   "alcance": 1.41,
+   "por_rival": {
+    "remache": 1.51,
+    "vertice": 1.41
+   },
+   "danio": 9,
+   "tot": 0.52,
+   "coste": 0
+  },
+  "tecnica": {
+   "nombre": "Quiebro",
+   "alcance": 0.6,
+   "por_rival": {},
+   "danio": 0,
+   "tot": 0.36,
+   "coste": 20
+  },
+  "ligero2": {
+   "nombre": "Cruzado",
+   "alcance": 1.47,
+   "por_rival": {
+    "remache": 1.54,
+    "vertice": 1.47
+   },
+   "danio": 8,
+   "tot": 0.38,
+   "coste": 0
+  },
+  "super": {
+   "nombre": "Corte vectorial",
+   "alcance": 3.8999999,
+   "por_rival": {
+    "remache": 4.0099998,
+    "vertice": 3.8999999
+   },
+   "danio": 6,
+   "tot": 0.86,
+   "coste": 0
+  }
+ },
+ "titan": {
+  "ligero": {
+   "nombre": "Martinete",
+   "alcance": 1.42,
+   "por_rival": {
+    "remache": 1.51,
+    "vertice": 1.42,
+    "titan": 1.51,
+    "volt": 1.42,
+    "pyrax": 1.51,
+    "frost": 1.42,
+    "spectre": 1.42,
+    "gravitas": 1.51
+   },
+   "danio": 7,
+   "tot": 0.43,
+   "coste": 0
+  },
+  "pesado": {
+   "nombre": "Mazo hidráulico",
+   "alcance": 1.62,
+   "por_rival": {
+    "remache": 1.93,
+    "vertice": 1.62,
+    "titan": 1.93,
+    "volt": 1.62,
+    "pyrax": 1.93,
+    "frost": 1.62,
+    "spectre": 1.62,
+    "gravitas": 1.93
+   },
+   "danio": 18,
+   "tot": 0.92,
+   "coste": 0
+  },
+  "patada": {
+   "nombre": "Pisotón frontal",
+   "alcance": 1.3,
+   "por_rival": {
+    "remache": 1.43,
+    "vertice": 1.3,
+    "titan": 1.43,
+    "volt": 1.3,
+    "pyrax": 1.43,
+    "frost": 1.3,
+    "spectre": 1.3,
+    "gravitas": 1.43
+   },
+   "danio": 11,
+   "tot": 0.6,
+   "coste": 0
+  },
+  "tecnica": {
+   "nombre": "Puñetazo sísmico",
+   "alcance": 2.59,
+   "por_rival": {
+    "remache": 2.74,
+    "vertice": 2.59,
+    "titan": 2.74,
+    "volt": 2.59,
+    "pyrax": 2.74,
+    "frost": 2.59,
+    "spectre": 2.59,
+    "gravitas": 2.74
+   },
+   "danio": 17,
+   "tot": 0.98,
+   "coste": 30
+  },
+  "ligero2": {
+   "nombre": "Contramartinete",
+   "alcance": 1.55,
+   "por_rival": {
+    "remache": 1.69,
+    "vertice": 1.55,
+    "titan": 1.69,
+    "volt": 1.55,
+    "pyrax": 1.69,
+    "frost": 1.55,
+    "spectre": 1.55,
+    "gravitas": 1.69
+   },
+   "danio": 9,
+   "tot": 0.48,
+   "coste": 0
+  },
+  "super": {
+   "nombre": "Cataclismo hidráulico",
+   "alcance": 1.85,
+   "por_rival": {
+    "remache": 2.18,
+    "vertice": 1.85,
+    "titan": 2.18,
+    "volt": 1.85,
+    "pyrax": 2.18,
+    "frost": 1.85,
+    "spectre": 1.85,
+    "gravitas": 2.18
+   },
+   "danio": 4,
+   "tot": 1.07,
+   "coste": 0
+  }
+ },
+ "volt": {
+  "ligero": {
+   "nombre": "Chispa",
+   "alcance": 1.44,
+   "por_rival": {
+    "remache": 1.5,
+    "vertice": 1.44,
+    "titan": 1.5,
+    "volt": 1.44,
+    "pyrax": 1.5,
+    "frost": 1.44,
+    "spectre": 1.44,
+    "gravitas": 1.5
+   },
+   "danio": 4,
+   "tot": 0.29,
+   "coste": 0
+  },
+  "pesado": {
+   "nombre": "Arco voltaico",
+   "alcance": 1.55,
+   "por_rival": {
+    "remache": 1.6,
+    "vertice": 1.55,
+    "titan": 1.6,
+    "volt": 1.55,
+    "pyrax": 1.6,
+    "frost": 1.55,
+    "spectre": 1.55,
+    "gravitas": 1.6
+   },
+   "danio": 12,
+   "tot": 0.61,
+   "coste": 0
+  },
+  "patada": {
+   "nombre": "Patada giratoria",
+   "alcance": 1.36,
+   "por_rival": {
+    "remache": 1.5,
+    "vertice": 1.36,
+    "titan": 1.5,
+    "volt": 1.36,
+    "pyrax": 1.5,
+    "frost": 1.36,
+    "spectre": 1.36,
+    "gravitas": 1.5
+   },
+   "danio": 10,
+   "tot": 0.55,
+   "coste": 0
+  },
+  "tecnica": {
+   "nombre": "Descarga",
+   "alcance": 2.72,
+   "por_rival": {
+    "remache": 2.91,
+    "vertice": 2.72,
+    "titan": 2.91,
+    "volt": 2.72,
+    "pyrax": 2.91,
+    "frost": 2.72,
+    "spectre": 2.72,
+    "gravitas": 2.91
+   },
+   "danio": 12,
+   "tot": 0.6,
+   "coste": 25
+  },
+  "ligero2": {
+   "nombre": "Doble chispa",
+   "alcance": 1.53,
+   "por_rival": {
+    "remache": 1.59,
+    "vertice": 1.53,
+    "titan": 1.59,
+    "volt": 1.53,
+    "pyrax": 1.59,
+    "frost": 1.53,
+    "spectre": 1.53,
+    "gravitas": 1.59
+   },
+   "danio": 6,
+   "tot": 0.33,
+   "coste": 0
+  },
+  "super": {
+   "nombre": "Tormenta relámpago",
+   "alcance": 3.93,
+   "por_rival": {
+    "remache": 4.03,
+    "vertice": 3.93,
+    "titan": 4.03,
+    "volt": 3.93,
+    "pyrax": 4.03,
+    "frost": 3.93,
+    "spectre": 3.93,
+    "gravitas": 4.03
+   },
+   "danio": 4,
+   "tot": 0.72,
+   "coste": 0
+  }
+ },
+ "pyrax": {
+  "ligero": {
+   "nombre": "Brasa",
+   "alcance": 1.42,
+   "por_rival": {
+    "remache": 1.47,
+    "vertice": 1.42,
+    "titan": 1.47,
+    "volt": 1.42,
+    "pyrax": 1.47,
+    "frost": 1.42,
+    "spectre": 1.42,
+    "gravitas": 1.47
+   },
+   "danio": 6,
+   "tot": 0.4,
+   "coste": 0
+  },
+  "pesado": {
+   "nombre": "Puño ígneo",
+   "alcance": 1.66,
+   "por_rival": {
+    "remache": 1.84,
+    "vertice": 1.66,
+    "titan": 1.84,
+    "volt": 1.66,
+    "pyrax": 1.84,
+    "frost": 1.66,
+    "spectre": 1.66,
+    "gravitas": 1.84
+   },
+   "danio": 15,
+   "tot": 0.8,
+   "coste": 0
+  },
+  "patada": {
+   "nombre": "Patada detonante",
+   "alcance": 1.42,
+   "por_rival": {
+    "remache": 1.43,
+    "vertice": 1.42,
+    "titan": 1.43,
+    "volt": 1.42,
+    "pyrax": 1.43,
+    "frost": 1.42,
+    "spectre": 1.42,
+    "gravitas": 1.43
+   },
+   "danio": 11,
+   "tot": 0.57,
+   "coste": 0
+  },
+  "tecnica": {
+   "nombre": "Proyectil térmico",
+   "alcance": 2.95,
+   "por_rival": {
+    "remache": 3.14,
+    "vertice": 2.95,
+    "titan": 3.14,
+    "volt": 2.95,
+    "pyrax": 3.14,
+    "frost": 2.95,
+    "spectre": 2.95,
+    "gravitas": 3.14
+   },
+   "danio": 12,
+   "tot": 0.68,
+   "coste": 25
+  },
+  "ligero2": {
+   "nombre": "Llamarada",
+   "alcance": 1.56,
+   "por_rival": {
+    "remache": 1.7,
+    "vertice": 1.56,
+    "titan": 1.7,
+    "volt": 1.56,
+    "pyrax": 1.7,
+    "frost": 1.56,
+    "spectre": 1.56,
+    "gravitas": 1.7
+   },
+   "danio": 8,
+   "tot": 0.45,
+   "coste": 0
+  },
+  "super": {
+   "nombre": "Supernova",
+   "alcance": 2.1,
+   "por_rival": {
+    "remache": 2.28,
+    "vertice": 2.1,
+    "titan": 2.28,
+    "volt": 2.1,
+    "pyrax": 2.28,
+    "frost": 2.1,
+    "spectre": 2.1,
+    "gravitas": 2.28
+   },
+   "danio": 4,
+   "tot": 0.96,
+   "coste": 0
+  }
+ },
+ "frost": {
+  "ligero": {
+   "nombre": "Esquirla",
+   "alcance": 1.46,
+   "por_rival": {
+    "remache": 1.53,
+    "vertice": 1.46,
+    "titan": 1.53,
+    "volt": 1.46,
+    "pyrax": 1.53,
+    "frost": 1.46,
+    "spectre": 1.46,
+    "gravitas": 1.53
+   },
+   "danio": 5,
+   "tot": 0.33,
+   "coste": 0
+  },
+  "pesado": {
+   "nombre": "Témpano",
+   "alcance": 1.54,
+   "por_rival": {
+    "remache": 1.56,
+    "vertice": 1.54,
+    "titan": 1.56,
+    "volt": 1.54,
+    "pyrax": 1.56,
+    "frost": 1.54,
+    "spectre": 1.54,
+    "gravitas": 1.56
+   },
+   "danio": 14,
+   "tot": 0.7,
+   "coste": 0
+  },
+  "patada": {
+   "nombre": "Patada polar",
+   "alcance": 1.62,
+   "por_rival": {
+    "remache": 1.79,
+    "vertice": 1.62,
+    "titan": 1.79,
+    "volt": 1.62,
+    "pyrax": 1.79,
+    "frost": 1.62,
+    "spectre": 1.62,
+    "gravitas": 1.79
+   },
+   "danio": 10,
+   "tot": 0.55,
+   "coste": 0
+  },
+  "tecnica": {
+   "nombre": "Proyectil congelante",
+   "alcance": 2.83,
+   "por_rival": {
+    "remache": 3.01,
+    "vertice": 2.83,
+    "titan": 3.01,
+    "volt": 2.83,
+    "pyrax": 3.01,
+    "frost": 2.83,
+    "spectre": 2.83,
+    "gravitas": 3.01
+   },
+   "danio": 9,
+   "tot": 0.58,
+   "coste": 25
+  },
+  "ligero2": {
+   "nombre": "Cristal",
+   "alcance": 1.55,
+   "por_rival": {
+    "remache": 1.63,
+    "vertice": 1.55,
+    "titan": 1.63,
+    "volt": 1.55,
+    "pyrax": 1.63,
+    "frost": 1.55,
+    "spectre": 1.55,
+    "gravitas": 1.63
+   },
+   "danio": 7,
+   "tot": 0.37,
+   "coste": 0
+  },
+  "super": {
+   "nombre": "Cero absoluto",
+   "alcance": 1.7,
+   "por_rival": {
+    "remache": 1.81,
+    "vertice": 1.7,
+    "titan": 1.81,
+    "volt": 1.7,
+    "pyrax": 1.81,
+    "frost": 1.7,
+    "spectre": 1.7,
+    "gravitas": 1.81
+   },
+   "danio": 4,
+   "tot": 0.76,
+   "coste": 0
+  }
+ },
+ "spectre": {
+  "ligero": {
+   "nombre": "Destello",
+   "alcance": 1.36,
+   "por_rival": {
+    "remache": 1.51,
+    "vertice": 1.36,
+    "titan": 1.51,
+    "volt": 1.36,
+    "pyrax": 1.51,
+    "frost": 1.36,
+    "spectre": 1.36,
+    "gravitas": 1.51
+   },
+   "danio": 4,
+   "tot": 0.3,
+   "coste": 0
+  },
+  "pesado": {
+   "nombre": "Guadaña",
+   "alcance": 1.6,
+   "por_rival": {
+    "remache": 1.87,
+    "vertice": 1.6,
+    "titan": 1.87,
+    "volt": 1.6,
+    "pyrax": 1.87,
+    "frost": 1.6,
+    "spectre": 1.6,
+    "gravitas": 1.87
+   },
+   "danio": 13,
+   "tot": 0.68,
+   "coste": 0
+  },
+  "patada": {
+   "nombre": "Patada creciente",
+   "alcance": 1.45,
+   "por_rival": {
+    "remache": 1.65,
+    "vertice": 1.45,
+    "titan": 1.65,
+    "volt": 1.45,
+    "pyrax": 1.65,
+    "frost": 1.45,
+    "spectre": 1.45,
+    "gravitas": 1.65
+   },
+   "danio": 11,
+   "tot": 0.6,
+   "coste": 0
+  },
+  "tecnica": {
+   "nombre": "Salto holográfico",
+   "alcance": 2.81,
+   "por_rival": {
+    "remache": 3.06,
+    "vertice": 2.81,
+    "titan": 3.06,
+    "volt": 2.81,
+    "pyrax": 3.06,
+    "frost": 2.81,
+    "spectre": 2.81,
+    "gravitas": 3.06
+   },
+   "danio": 10,
+   "tot": 0.6,
+   "coste": 25
+  },
+  "ligero2": {
+   "nombre": "Reflejo",
+   "alcance": 1.42,
+   "por_rival": {
+    "remache": 1.5,
+    "vertice": 1.42,
+    "titan": 1.5,
+    "volt": 1.42,
+    "pyrax": 1.5,
+    "frost": 1.42,
+    "spectre": 1.42,
+    "gravitas": 1.5
+   },
+   "danio": 6,
+   "tot": 0.35,
+   "coste": 0
+  },
+  "super": {
+   "nombre": "Legión espectral",
+   "alcance": 3.7,
+   "por_rival": {
+    "remache": 3.84,
+    "vertice": 3.7,
+    "titan": 3.84,
+    "volt": 3.7,
+    "pyrax": 3.84,
+    "frost": 3.7,
+    "spectre": 3.7,
+    "gravitas": 3.84
+   },
+   "danio": 4,
+   "tot": 0.73,
+   "coste": 0
+  }
+ },
+ "gravitas": {
+  "ligero": {
+   "nombre": "Pulso",
+   "alcance": 1.48,
+   "por_rival": {
+    "remache": 1.62,
+    "vertice": 1.48,
+    "titan": 1.62,
+    "volt": 1.48,
+    "pyrax": 1.62,
+    "frost": 1.48,
+    "spectre": 1.48,
+    "gravitas": 1.62
+   },
+   "danio": 6,
+   "tot": 0.4,
+   "coste": 0
+  },
+  "pesado": {
+   "nombre": "Prensa orbital",
+   "alcance": 1.32,
+   "por_rival": {
+    "remache": 1.76,
+    "vertice": 1.32,
+    "titan": 1.76,
+    "volt": 1.32,
+    "pyrax": 1.76,
+    "frost": 1.32,
+    "spectre": 1.32,
+    "gravitas": 1.76
+   },
+   "danio": 15,
+   "tot": 0.81,
+   "coste": 0
+  },
+  "patada": {
+   "nombre": "Barrido de masa",
+   "alcance": 1.28,
+   "por_rival": {
+    "remache": 1.13,
+    "vertice": 1.28,
+    "titan": 1.13,
+    "volt": 1.28,
+    "pyrax": 1.13,
+    "frost": 1.28,
+    "spectre": 1.28,
+    "gravitas": 1.13
+   },
+   "danio": 9,
+   "tot": 0.64,
+   "coste": 0
+  },
+  "tecnica": {
+   "nombre": "Pozo gravitatorio",
+   "alcance": 3.09,
+   "por_rival": {
+    "remache": 3.28,
+    "vertice": 3.09,
+    "titan": 3.28,
+    "volt": 3.09,
+    "pyrax": 3.28,
+    "frost": 3.09,
+    "spectre": 3.09,
+    "gravitas": 3.28
+   },
+   "danio": 7,
+   "tot": 0.7,
+   "coste": 25
+  },
+  "ligero2": {
+   "nombre": "Contrapulso",
+   "alcance": 1.58,
+   "por_rival": {
+    "remache": 1.79,
+    "vertice": 1.58,
+    "titan": 1.79,
+    "volt": 1.58,
+    "pyrax": 1.79,
+    "frost": 1.58,
+    "spectre": 1.58,
+    "gravitas": 1.79
+   },
+   "danio": 8,
+   "tot": 0.45,
+   "coste": 0
+  },
+  "super": {
+   "nombre": "Singularidad",
+   "alcance": 2.69,
+   "por_rival": {
+    "remache": 2.9,
+    "vertice": 2.69,
+    "titan": 2.9,
+    "volt": 2.69,
+    "pyrax": 2.9,
+    "frost": 2.69,
+    "spectre": 2.69,
+    "gravitas": 2.9
+   },
+   "danio": 4,
+   "tot": 0.95,
+   "coste": 0
+  }
+ }
+}

@@ -1,0 +1,575 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 330670497, guid: a7c8ed169960a6d09f38393641221f85, type: 3}
+  m_Name: Controles
+  m_EditorClassIdentifier:
+  m_ActionMaps:
+  - m_Name: Combate
+    m_Id: 976a346e-0ebd-4eeb-a4b0-b52332ca8e6e
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Mover
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 47598d06-b3df-4a49-a1b4-41d020e47b71
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Ligero
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 7716d3eb-1ebc-4299-83e5-63417e3c3811
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Pesado
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 9bc0e75c-58df-40f8-b018-642807ab97e4
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Patada
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 68abdde2-043b-4863-9b93-b7f09ebcc768
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Tecnica
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 57389735-2ae1-4e5f-81ae-594de939e2dd
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Super
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 7566c83c-1848-405c-a330-f8506107e2a2
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Bloqueo
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 5b334694-b0f7-4c18-8c93-1a8584725502
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Esquiva
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 96ead9bb-411e-429f-8a5c-6a3f437cc970
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Pausa
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 8076743c-a76f-499a-85f9-8baddad90be4
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Reiniciar
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: fe016ae5-d415-4030-b47b-086df4df644f
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Zonas
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: e3b54155-5a37-4100-9e3b-94a07c09ceb4
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: 2DVector
+      m_Id: c6aa716f-a2d7-4182-8c7c-7f836d40742c
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Mover
+      m_Flags: 4
+    - m_Name: Up
+      m_Id: 10c87972-6c0f-4ab2-a794-3de84ae66b2c
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Mover
+      m_Flags: 8
+    - m_Name: Down
+      m_Id: 876e7889-59e6-4bd6-8ffc-d1df9071b191
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Mover
+      m_Flags: 8
+    - m_Name: Left
+      m_Id: e9a83007-fb14-4242-a887-047cd3fc24dc
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Mover
+      m_Flags: 8
+    - m_Name: Right
+      m_Id: 0fa9492b-972c-4f77-9afb-85a72b5c0f1a
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Mover
+      m_Flags: 8
+    - m_Name: 2DVector
+      m_Id: 2d47f763-b841-4b29-8427-d3885395642b
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Mover
+      m_Flags: 4
+    - m_Name: Up
+      m_Id: 7f7a8351-ef28-4954-a4b3-2b4ee97d98bd
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Mover
+      m_Flags: 8
+    - m_Name: Down
+      m_Id: 0dc970a5-e1cc-478e-8f5b-40725b69df6b
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Mover
+      m_Flags: 8
+    - m_Name: Left
+      m_Id: 90317b1f-5b54-4b7f-a520-a0199d6f0eb7
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Mover
+      m_Flags: 8
+    - m_Name: Right
+      m_Id: 3222dbd3-9a6e-492a-a55a-af9bdaf3f56b
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Mover
+      m_Flags: 8
+    - m_Name:
+      m_Id: 114aa44b-cbc5-4e3a-bf11-86b842005126
+      m_Path: '<Gamepad>/leftStick'
+      m_Interactions:
+      m_Processors: StickDeadzone(min=0.2,max=0.95)
+      m_Groups: Mando
+      m_Action: Mover
+      m_Flags: 0
+    - m_Name:
+      m_Id: b7f96469-05d3-48c1-9bbc-05dae84b9b6e
+      m_Path: '<Gamepad>/dpad'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Mover
+      m_Flags: 0
+    - m_Name:
+      m_Id: 76cec48b-9c87-4535-a784-95e8d3142569
+      m_Path: '<Keyboard>/j'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Ligero
+      m_Flags: 0
+    - m_Name:
+      m_Id: de3cf3e9-010c-4f99-b1bc-70ea798e6178
+      m_Path: '<Gamepad>/buttonWest'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Ligero
+      m_Flags: 0
+    - m_Name:
+      m_Id: ff85b5c9-9bad-4beb-ae35-a3b5e14ed56a
+      m_Path: '<Keyboard>/k'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Pesado
+      m_Flags: 0
+    - m_Name:
+      m_Id: fbd31013-19fe-46e3-abc8-b1f278f69afe
+      m_Path: '<Gamepad>/buttonNorth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Pesado
+      m_Flags: 0
+    - m_Name:
+      m_Id: a042a1db-ad9f-4f94-b8c7-550367fc2a76
+      m_Path: '<Keyboard>/l'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Patada
+      m_Flags: 0
+    - m_Name:
+      m_Id: ca574f40-9368-47e2-b2b7-cc8feb1578af
+      m_Path: '<Gamepad>/buttonSouth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Patada
+      m_Flags: 0
+    - m_Name:
+      m_Id: dd40a81f-5ec0-4b44-b6d8-30fa8ac739b3
+      m_Path: '<Keyboard>/i'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Tecnica
+      m_Flags: 0
+    - m_Name:
+      m_Id: a38f38fd-6828-42eb-8178-26c8e4dd7f76
+      m_Path: '<Gamepad>/buttonEast'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Tecnica
+      m_Flags: 0
+    - m_Name:
+      m_Id: e766a400-7463-4314-aebf-55104cf39cc8
+      m_Path: '<Keyboard>/o'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Super
+      m_Flags: 0
+    - m_Name:
+      m_Id: a136062f-7399-4b50-a9e5-f787024f5866
+      m_Path: '<Gamepad>/rightTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Super
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3467d774-15f6-43e7-b46b-148377c50a5e
+      m_Path: '<Keyboard>/leftShift'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Bloqueo
+      m_Flags: 0
+    - m_Name:
+      m_Id: 11c3da7a-7a8f-49a4-9bf6-5a44036391ef
+      m_Path: '<Gamepad>/rightShoulder'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Bloqueo
+      m_Flags: 0
+    - m_Name:
+      m_Id: f5e7852e-0095-4c35-b0b7-12c4d4621e4d
+      m_Path: '<Gamepad>/leftTrigger'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Bloqueo
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1d126aef-f6f9-4048-b282-ce0e0156811a
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Esquiva
+      m_Flags: 0
+    - m_Name:
+      m_Id: 8092cdfe-b047-4024-b018-80df70dcfce2
+      m_Path: '<Gamepad>/leftShoulder'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Esquiva
+      m_Flags: 0
+    - m_Name:
+      m_Id: 3682bf0a-ebbc-4cbf-9079-3263485f23de
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Pausa
+      m_Flags: 0
+    - m_Name:
+      m_Id: 648169b6-4d54-4fa9-bc33-3781d8e1bdfa
+      m_Path: '<Gamepad>/start'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Pausa
+      m_Flags: 0
+    - m_Name:
+      m_Id: 1ad90667-40ee-46e6-9d0f-072d95a61cfa
+      m_Path: '<Keyboard>/r'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Reiniciar
+      m_Flags: 0
+    - m_Name:
+      m_Id: a8e5f9d6-191c-4c6d-ba3b-0174e4847f7b
+      m_Path: '<Gamepad>/select'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Reiniciar
+      m_Flags: 0
+    - m_Name:
+      m_Id: b0248c10-baea-4ddb-9c3b-08b2bcd32e82
+      m_Path: '<Keyboard>/f2'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Zonas
+      m_Flags: 0
+    - m_Name:
+      m_Id: 7e105e25-600f-4a47-9593-a7b0628f202e
+      m_Path: '<Gamepad>/rightStickPress'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Zonas
+      m_Flags: 0
+  - m_Name: Menu
+    m_Id: f195deaa-04e8-4f9d-ad31-e7bfefc01bef
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Navegar
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 0f5049a1-a559-4de1-98dc-5cb087846fb5
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 1
+    - m_Name: Aceptar
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 2bf4dc72-16a6-43d9-80ff-717766a94091
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    - m_Name: Volver
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 03c2cf70-badf-4efe-b4de-46e9f2c3e3b1
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name: 2DVector
+      m_Id: 619d96e7-8104-488d-acc2-cff660828512
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navegar
+      m_Flags: 4
+    - m_Name: Up
+      m_Id: 94e1a36f-36be-4bbd-8aa4-72f95b5469a4
+      m_Path: '<Keyboard>/w'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Navegar
+      m_Flags: 8
+    - m_Name: Down
+      m_Id: 2834829b-c738-4863-b182-78d87763d93d
+      m_Path: '<Keyboard>/s'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Navegar
+      m_Flags: 8
+    - m_Name: Left
+      m_Id: adf21a73-b6d5-4925-a68e-02447e070182
+      m_Path: '<Keyboard>/a'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Navegar
+      m_Flags: 8
+    - m_Name: Right
+      m_Id: 9329c998-a1aa-429c-ac3e-4375348e9518
+      m_Path: '<Keyboard>/d'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Navegar
+      m_Flags: 8
+    - m_Name: 2DVector
+      m_Id: a8641c96-c2bf-4f78-a048-78f5346fec0c
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Navegar
+      m_Flags: 4
+    - m_Name: Up
+      m_Id: d6fba40f-61e0-49c4-957a-5b51d02dca3b
+      m_Path: '<Keyboard>/upArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Navegar
+      m_Flags: 8
+    - m_Name: Down
+      m_Id: 4587ee82-9fc0-4546-bd72-e0593d64a1ff
+      m_Path: '<Keyboard>/downArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Navegar
+      m_Flags: 8
+    - m_Name: Left
+      m_Id: cc7d55de-20e8-4858-9280-07aced762572
+      m_Path: '<Keyboard>/leftArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Navegar
+      m_Flags: 8
+    - m_Name: Right
+      m_Id: 23b895e7-a7ee-4cff-a052-77548e1d637d
+      m_Path: '<Keyboard>/rightArrow'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Navegar
+      m_Flags: 8
+    - m_Name:
+      m_Id: 1a99b60b-09e0-4a82-9647-f0bbc18028b5
+      m_Path: '<Gamepad>/leftStick'
+      m_Interactions:
+      m_Processors: StickDeadzone(min=0.35,max=0.95)
+      m_Groups: Mando
+      m_Action: Navegar
+      m_Flags: 0
+    - m_Name:
+      m_Id: 725dab62-e485-47c5-8d56-e3f6b07e3ea8
+      m_Path: '<Gamepad>/dpad'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Navegar
+      m_Flags: 0
+    - m_Name:
+      m_Id: a305a3c6-ac07-4fa7-a290-45f9c8ad9594
+      m_Path: '<Keyboard>/enter'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Aceptar
+      m_Flags: 0
+    - m_Name:
+      m_Id: e083eacb-e564-4483-874c-023e13e998f6
+      m_Path: '<Gamepad>/buttonSouth'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Aceptar
+      m_Flags: 0
+    - m_Name:
+      m_Id: b88d3659-2b8d-4ca6-a6f1-781fae46c49e
+      m_Path: '<Keyboard>/numpadEnter'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Aceptar
+      m_Flags: 0
+    - m_Name:
+      m_Id: 621e6d3a-f8a5-4855-b465-31b1a1cf079c
+      m_Path: '<Keyboard>/j'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Aceptar
+      m_Flags: 0
+    - m_Name:
+      m_Id: ffa04ffc-4537-467e-9341-e9597c9f49a2
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Aceptar
+      m_Flags: 0
+    - m_Name:
+      m_Id: 19d4d080-49ca-4d83-a410-d94e2080b6c5
+      m_Path: '<Keyboard>/escape'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Volver
+      m_Flags: 0
+    - m_Name:
+      m_Id: 2ddfcf25-9896-45d9-a99f-6bd0624f3082
+      m_Path: '<Gamepad>/buttonEast'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Mando
+      m_Action: Volver
+      m_Flags: 0
+    - m_Name:
+      m_Id: 53a77c16-0f19-4af9-8753-75129eff860f
+      m_Path: '<Keyboard>/backspace'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Teclado
+      m_Action: Volver
+      m_Flags: 0
+  m_ControlSchemes:
+  - m_Name: Teclado
+    m_BindingGroup: Teclado
+    m_DeviceRequirements:
+    - m_ControlPath: '<Keyboard>'
+      m_Flags: 0
+    - m_ControlPath: '<Mouse>'
+      m_Flags: 1
+  - m_Name: Mando
+    m_BindingGroup: Mando
+    m_DeviceRequirements:
+    - m_ControlPath: '<Gamepad>'
+      m_Flags: 0
+  m_IsProjectWide: 0

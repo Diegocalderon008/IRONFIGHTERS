@@ -1,0 +1,472 @@
+{
+"Remache_Arranque": [
+0.112,
+0.283,
+"Pie.L"
+],
+"Remache_Avance": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Remache_AvanceDer": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Remache_AvanceIzq": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Remache_Bloqueo": [
+0.056,
+0.017,
+"Mano.R"
+],
+"Remache_BloqueoImpacto": [
+0.107,
+0.017,
+"Mano.L"
+],
+"Remache_Coz": [
+0.111,
+0.067,
+"Pie.L"
+],
+"Remache_CozFallo": [
+0.117,
+0.4,
+"Pie.L"
+],
+"Remache_Derribo": [
+0.434,
+0.017,
+"Mano.L"
+],
+"Remache_Esquiva": [
+0.086,
+0.083,
+"Pie.R"
+],
+"Remache_EsquivaAtras": [
+0.104,
+0.283,
+"Mano.L"
+],
+"Remache_EsquivaIzq": [
+0.086,
+0.083,
+"Pie.L"
+],
+"Remache_Frenado": [
+0.097,
+0.117,
+"Mano.L"
+],
+"Remache_Fundicion_Bloqueado": [
+0.714,
+0.55,
+"Antebrazo.R"
+],
+"Remache_Fundicion_Fallo": [
+0.714,
+0.55,
+"Antebrazo.R"
+],
+"Remache_Fundicion_Inicio": [
+0.714,
+0.55,
+"Antebrazo.R"
+],
+"Remache_Fundicion_Secuencia": [
+0.306,
+0.467,
+"Antebrazo.R"
+],
+"Remache_GiroDer": [
+0.191,
+0.183,
+"Pie.R"
+],
+"Remache_GiroIzq": [
+0.165,
+0.183,
+"Pie.L"
+],
+"Remache_Guardia": [
+0.001,
+2.317,
+"Mano.L"
+],
+"Remache_ImpactoAlto": [
+0.15,
+0.017,
+"Mano.L"
+],
+"Remache_ImpactoAltoDer": [
+0.314,
+0.017,
+"Mano.R"
+],
+"Remache_ImpactoAltoIzq": [
+0.343,
+0.017,
+"Mano.L"
+],
+"Remache_ImpactoCuerpo": [
+0.41,
+0.017,
+"Mano.L"
+],
+"Remache_ImpactoFuerte": [
+0.516,
+0.033,
+"Antebrazo.R"
+],
+"Remache_ImpactoPierna": [
+0.18,
+0.017,
+"Mano.L"
+],
+"Remache_Intro": [
+0.048,
+1.017,
+"Mano.L"
+],
+"Remache_KO": [
+0.386,
+0.033,
+"Antebrazo.R"
+],
+"Remache_LateralDer": [
+0.061,
+0.15,
+"Pie.L"
+],
+"Remache_LateralIzq": [
+0.061,
+0.483,
+"Pie.R"
+],
+"Remache_Levantada": [
+0.133,
+0.317,
+"Antebrazo.L"
+],
+"Remache_LevantadaEspalda": [
+0.118,
+0.483,
+"Antebrazo.L"
+],
+"Remache_Ligero": [
+0.121,
+0.017,
+"Mano.L"
+],
+"Remache_Ligero2": [
+0.147,
+0.25,
+"Antebrazo.R"
+],
+"Remache_Ligero2Fallo": [
+0.124,
+0.133,
+"Mano.R"
+],
+"Remache_LigeroFallo": [
+0.121,
+0.017,
+"Mano.L"
+],
+"Remache_Piston": [
+0.468,
+0.4,
+"Antebrazo.R"
+],
+"Remache_PistonFallo": [
+0.468,
+0.4,
+"Antebrazo.R"
+],
+"Remache_Prensa": [
+0.533,
+0.033,
+"Antebrazo.R"
+],
+"Remache_PrensaFallo": [
+0.533,
+0.033,
+"Antebrazo.R"
+],
+"Remache_Recibe_Fundicion": [
+1.102,
+0.467,
+"Mano.L"
+],
+"Remache_Recibe_Vectorial": [
+0.798,
+0.767,
+"Antebrazo.R"
+],
+"Remache_Retroceso": [
+0.061,
+0.133,
+"Pie.L"
+],
+"Remache_RetrocesoDer": [
+0.061,
+0.15,
+"Pie.L"
+],
+"Remache_RetrocesoIzq": [
+0.061,
+0.483,
+"Pie.R"
+],
+"Remache_Rotura": [
+0.51,
+0.033,
+"Antebrazo.L"
+],
+"Remache_Victoria": [
+0.137,
+0.15,
+"Antebrazo.R"
+],
+"Vertice_Arranque": [
+0.144,
+0.283,
+"Pie.L"
+],
+"Vertice_Avance": [
+0.061,
+0.783,
+"Pie.R"
+],
+"Vertice_AvanceDer": [
+0.061,
+0.25,
+"Pie.L"
+],
+"Vertice_AvanceIzq": [
+0.061,
+0.833,
+"Pie.R"
+],
+"Vertice_Bloqueo": [
+0.075,
+0.017,
+"Antebrazo.R"
+],
+"Vertice_BloqueoImpacto": [
+0.098,
+0.017,
+"Mano.L"
+],
+"Vertice_Compas": [
+0.172,
+0.067,
+"Pie.L"
+],
+"Vertice_CompasFallo": [
+0.172,
+0.067,
+"Pie.L"
+],
+"Vertice_Derribo": [
+0.413,
+0.017,
+"Mano.L"
+],
+"Vertice_Esquiva": [
+0.122,
+0.083,
+"Pie.R"
+],
+"Vertice_EsquivaAtras": [
+0.124,
+0.25,
+"Pie.R"
+],
+"Vertice_EsquivaIzq": [
+0.122,
+0.083,
+"Pie.L"
+],
+"Vertice_Frenado": [
+0.063,
+0.117,
+"Mano.L"
+],
+"Vertice_Gancho": [
+0.554,
+0.333,
+"Mano.R"
+],
+"Vertice_GanchoFallo": [
+0.554,
+0.333,
+"Mano.R"
+],
+"Vertice_GiroDer": [
+0.17,
+0.183,
+"Pie.R"
+],
+"Vertice_GiroIzq": [
+0.166,
+0.183,
+"Pie.L"
+],
+"Vertice_Guardia": [
+0.001,
+2.267,
+"Mano.L"
+],
+"Vertice_ImpactoAlto": [
+0.128,
+0.017,
+"Mano.L"
+],
+"Vertice_ImpactoAltoDer": [
+0.251,
+0.017,
+"Mano.R"
+],
+"Vertice_ImpactoAltoIzq": [
+0.274,
+0.017,
+"Mano.L"
+],
+"Vertice_ImpactoCuerpo": [
+0.341,
+0.017,
+"Mano.L"
+],
+"Vertice_ImpactoFuerte": [
+0.414,
+0.017,
+"Antebrazo.R"
+],
+"Vertice_ImpactoPierna": [
+0.164,
+0.017,
+"Mano.L"
+],
+"Vertice_Intro": [
+0.043,
+1.017,
+"Mano.L"
+],
+"Vertice_KO": [
+0.368,
+0.017,
+"Antebrazo.R"
+],
+"Vertice_LateralDer": [
+0.061,
+0.217,
+"Pie.L"
+],
+"Vertice_LateralIzq": [
+0.061,
+0.217,
+"Pie.L"
+],
+"Vertice_Levantada": [
+0.096,
+0.35,
+"Mano.L"
+],
+"Vertice_LevantadaEspalda": [
+0.137,
+0.567,
+"Pie.R"
+],
+"Vertice_Ligero": [
+0.085,
+0.217,
+"Mano.L"
+],
+"Vertice_Ligero2": [
+0.256,
+0.133,
+"Mano.R"
+],
+"Vertice_Ligero2Fallo": [
+0.256,
+0.133,
+"Mano.R"
+],
+"Vertice_LigeroFallo": [
+0.119,
+0.183,
+"Antebrazo.L"
+],
+"Vertice_Quiebro": [
+0.147,
+0.15,
+"Pie.R"
+],
+"Vertice_QuiebroIzq": [
+0.147,
+0.15,
+"Pie.L"
+],
+"Vertice_Recibe_Fundicion": [
+1.087,
+0.467,
+"Mano.L"
+],
+"Vertice_Recibe_Vectorial": [
+0.796,
+1.2,
+"Mano.L"
+],
+"Vertice_Retroceso": [
+0.061,
+0.633,
+"Pie.R"
+],
+"Vertice_RetrocesoDer": [
+0.061,
+0.233,
+"Pie.L"
+],
+"Vertice_RetrocesoIzq": [
+0.061,
+0.783,
+"Pie.R"
+],
+"Vertice_Rotura": [
+0.413,
+0.033,
+"Antebrazo.R"
+],
+"Vertice_Vectorial_Bloqueado": [
+0.653,
+0.3,
+"Antebrazo.R"
+],
+"Vertice_Vectorial_Fallo": [
+0.77,
+0.617,
+"Mano.R"
+],
+"Vertice_Vectorial_Inicio": [
+0.653,
+0.3,
+"Antebrazo.R"
+],
+"Vertice_Vectorial_Secuencia": [
+0.669,
+1.2,
+"Mano.R"
+],
+"Vertice_Victoria": [
+0.162,
+0.4,
+"Antebrazo.L"
+]
+}

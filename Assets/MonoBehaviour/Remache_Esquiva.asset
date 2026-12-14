@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03fe2323046f4247117b58251fb217fd, type: 3}
+  m_Name: Remache_Esquiva
+  m_EditorClassIdentifier:
+  id: remache_esquiva
+  nombre: Paso lateral
+  funcion: Paso corto a un lado rodeando al rival. Pesado, pero saca la cabeza de la línea; si el golpe falla, la contra está servida.
+  entrada: 0
+  tipo: 1
+  altura: 0
+  clip: Esquiva
+  clipFallo:
+  clipBloqueado:
+  mezclaEntrada: 0.03
+  inicioEnlace: 0
+  anticipacion: 0.04
+  activo: 0.22
+  recuperacion: 0.12
+  recuperacionExtraFallo: 0
+  recuperacionExtraBloqueo: 0
+  hueso: Pelvis
+  offsetHueso: {x: 0, y: 0, z: 0}
+  radio: 0.1
+  alcance: 0.6
+  alcances: []
+  avance: 0
+  avanceFallo: 0
+  seguimiento: 220
+  seguimientoHasta: 0.6
+  danio: 0
+  danioBloqueo: 0
+  aturdimiento: 0
+  aturdimientoBloqueo: 0
+  empuje: 0
+  empujeBloqueo: 0
+  costeEnergia: 0
+  desgasteGuardia: 0
+  pesado: 0
+  derriba: 0
+  derribaEnContra: 0
+  imparable: 0
+  armadura: 0
+  barridoLateral: 0
+  desplazamiento: {x: 0.75, y: 0}
+  rodear: 1
+  invulnerableDesde: 0.08133334
+  invulnerableHasta: 0.38
+  enlaces: []
+  cancelEsquivaDesde: -1
+  sonidoCarga:
+  sonidoBarrido:
+  clipAnticipacion: 0.04
+  clipActivo: 0.22

@@ -1,0 +1,45 @@
+﻿ID;Área;Prueba;Método;Resultado;Evidencia
+T01;Proyecto;Copia de seguridad completa antes del QA;Copia del árbol del proyecto;Aprobado;Copia_Seguridad_Pre_QA.zip
+T02;Proyecto;El proyecto abre y compila en Unity 6000.0.5f1;Requiere Unity Editor;No probado;No hay Unity en el entorno de auditoría
+T03;Proyecto;Paquetes HDRP e Input System declarados en el manifest;Lectura de Packages/manifest.json;Fallido;"BUG-01: solo módulos integrados; HDRP/Input System están como DLL en Assets/Plugins"
+T04;Proyecto;Shaders HDRP reales (no «dummy» de AssetRipper);Inspección de Assets/Shader (176);Fallido;BUG-01: preexistente en el export, afecta a todo el juego
+T05;Proyecto;Build de Windows (.exe) generada;Requiere Unity Editor;No probado;Imposible sin Unity
+T06;Datos;Referencias GUID de assets nuevos y modificados;Resolución contra los .meta del proyecto;Aprobado;6489 referencias en 556 archivos, 0 rotas
+T07;Datos;YAML de Unity legible;Parser YAML (CSafeLoader);Aprobado;153 archivos, 0 errores
+T08;Datos;Cada robot tiene todos los clips de sus movimientos, combos, súper y reacciones a los 8 súper;Cruce RobotData/MoveData/SuperData;Aprobado;8/8 robots, 0 clips faltantes
+T09;Datos;Archivos originales: solo cambian los justificados;Diff MD5 contra el export original;Aprobado;12 modificados (lista en sección E), 0 eliminados, escenas intactas
+T10;Código;APIs usadas por el código nuevo existen con firma compatible;Revisión contra el código fuente del juego;Aprobado;UIKit, MenuArt, CombatDirector, Fighter, HangarStage, Fx, UISprites, PoseSignals
+T11;Código;Llaves y paréntesis equilibrados en scripts tocados;Análisis léxico;Aprobado;15 archivos .cs
+T12;Código;Hologramas (Volt/Spectre) dibujan todas las submallas;Revisión de ExpansionFx.Snapshot;Aprobado tras corrección;BUG-02 corregido
+T13;Código;Alcance usado por IA/esquivas frente a robots nuevos;Revisión de MoveData.AlcanceContra;Aprobado tras corrección;BUG-05 corregido
+T14;Código;Pruebas automáticas originales de la selección siguen siendo válidas;Revisión de QARunner (versus por menús, unión, CPU);Aprobado;"Picks/Confirmed/cursor compatibles; Other() genérico"
+T15;Código;Compilación C# sin errores;Requiere compilador de Unity;No probado;Queda un aviso conocido: MenuFlow.BuildColumn sin usar
+T16;Modelos;Mallas: sin NaN, sin índices fuera de rango, sin submallas vacías, AABB correcta;Lectura del .asset tal como lo leerá Unity;Aprobado;129 mallas, 167.732 triángulos
+T17;Modelos;Sin triángulos degenerados;Área por triángulo;Aprobado tras corrección;BUG-03: 13.504 eliminados
+T18;Modelos;Normales unitarias;Norma de cada normal;Aprobado tras corrección;BUG-04: 612 en Frost
+T19;Modelos;Caras invertidas / triángulos duplicados;Normal geométrica frente a normal de vértice;Aprobado;0 / 0 en los 6 robots
+T20;Modelos;Piezas separadas del cuerpo;Distancia superficie-superficie entre piezas;Aprobado;Aviso inicial en muñecas de Titan descartado: hueco real 0,3 mm
+T21;Modelos;Ningún renderer original visible bajo el modelo nuevo;Reconstrucción del prefab;Aprobado;0 en los 6 prefabs
+T22;Animación;Piezas bajo el suelo en clips de pie (tolerancia del juego: 3 cm);FK + geometría real, 318 clips;Aprobado tras corrección;BUG-07: Titan 9,5 cm, ahora 2,5 cm
+T23;Animación;Manos atravesando el torso;FK + volumen del pecho;Aprobado;0 casos
+T24;Animación;Saltos bruscos de articulación (máximo de los clips originales: 1,10 m/fotograma);FK fotograma a fotograma, 318 nuevos frente a 94 originales;Aprobado tras corrección;"BUG-06: 16 clips a 1,40 m; ahora máximo 1.125 m (heredado del clip original)"
+T25;Animación;Cuaterniones sin cambio de hemisferio entre claves;Producto escalar entre claves;Aprobado;0 casos en nuevos y originales
+T26;Animación;Reacciones al súper terminan en la pose de levantarse;Último fotograma frente a LevantadaEspalda;Aprobado;Diferencia máxima 8,5°, absorbida por la mezcla del juego
+T27;Combate;Alcances de los 6 robots dentro de la escala original;Datos calibrados por rival;Aprobado;"Golpes 1,28-1,93 m (originales 1,14-1,89); técnicas a distancia 2,6-3,3 m"
+T28;Combate;Súper: el golpe toca a la víctima en cada impacto;Pistas + clips, frente a Remache y Vértice;Aprobado con observación;OBS-02: 3 impactos de energía a distancia, intencionados
+T29;Combate;Daño total del súper equilibrado (originales 34-30);Suma de impactos;Aprobado;Nuevos 30-36
+T30;Combate;Planos de cámara del súper fuera de los robots;Distancia cámara-robot por plano;Aprobado;Mínimo 1,1 m
+T31;Combate;Cada movimiento conecta y hace daño en combate real;Modo nuevo -qaexpansion;No probado;Listo para ejecutar con el .exe
+T32;Combate;Súper en ambos sentidos, víctima se levanta, sin bloqueos;-qaexpansion (AuditMirror + versus);No probado;Listo para ejecutar con el .exe
+T33;Combate;IA juega con los 6 robots sin quedarse bloqueada;Requiere ejecución;No probado;
+T34;Audio;Cobertura de sonidos, sin archivos mudos ni saturados;Análisis de 482 WAV;Aprobado;Pico máx. 0.97, 0 mudos, 0 saturados
+T35;Audio;Volumen coherente con los originales;RMS mediano;Aprobado;-18.6 dB frente a -17.4 dB
+T36;Interfaz;Rejilla de selección no tapa la barra de ayudas (1920×1080);Cálculo de rectángulos;Aprobado;"Rejilla y 74-234 px; ayudas y 32-76 px (texto anclado abajo)"
+T37;Interfaz;Selección en otras resoluciones (16:10, 21:9, 4:3);Requiere ejecución;No probado;
+T38;Interfaz;Ratón, teclado y mando en la selección;Requiere ejecución;No probado;Cubierto en parte por -qa (pruebas originales)
+T39;Rendimiento;Coste estático de render;Triángulos, draw calls, texturas;Aprobado con observación;OBS-03
+T40;Rendimiento;FPS y memoria en combate;-perf con -robot1/-robot2 (añadido);No probado;Requiere el .exe
+T41;Regresión;Robots originales: datos, clips y modelos sin cambios;Diff MD5;Aprobado;Solo +6 clips de reacción en Remache/Vertice.asset
+T43;Render;El juego se ve con el render integrado (menú, arenas, robots, efectos);Requiere Unity;No probado;"Cambio hecho tras la pantalla negra; pendiente de confirmar en tu editor"
+T44;Modelos;Capas de material de los robots nuevos (color de vértice);Lectura de las mallas;Aprobado tras corrección;BUG-09
+T42;Regresión;Menú principal, escenarios, cámaras, sonidos originales sin cambios;Diff MD5;Aprobado;0 cambios en escenas, audio original y ProjectSettings

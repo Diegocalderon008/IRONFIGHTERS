@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03fe2323046f4247117b58251fb217fd, type: 3}
+  m_Name: Frost_Ligero
+  m_EditorClassIdentifier:
+  id: frost_esquirla
+  nombre: Esquirla
+  funcion: Directo de izquierda medido al milímetro. Encadena con el cristal o con la patada polar.
+  entrada: 1
+  tipo: 0
+  altura: 0
+  clip: Ligero
+  clipFallo: LigeroFallo
+  clipBloqueado: 
+  mezclaEntrada: 0.05
+  inicioEnlace: 0
+  anticipacion: 0.1
+  activo: 0.05
+  recuperacion: 0.18
+  recuperacionExtraFallo: 0.08
+  recuperacionExtraBloqueo: 0
+  hueso: Mano.L
+  offsetHueso: {x: 0, y: -0.08, z: 0.01}
+  radio: 0.11
+  alcance: 1.46
+  alcances:
+  - rival: remache
+    alcance: 1.53
+  - rival: vertice
+    alcance: 1.46
+  - rival: titan
+    alcance: 1.53
+  - rival: volt
+    alcance: 1.46
+  - rival: pyrax
+    alcance: 1.53
+  - rival: frost
+    alcance: 1.46
+  - rival: spectre
+    alcance: 1.46
+  - rival: gravitas
+    alcance: 1.53
+  avance: 0.08
+  avanceFallo: 0
+  seguimiento: 220
+  seguimientoHasta: 0.65
+  danio: 5
+  danioBloqueo: 1
+  aturdimiento: 0.32
+  aturdimientoBloqueo: 0.14
+  empuje: 0.08
+  empujeBloqueo: 0.1
+  costeEnergia: 0
+  desgasteGuardia: 5
+  pesado: 0
+  derriba: 0
+  derribaEnContra: 0
+  imparable: 0
+  armadura: 0
+  barridoLateral: 0
+  desplazamiento: {x: 0, y: 0}
+  rodear: 0
+  invulnerableDesde: 0
+  invulnerableHasta: 0
+  enlaces:
+  - entrada: 1
+    destino: {fileID: 11400000, guid: 68d42a257453b9a9df73ad65f8824b60, type: 2}
+    desde: 0.1
+    hasta: 0.29
+    soloSiToca: 0
+    funcion: Esquirla → Cristal.
+  - entrada: 3
+    destino: {fileID: 11400000, guid: 5f6ed358b730f6f831101e16bb9aa1f2, type: 2}
+    desde: 0.1
+    hasta: 0.3
+    soloSiToca: 1
+    funcion: Esquirla → Patada polar.
+  cancelEsquivaDesde: 0.05
+  sonidoCarga: 
+  sonidoBarrido: 
+  clipAnticipacion: 0.1
+  clipActivo: 0.05

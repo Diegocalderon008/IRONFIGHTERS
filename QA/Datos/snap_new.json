@@ -1,0 +1,1592 @@
+{
+"Frost_Arranque": [
+0.142,
+0.283,
+"Pie.L"
+],
+"Frost_Avance": [
+0.062,
+0.783,
+"Pie.R"
+],
+"Frost_AvanceDer": [
+0.061,
+0.25,
+"Pie.L"
+],
+"Frost_AvanceIzq": [
+0.061,
+0.833,
+"Pie.R"
+],
+"Frost_Bloqueo": [
+0.074,
+0.017,
+"Antebrazo.R"
+],
+"Frost_BloqueoImpacto": [
+0.098,
+0.017,
+"Mano.L"
+],
+"Frost_CeroAbsoluto_Fallo": [
+0.432,
+0.317,
+"Antebrazo.R"
+],
+"Frost_CeroAbsoluto_Inicio": [
+0.432,
+0.317,
+"Antebrazo.R"
+],
+"Frost_CeroAbsoluto_Secuencia": [
+0.426,
+1.55,
+"Antebrazo.R"
+],
+"Frost_Congelante": [
+0.466,
+0.2,
+"Antebrazo.R"
+],
+"Frost_Derribo": [
+0.413,
+0.017,
+"Mano.L"
+],
+"Frost_Esquiva": [
+0.12,
+0.083,
+"Pie.R"
+],
+"Frost_EsquivaAtras": [
+0.118,
+0.25,
+"Pie.R"
+],
+"Frost_EsquivaIzq": [
+0.12,
+0.083,
+"Pie.L"
+],
+"Frost_Frenado": [
+0.063,
+0.117,
+"Mano.L"
+],
+"Frost_GiroDer": [
+0.162,
+0.183,
+"Pie.R"
+],
+"Frost_GiroIzq": [
+0.157,
+0.183,
+"Pie.L"
+],
+"Frost_Guardia": [
+0.001,
+2.267,
+"Mano.L"
+],
+"Frost_ImpactoAlto": [
+0.128,
+0.017,
+"Mano.L"
+],
+"Frost_ImpactoAltoDer": [
+0.25,
+0.017,
+"Mano.R"
+],
+"Frost_ImpactoAltoIzq": [
+0.273,
+0.017,
+"Mano.L"
+],
+"Frost_ImpactoCuerpo": [
+0.341,
+0.017,
+"Mano.L"
+],
+"Frost_ImpactoFuerte": [
+0.413,
+0.017,
+"Antebrazo.R"
+],
+"Frost_ImpactoPierna": [
+0.164,
+0.017,
+"Mano.L"
+],
+"Frost_Intro": [
+0.043,
+1.017,
+"Mano.L"
+],
+"Frost_KO": [
+0.368,
+0.017,
+"Antebrazo.R"
+],
+"Frost_LateralDer": [
+0.061,
+0.217,
+"Pie.L"
+],
+"Frost_LateralIzq": [
+0.061,
+0.217,
+"Pie.L"
+],
+"Frost_Levantada": [
+0.096,
+0.35,
+"Mano.L"
+],
+"Frost_LevantadaEspalda": [
+0.137,
+0.567,
+"Pie.R"
+],
+"Frost_Ligero": [
+0.356,
+0.1,
+"Mano.L"
+],
+"Frost_Ligero2": [
+0.415,
+0.1,
+"Mano.R"
+],
+"Frost_Ligero2Fallo": [
+0.415,
+0.1,
+"Mano.R"
+],
+"Frost_LigeroFallo": [
+0.356,
+0.1,
+"Mano.L"
+],
+"Frost_Polar": [
+0.465,
+0.2,
+"Pie.L"
+],
+"Frost_PolarFallo": [
+0.465,
+0.2,
+"Pie.L"
+],
+"Frost_Recibe_Cataclismo": [
+0.181,
+1.633,
+"Antebrazo.L"
+],
+"Frost_Recibe_CeroAbsoluto": [
+0.172,
+1.633,
+"Antebrazo.L"
+],
+"Frost_Recibe_Fundicion": [
+1.087,
+0.467,
+"Mano.L"
+],
+"Frost_Recibe_Legion": [
+0.209,
+0.65,
+"Mano.R"
+],
+"Frost_Recibe_Singularidad": [
+0.267,
+1.833,
+"Mano.L"
+],
+"Frost_Recibe_Supernova": [
+0.19,
+0.617,
+"Mano.R"
+],
+"Frost_Recibe_Tormenta": [
+0.182,
+0.25,
+"Mano.L"
+],
+"Frost_Recibe_Vectorial": [
+0.796,
+1.2,
+"Mano.L"
+],
+"Frost_Retroceso": [
+0.061,
+0.65,
+"Pie.R"
+],
+"Frost_RetrocesoDer": [
+0.061,
+0.233,
+"Pie.L"
+],
+"Frost_RetrocesoIzq": [
+0.061,
+0.783,
+"Pie.R"
+],
+"Frost_Rotura": [
+0.413,
+0.033,
+"Antebrazo.R"
+],
+"Frost_Tempano": [
+0.319,
+0.283,
+"Antebrazo.R"
+],
+"Frost_TempanoFallo": [
+0.319,
+0.283,
+"Antebrazo.R"
+],
+"Frost_Victoria": [
+0.063,
+0.017,
+"Mano.L"
+],
+"Gravitas_Arranque": [
+0.111,
+0.283,
+"Pie.L"
+],
+"Gravitas_Avance": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Gravitas_AvanceDer": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Gravitas_AvanceIzq": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Gravitas_Barrido": [
+0.565,
+0.2,
+"Antebrazo.R"
+],
+"Gravitas_BarridoFallo": [
+0.565,
+0.2,
+"Antebrazo.R"
+],
+"Gravitas_Bloqueo": [
+0.055,
+0.017,
+"Mano.R"
+],
+"Gravitas_BloqueoImpacto": [
+0.108,
+0.017,
+"Mano.L"
+],
+"Gravitas_Derribo": [
+0.437,
+0.017,
+"Mano.L"
+],
+"Gravitas_Esquiva": [
+0.085,
+0.083,
+"Pie.R"
+],
+"Gravitas_EsquivaAtras": [
+0.096,
+0.283,
+"Mano.L"
+],
+"Gravitas_EsquivaIzq": [
+0.085,
+0.083,
+"Pie.L"
+],
+"Gravitas_Frenado": [
+0.099,
+0.117,
+"Mano.L"
+],
+"Gravitas_GiroDer": [
+0.181,
+0.183,
+"Pie.R"
+],
+"Gravitas_GiroIzq": [
+0.158,
+0.183,
+"Pie.L"
+],
+"Gravitas_Guardia": [
+0.001,
+2.317,
+"Mano.L"
+],
+"Gravitas_ImpactoAlto": [
+0.15,
+0.017,
+"Mano.L"
+],
+"Gravitas_ImpactoAltoDer": [
+0.313,
+0.017,
+"Mano.R"
+],
+"Gravitas_ImpactoAltoIzq": [
+0.342,
+0.017,
+"Mano.L"
+],
+"Gravitas_ImpactoCuerpo": [
+0.417,
+0.017,
+"Mano.L"
+],
+"Gravitas_ImpactoFuerte": [
+0.514,
+0.033,
+"Antebrazo.R"
+],
+"Gravitas_ImpactoPierna": [
+0.183,
+0.017,
+"Mano.L"
+],
+"Gravitas_Intro": [
+0.048,
+1.017,
+"Mano.L"
+],
+"Gravitas_KO": [
+0.387,
+0.033,
+"Antebrazo.R"
+],
+"Gravitas_LateralDer": [
+0.061,
+0.15,
+"Pie.L"
+],
+"Gravitas_LateralIzq": [
+0.061,
+0.483,
+"Pie.R"
+],
+"Gravitas_Levantada": [
+0.133,
+0.317,
+"Antebrazo.L"
+],
+"Gravitas_LevantadaEspalda": [
+0.12,
+0.483,
+"Antebrazo.L"
+],
+"Gravitas_Ligero": [
+0.234,
+0.117,
+"Mano.L"
+],
+"Gravitas_Ligero2": [
+0.435,
+0.133,
+"Antebrazo.R"
+],
+"Gravitas_Ligero2Fallo": [
+0.435,
+0.133,
+"Antebrazo.R"
+],
+"Gravitas_LigeroFallo": [
+0.234,
+0.117,
+"Mano.L"
+],
+"Gravitas_Pozo": [
+0.256,
+0.533,
+"Antebrazo.L"
+],
+"Gravitas_Prensa": [
+0.315,
+0.333,
+"Mano.L"
+],
+"Gravitas_PrensaFallo": [
+0.315,
+0.333,
+"Mano.L"
+],
+"Gravitas_Recibe_Cataclismo": [
+0.216,
+1.617,
+"Antebrazo.R"
+],
+"Gravitas_Recibe_CeroAbsoluto": [
+0.229,
+1.617,
+"Antebrazo.R"
+],
+"Gravitas_Recibe_Fundicion": [
+1.125,
+0.467,
+"Mano.L"
+],
+"Gravitas_Recibe_Legion": [
+0.252,
+0.65,
+"Mano.R"
+],
+"Gravitas_Recibe_Singularidad": [
+0.333,
+1.833,
+"Mano.L"
+],
+"Gravitas_Recibe_Supernova": [
+0.231,
+1.517,
+"Antebrazo.R"
+],
+"Gravitas_Recibe_Tormenta": [
+0.232,
+0.25,
+"Mano.L"
+],
+"Gravitas_Recibe_Vectorial": [
+0.815,
+1.2,
+"Mano.L"
+],
+"Gravitas_Retroceso": [
+0.061,
+0.133,
+"Pie.L"
+],
+"Gravitas_RetrocesoDer": [
+0.061,
+0.15,
+"Pie.L"
+],
+"Gravitas_RetrocesoIzq": [
+0.061,
+0.483,
+"Pie.R"
+],
+"Gravitas_Rotura": [
+0.511,
+0.033,
+"Antebrazo.L"
+],
+"Gravitas_Singularidad_Fallo": [
+0.242,
+0.45,
+"Mano.L"
+],
+"Gravitas_Singularidad_Inicio": [
+0.242,
+0.45,
+"Mano.L"
+],
+"Gravitas_Singularidad_Secuencia": [
+0.55,
+1.85,
+"Mano.L"
+],
+"Gravitas_Victoria": [
+0.045,
+0.25,
+"Antebrazo.R"
+],
+"Pyrax_Arranque": [
+0.111,
+0.283,
+"Pie.L"
+],
+"Pyrax_Avance": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Pyrax_AvanceDer": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Pyrax_AvanceIzq": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Pyrax_Bloqueo": [
+0.056,
+0.017,
+"Mano.R"
+],
+"Pyrax_BloqueoImpacto": [
+0.107,
+0.017,
+"Mano.L"
+],
+"Pyrax_Derribo": [
+0.435,
+0.017,
+"Mano.L"
+],
+"Pyrax_Detonante": [
+0.38,
+0.2,
+"Pie.L"
+],
+"Pyrax_DetonanteFallo": [
+0.38,
+0.2,
+"Pie.L"
+],
+"Pyrax_Esquiva": [
+0.085,
+0.083,
+"Pie.R"
+],
+"Pyrax_EsquivaAtras": [
+0.094,
+0.283,
+"Mano.L"
+],
+"Pyrax_EsquivaIzq": [
+0.085,
+0.083,
+"Pie.L"
+],
+"Pyrax_Frenado": [
+0.097,
+0.117,
+"Mano.L"
+],
+"Pyrax_GiroDer": [
+0.18,
+0.183,
+"Pie.R"
+],
+"Pyrax_GiroIzq": [
+0.158,
+0.183,
+"Pie.L"
+],
+"Pyrax_Guardia": [
+0.001,
+2.317,
+"Mano.L"
+],
+"Pyrax_Igneo": [
+0.462,
+0.333,
+"Antebrazo.R"
+],
+"Pyrax_IgneoFallo": [
+0.57,
+0.583,
+"Antebrazo.R"
+],
+"Pyrax_ImpactoAlto": [
+0.149,
+0.017,
+"Mano.L"
+],
+"Pyrax_ImpactoAltoDer": [
+0.313,
+0.017,
+"Mano.R"
+],
+"Pyrax_ImpactoAltoIzq": [
+0.342,
+0.017,
+"Mano.L"
+],
+"Pyrax_ImpactoCuerpo": [
+0.409,
+0.017,
+"Mano.L"
+],
+"Pyrax_ImpactoFuerte": [
+0.512,
+0.033,
+"Antebrazo.R"
+],
+"Pyrax_ImpactoPierna": [
+0.179,
+0.017,
+"Mano.L"
+],
+"Pyrax_Intro": [
+0.048,
+1.017,
+"Mano.L"
+],
+"Pyrax_KO": [
+0.386,
+0.033,
+"Antebrazo.R"
+],
+"Pyrax_LateralDer": [
+0.061,
+0.15,
+"Pie.L"
+],
+"Pyrax_LateralIzq": [
+0.061,
+0.483,
+"Pie.R"
+],
+"Pyrax_Levantada": [
+0.133,
+0.317,
+"Antebrazo.L"
+],
+"Pyrax_LevantadaEspalda": [
+0.118,
+0.483,
+"Antebrazo.L"
+],
+"Pyrax_Ligero": [
+0.195,
+0.083,
+"Antebrazo.L"
+],
+"Pyrax_Ligero2": [
+0.348,
+0.133,
+"Mano.R"
+],
+"Pyrax_Ligero2Fallo": [
+0.348,
+0.133,
+"Mano.R"
+],
+"Pyrax_LigeroFallo": [
+0.195,
+0.083,
+"Antebrazo.L"
+],
+"Pyrax_Recibe_Cataclismo": [
+0.216,
+1.617,
+"Antebrazo.R"
+],
+"Pyrax_Recibe_CeroAbsoluto": [
+0.229,
+1.617,
+"Antebrazo.R"
+],
+"Pyrax_Recibe_Fundicion": [
+1.103,
+0.467,
+"Mano.L"
+],
+"Pyrax_Recibe_Legion": [
+0.252,
+0.65,
+"Mano.R"
+],
+"Pyrax_Recibe_Singularidad": [
+0.333,
+1.833,
+"Mano.L"
+],
+"Pyrax_Recibe_Supernova": [
+0.231,
+1.517,
+"Antebrazo.R"
+],
+"Pyrax_Recibe_Tormenta": [
+0.232,
+0.25,
+"Mano.L"
+],
+"Pyrax_Recibe_Vectorial": [
+0.798,
+0.767,
+"Antebrazo.R"
+],
+"Pyrax_Retroceso": [
+0.061,
+0.133,
+"Pie.L"
+],
+"Pyrax_RetrocesoDer": [
+0.061,
+0.15,
+"Pie.L"
+],
+"Pyrax_RetrocesoIzq": [
+0.061,
+0.483,
+"Pie.R"
+],
+"Pyrax_Rotura": [
+0.51,
+0.033,
+"Antebrazo.L"
+],
+"Pyrax_Supernova_Fallo": [
+0.659,
+0.383,
+"Antebrazo.L"
+],
+"Pyrax_Supernova_Inicio": [
+0.659,
+0.383,
+"Antebrazo.L"
+],
+"Pyrax_Supernova_Secuencia": [
+0.703,
+1.033,
+"Antebrazo.L"
+],
+"Pyrax_Termico": [
+0.36,
+0.25,
+"Mano.R"
+],
+"Pyrax_Victoria": [
+0.525,
+0.433,
+"Antebrazo.L"
+],
+"Remache_Recibe_Cataclismo": [
+0.216,
+1.617,
+"Antebrazo.R"
+],
+"Remache_Recibe_CeroAbsoluto": [
+0.229,
+1.617,
+"Antebrazo.R"
+],
+"Remache_Recibe_Legion": [
+0.252,
+0.65,
+"Mano.R"
+],
+"Remache_Recibe_Singularidad": [
+0.333,
+1.833,
+"Mano.L"
+],
+"Remache_Recibe_Supernova": [
+0.231,
+1.517,
+"Antebrazo.R"
+],
+"Remache_Recibe_Tormenta": [
+0.232,
+0.25,
+"Mano.L"
+],
+"Spectre_Arranque": [
+0.142,
+0.283,
+"Pie.L"
+],
+"Spectre_Avance": [
+0.061,
+0.783,
+"Pie.R"
+],
+"Spectre_AvanceDer": [
+0.061,
+0.25,
+"Pie.L"
+],
+"Spectre_AvanceIzq": [
+0.061,
+0.833,
+"Pie.R"
+],
+"Spectre_Bloqueo": [
+0.074,
+0.017,
+"Antebrazo.R"
+],
+"Spectre_BloqueoImpacto": [
+0.098,
+0.017,
+"Mano.L"
+],
+"Spectre_Creciente": [
+0.342,
+0.217,
+"Pie.L"
+],
+"Spectre_CrecienteFallo": [
+0.342,
+0.217,
+"Pie.L"
+],
+"Spectre_Derribo": [
+0.411,
+0.017,
+"Mano.L"
+],
+"Spectre_Esquiva": [
+0.12,
+0.083,
+"Pie.R"
+],
+"Spectre_EsquivaAtras": [
+0.119,
+0.25,
+"Pie.R"
+],
+"Spectre_EsquivaIzq": [
+0.12,
+0.083,
+"Pie.L"
+],
+"Spectre_Frenado": [
+0.062,
+0.117,
+"Mano.L"
+],
+"Spectre_GiroDer": [
+0.162,
+0.183,
+"Pie.R"
+],
+"Spectre_GiroIzq": [
+0.157,
+0.183,
+"Pie.L"
+],
+"Spectre_Guadana": [
+0.435,
+0.267,
+"Antebrazo.R"
+],
+"Spectre_GuadanaFallo": [
+0.542,
+0.5,
+"Antebrazo.R"
+],
+"Spectre_Guardia": [
+0.001,
+2.267,
+"Mano.L"
+],
+"Spectre_Holograma": [
+0.67,
+0.167,
+"Antebrazo.R"
+],
+"Spectre_ImpactoAlto": [
+0.127,
+0.017,
+"Mano.L"
+],
+"Spectre_ImpactoAltoDer": [
+0.25,
+0.017,
+"Mano.R"
+],
+"Spectre_ImpactoAltoIzq": [
+0.273,
+0.017,
+"Mano.L"
+],
+"Spectre_ImpactoCuerpo": [
+0.338,
+0.017,
+"Mano.L"
+],
+"Spectre_ImpactoFuerte": [
+0.412,
+0.017,
+"Antebrazo.R"
+],
+"Spectre_ImpactoPierna": [
+0.162,
+0.017,
+"Mano.L"
+],
+"Spectre_Intro": [
+0.043,
+1.017,
+"Mano.L"
+],
+"Spectre_KO": [
+0.368,
+0.017,
+"Antebrazo.R"
+],
+"Spectre_LateralDer": [
+0.061,
+0.217,
+"Pie.L"
+],
+"Spectre_LateralIzq": [
+0.061,
+0.217,
+"Pie.L"
+],
+"Spectre_Legion_Fallo": [
+0.351,
+0.167,
+"Antebrazo.R"
+],
+"Spectre_Legion_Inicio": [
+0.351,
+0.167,
+"Antebrazo.R"
+],
+"Spectre_Legion_Secuencia": [
+0.506,
+1.067,
+"Pierna.R"
+],
+"Spectre_Levantada": [
+0.096,
+0.35,
+"Mano.L"
+],
+"Spectre_LevantadaEspalda": [
+0.137,
+0.567,
+"Pie.R"
+],
+"Spectre_Ligero": [
+0.351,
+0.083,
+"Mano.L"
+],
+"Spectre_Ligero2": [
+0.703,
+0.1,
+"Mano.R"
+],
+"Spectre_Ligero2Fallo": [
+0.703,
+0.1,
+"Mano.R"
+],
+"Spectre_LigeroFallo": [
+0.351,
+0.083,
+"Mano.L"
+],
+"Spectre_Recibe_Cataclismo": [
+0.181,
+1.633,
+"Antebrazo.L"
+],
+"Spectre_Recibe_CeroAbsoluto": [
+0.172,
+1.633,
+"Antebrazo.L"
+],
+"Spectre_Recibe_Fundicion": [
+1.075,
+0.467,
+"Mano.L"
+],
+"Spectre_Recibe_Legion": [
+0.209,
+0.65,
+"Mano.R"
+],
+"Spectre_Recibe_Singularidad": [
+0.267,
+1.833,
+"Mano.L"
+],
+"Spectre_Recibe_Supernova": [
+0.19,
+0.617,
+"Mano.R"
+],
+"Spectre_Recibe_Tormenta": [
+0.182,
+0.25,
+"Mano.L"
+],
+"Spectre_Recibe_Vectorial": [
+0.791,
+1.2,
+"Mano.L"
+],
+"Spectre_Retroceso": [
+0.061,
+0.183,
+"Pie.L"
+],
+"Spectre_RetrocesoDer": [
+0.061,
+0.233,
+"Pie.L"
+],
+"Spectre_RetrocesoIzq": [
+0.061,
+0.783,
+"Pie.R"
+],
+"Spectre_Rotura": [
+0.412,
+0.033,
+"Antebrazo.R"
+],
+"Spectre_Victoria": [
+0.274,
+0.367,
+"Antebrazo.R"
+],
+"Titan_Arranque": [
+0.111,
+0.283,
+"Pie.L"
+],
+"Titan_Avance": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Titan_AvanceDer": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Titan_AvanceIzq": [
+0.061,
+0.167,
+"Pie.L"
+],
+"Titan_Bloqueo": [
+0.056,
+0.017,
+"Mano.R"
+],
+"Titan_BloqueoImpacto": [
+0.107,
+0.017,
+"Mano.L"
+],
+"Titan_Cataclismo_Fallo": [
+0.424,
+0.55,
+"Mano.L"
+],
+"Titan_Cataclismo_Inicio": [
+0.424,
+0.55,
+"Mano.L"
+],
+"Titan_Cataclismo_Secuencia": [
+0.787,
+1.283,
+"Mano.L"
+],
+"Titan_Derribo": [
+0.432,
+0.017,
+"Mano.L"
+],
+"Titan_Esquiva": [
+0.085,
+0.083,
+"Pie.R"
+],
+"Titan_EsquivaAtras": [
+0.093,
+0.283,
+"Mano.L"
+],
+"Titan_EsquivaIzq": [
+0.085,
+0.083,
+"Pie.L"
+],
+"Titan_Frenado": [
+0.096,
+0.117,
+"Mano.L"
+],
+"Titan_GiroDer": [
+0.181,
+0.183,
+"Pie.R"
+],
+"Titan_GiroIzq": [
+0.158,
+0.183,
+"Pie.L"
+],
+"Titan_Guardia": [
+0.001,
+2.317,
+"Mano.L"
+],
+"Titan_ImpactoAlto": [
+0.149,
+0.017,
+"Mano.L"
+],
+"Titan_ImpactoAltoDer": [
+0.313,
+0.017,
+"Mano.R"
+],
+"Titan_ImpactoAltoIzq": [
+0.341,
+0.017,
+"Mano.L"
+],
+"Titan_ImpactoCuerpo": [
+0.406,
+0.017,
+"Mano.L"
+],
+"Titan_ImpactoFuerte": [
+0.513,
+0.033,
+"Antebrazo.R"
+],
+"Titan_ImpactoPierna": [
+0.179,
+0.017,
+"Mano.L"
+],
+"Titan_Intro": [
+0.048,
+1.017,
+"Mano.L"
+],
+"Titan_KO": [
+0.388,
+0.033,
+"Antebrazo.R"
+],
+"Titan_LateralDer": [
+0.061,
+0.15,
+"Pie.L"
+],
+"Titan_LateralIzq": [
+0.061,
+0.483,
+"Pie.R"
+],
+"Titan_Levantada": [
+0.133,
+0.317,
+"Antebrazo.L"
+],
+"Titan_LevantadaEspalda": [
+0.116,
+0.483,
+"Antebrazo.L"
+],
+"Titan_Ligero": [
+0.229,
+0.3,
+"Antebrazo.L"
+],
+"Titan_Ligero2": [
+0.378,
+0.15,
+"Mano.R"
+],
+"Titan_Ligero2Fallo": [
+0.378,
+0.15,
+"Mano.R"
+],
+"Titan_LigeroFallo": [
+0.247,
+0.3,
+"Antebrazo.L"
+],
+"Titan_Mazo": [
+0.377,
+0.417,
+"Mano.L"
+],
+"Titan_MazoFallo": [
+0.377,
+0.417,
+"Mano.L"
+],
+"Titan_Pisoton": [
+0.234,
+0.2,
+"Pie.L"
+],
+"Titan_PisotonFallo": [
+0.234,
+0.2,
+"Pie.L"
+],
+"Titan_Recibe_Cataclismo": [
+0.216,
+1.617,
+"Antebrazo.R"
+],
+"Titan_Recibe_CeroAbsoluto": [
+0.229,
+1.617,
+"Antebrazo.R"
+],
+"Titan_Recibe_Fundicion": [
+1.095,
+0.467,
+"Mano.L"
+],
+"Titan_Recibe_Legion": [
+0.252,
+0.65,
+"Mano.R"
+],
+"Titan_Recibe_Singularidad": [
+0.333,
+1.833,
+"Mano.L"
+],
+"Titan_Recibe_Supernova": [
+0.231,
+1.517,
+"Antebrazo.R"
+],
+"Titan_Recibe_Tormenta": [
+0.232,
+0.25,
+"Mano.L"
+],
+"Titan_Recibe_Vectorial": [
+0.804,
+0.767,
+"Antebrazo.R"
+],
+"Titan_Retroceso": [
+0.061,
+0.133,
+"Pie.L"
+],
+"Titan_RetrocesoDer": [
+0.061,
+0.15,
+"Pie.L"
+],
+"Titan_RetrocesoIzq": [
+0.061,
+0.483,
+"Pie.R"
+],
+"Titan_Rotura": [
+0.509,
+0.033,
+"Antebrazo.L"
+],
+"Titan_Sismo": [
+0.761,
+0.433,
+"Antebrazo.R"
+],
+"Titan_Victoria": [
+0.257,
+1.417,
+"Antebrazo.L"
+],
+"Vertice_Recibe_Cataclismo": [
+0.181,
+1.633,
+"Antebrazo.L"
+],
+"Vertice_Recibe_CeroAbsoluto": [
+0.172,
+1.633,
+"Antebrazo.L"
+],
+"Vertice_Recibe_Legion": [
+0.209,
+0.65,
+"Mano.R"
+],
+"Vertice_Recibe_Singularidad": [
+0.267,
+1.833,
+"Mano.L"
+],
+"Vertice_Recibe_Supernova": [
+0.19,
+0.617,
+"Mano.R"
+],
+"Vertice_Recibe_Tormenta": [
+0.182,
+0.25,
+"Mano.L"
+],
+"Volt_Arco": [
+0.382,
+0.233,
+"Antebrazo.R"
+],
+"Volt_ArcoFallo": [
+0.382,
+0.233,
+"Antebrazo.R"
+],
+"Volt_Arranque": [
+0.142,
+0.283,
+"Pie.L"
+],
+"Volt_Avance": [
+0.061,
+0.783,
+"Pie.R"
+],
+"Volt_AvanceDer": [
+0.061,
+0.25,
+"Pie.L"
+],
+"Volt_AvanceIzq": [
+0.061,
+0.833,
+"Pie.R"
+],
+"Volt_Bloqueo": [
+0.074,
+0.017,
+"Antebrazo.R"
+],
+"Volt_BloqueoImpacto": [
+0.098,
+0.017,
+"Mano.L"
+],
+"Volt_Derribo": [
+0.412,
+0.017,
+"Mano.L"
+],
+"Volt_Descarga": [
+0.234,
+0.217,
+"Mano.L"
+],
+"Volt_Esquiva": [
+0.12,
+0.083,
+"Pie.R"
+],
+"Volt_EsquivaAtras": [
+0.119,
+0.25,
+"Pie.R"
+],
+"Volt_EsquivaIzq": [
+0.12,
+0.083,
+"Pie.L"
+],
+"Volt_Frenado": [
+0.063,
+0.117,
+"Mano.L"
+],
+"Volt_Giro": [
+0.451,
+0.183,
+"Pie.R"
+],
+"Volt_GiroDer": [
+0.162,
+0.183,
+"Pie.R"
+],
+"Volt_GiroFallo": [
+0.451,
+0.183,
+"Pie.R"
+],
+"Volt_GiroIzq": [
+0.157,
+0.183,
+"Pie.L"
+],
+"Volt_Guardia": [
+0.001,
+2.267,
+"Mano.L"
+],
+"Volt_ImpactoAlto": [
+0.127,
+0.017,
+"Mano.L"
+],
+"Volt_ImpactoAltoDer": [
+0.25,
+0.017,
+"Mano.R"
+],
+"Volt_ImpactoAltoIzq": [
+0.273,
+0.017,
+"Mano.L"
+],
+"Volt_ImpactoCuerpo": [
+0.339,
+0.017,
+"Mano.L"
+],
+"Volt_ImpactoFuerte": [
+0.412,
+0.017,
+"Antebrazo.R"
+],
+"Volt_ImpactoPierna": [
+0.163,
+0.017,
+"Mano.L"
+],
+"Volt_Intro": [
+0.043,
+1.017,
+"Mano.L"
+],
+"Volt_KO": [
+0.368,
+0.017,
+"Antebrazo.R"
+],
+"Volt_LateralDer": [
+0.061,
+0.217,
+"Pie.L"
+],
+"Volt_LateralIzq": [
+0.061,
+0.217,
+"Pie.L"
+],
+"Volt_Levantada": [
+0.096,
+0.35,
+"Mano.L"
+],
+"Volt_LevantadaEspalda": [
+0.137,
+0.567,
+"Pie.R"
+],
+"Volt_Ligero": [
+0.361,
+0.083,
+"Mano.L"
+],
+"Volt_Ligero2": [
+0.35,
+0.1,
+"Mano.R"
+],
+"Volt_Ligero2Fallo": [
+0.35,
+0.1,
+"Mano.R"
+],
+"Volt_LigeroFallo": [
+0.361,
+0.083,
+"Mano.L"
+],
+"Volt_Recibe_Cataclismo": [
+0.181,
+1.633,
+"Antebrazo.L"
+],
+"Volt_Recibe_CeroAbsoluto": [
+0.172,
+1.633,
+"Antebrazo.L"
+],
+"Volt_Recibe_Fundicion": [
+1.081,
+0.467,
+"Mano.L"
+],
+"Volt_Recibe_Legion": [
+0.209,
+0.65,
+"Mano.R"
+],
+"Volt_Recibe_Singularidad": [
+0.267,
+1.833,
+"Mano.L"
+],
+"Volt_Recibe_Supernova": [
+0.19,
+0.617,
+"Mano.R"
+],
+"Volt_Recibe_Tormenta": [
+0.182,
+0.25,
+"Mano.L"
+],
+"Volt_Recibe_Vectorial": [
+0.793,
+1.2,
+"Mano.L"
+],
+"Volt_Retroceso": [
+0.061,
+0.183,
+"Pie.L"
+],
+"Volt_RetrocesoDer": [
+0.061,
+0.233,
+"Pie.L"
+],
+"Volt_RetrocesoIzq": [
+0.061,
+0.783,
+"Pie.R"
+],
+"Volt_Rotura": [
+0.412,
+0.033,
+"Antebrazo.R"
+],
+"Volt_Tormenta_Fallo": [
+0.41,
+0.217,
+"Antebrazo.R"
+],
+"Volt_Tormenta_Inicio": [
+0.41,
+0.217,
+"Antebrazo.R"
+],
+"Volt_Tormenta_Secuencia": [
+0.733,
+0.55,
+"Pie.R"
+],
+"Volt_Victoria": [
+0.49,
+0.267,
+"Antebrazo.R"
+]
+}

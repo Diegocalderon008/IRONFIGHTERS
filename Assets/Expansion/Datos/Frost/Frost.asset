@@ -1,0 +1,212 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d51a50627a2939cccea9567cd864b82, type: 3}
+  m_Name: Frost
+  m_EditorClassIdentifier:
+  id: frost
+  nombre: Frost
+  origen: 'Unidad de cámara frigorífica · serie F-2, 1992'
+  descripcion: 'Robot de almacén criogénico. Armadura blanca y plateada, aristas de cristal en hombros y antebrazos, y una luz fría que le recorre las juntas.'
+  estilo: 'Control y precisión. Golpes exactos y medidos, una patada lateral larguísima y un proyectil que congela y deja al rival clavado. Equilibrado en todo.'
+  colorAcento: {r: 0.6, g: 0.86, b: 1, a: 1}
+  prefab: {fileID: 1709254077376921, guid: be3ac8d8c24069d8316cced6088d9ae4, type: 3}
+  potencia: 3
+  velocidad: 4
+  alcanceUI: 4
+  resistencia: 3
+  vida: 100
+  energiaMax: 105
+  regeneracionEnergia: 12
+  radioCuerpo: 0.5
+  altura: 2.25
+  empujeRecibido: 1
+  vulnerabilidadBorde: 1.35
+  velocidadAvance: 2.3
+  velocidadRetroceso: 1.9
+  velocidadLateral: 2
+  aceleracion: 11
+  frenado: 16
+  giroGradosSeg: 320
+  anguloGiro: 80
+  zancadaCiclo: 1.4
+  derivaMaximaPie: 0.3
+  duracionPasoCorrectivo: 0.16
+  alturaPaso: 0.06
+  frecuenciaTorso: 3.4
+  amortiguacionTorso: 0.65
+  limiteCintura: 80
+  ligero: {fileID: 11400000, guid: 3cebd986ccc4ccedac2ad5d3563c167f, type: 2}
+  pesado: {fileID: 11400000, guid: 4d5f7c2848f72fb811865fca86c776a6, type: 2}
+  patada: {fileID: 11400000, guid: 5f6ed358b730f6f831101e16bb9aa1f2, type: 2}
+  tecnica: {fileID: 11400000, guid: 5d7a45cc3590e420581db44a2d2e1a76, type: 2}
+  esquivaIzq: {fileID: 11400000, guid: 61c388ae0062ad84cb6d97ac326cedad, type: 2}
+  esquivaDer: {fileID: 11400000, guid: 61c388ae0062ad84cb6d97ac326cedad, type: 2}
+  esquivaAtras: {fileID: 11400000, guid: aced27c4e44f1b940bdaa178a21f7784, type: 2}
+  costeEsquiva: 10
+  super: {fileID: 11400000, guid: a1760e83eeb999e100ddc8b801d4b694, type: 2}
+  superMax: 100
+  superPorGolpeLigero: 7
+  superPorGolpePesado: 11
+  superPorGolpeRecibido: 5
+  superPorBloqueado: 3
+  superPorBloquear: 5
+  superPorEsquiva: 8
+  superPorContra: 6
+  cancelSuperVentana: 0.25
+  ventanaContra: 0.6
+  multiplicadorContra: 1.3
+  clips:
+  - {fileID: 7400000, guid: 01fc073defb73dbeefa1536e4690292c, type: 2}
+  - {fileID: 7400000, guid: 04a5c47dbfd045f32cb8932bb01c31b3, type: 2}
+  - {fileID: 7400000, guid: 1380e89d9ea2f26bbe233941cdf77fe4, type: 2}
+  - {fileID: 7400000, guid: 16177924eef9f7f9c859f853856fae61, type: 2}
+  - {fileID: 7400000, guid: 18de9effd7daafdbea9e21df50f29880, type: 2}
+  - {fileID: 7400000, guid: 1906520c66866a6ba66857325f2c2c0b, type: 2}
+  - {fileID: 7400000, guid: 24c46c7570d2add9fc659dfe76836832, type: 2}
+  - {fileID: 7400000, guid: 2bcd57035aa410be5afbb542def7ae6b, type: 2}
+  - {fileID: 7400000, guid: 2e10fab44ae59bad54fcf9f9b47af199, type: 2}
+  - {fileID: 7400000, guid: 31cacadc0e2f326af3f77928d94ec617, type: 2}
+  - {fileID: 7400000, guid: 35e2f862dc060444e3e76655d4913146, type: 2}
+  - {fileID: 7400000, guid: 37576bea72b4a730350e15655ae5df0e, type: 2}
+  - {fileID: 7400000, guid: 3952d4460fdce6a0eef8c8bd21bfa2e2, type: 2}
+  - {fileID: 7400000, guid: 3b4dbbe4f65cd6cbcd474f4cb268a270, type: 2}
+  - {fileID: 7400000, guid: 3c71b1f32ff27abbd831461bce9f79c0, type: 2}
+  - {fileID: 7400000, guid: 403798381fb4b2f0c57794bc9970866e, type: 2}
+  - {fileID: 7400000, guid: 43d45712d2308b6aebb02d57056ee33d, type: 2}
+  - {fileID: 7400000, guid: 4b2ce70ccebce7cb9ad9949ef90698d8, type: 2}
+  - {fileID: 7400000, guid: 4c13499d8ffbdc7fd198ab6ee42b4e7c, type: 2}
+  - {fileID: 7400000, guid: 4fb49558954eabafc17d2fe82891c738, type: 2}
+  - {fileID: 7400000, guid: 55692060a06dbfda6bcc362d63ede09e, type: 2}
+  - {fileID: 7400000, guid: 558226fc2042ecaf87bc710a55968072, type: 2}
+  - {fileID: 7400000, guid: 5841ffb76a142e3c514b76b9e7a559d6, type: 2}
+  - {fileID: 7400000, guid: 5b5ca3195c39a071fed6880963a48b6b, type: 2}
+  - {fileID: 7400000, guid: 636c86405d00b1f22ddb6ff4405fbf2a, type: 2}
+  - {fileID: 7400000, guid: 63f2030949cecb7923d56a149fea1943, type: 2}
+  - {fileID: 7400000, guid: 6b8c5bb6596ce2a8014f7f85bf7c9828, type: 2}
+  - {fileID: 7400000, guid: 6df6b2fcff843b5858cb2fc20502d09e, type: 2}
+  - {fileID: 7400000, guid: 7c33e80d3f9292311203b109ed7c0f48, type: 2}
+  - {fileID: 7400000, guid: 8238d3a7357802d88608cb456a084849, type: 2}
+  - {fileID: 7400000, guid: 8f5a7d4dd46bbff5a1abce008c300a42, type: 2}
+  - {fileID: 7400000, guid: 9d7eae62f41319fad90a46f3eaa748d1, type: 2}
+  - {fileID: 7400000, guid: a03bc7304f9d31c0bc5bc901eb2ccd72, type: 2}
+  - {fileID: 7400000, guid: a9eacd28e3fd949808b1620573963593, type: 2}
+  - {fileID: 7400000, guid: aab428c7dcf7c5150086a7d7b4300217, type: 2}
+  - {fileID: 7400000, guid: b089da74d4023f2ecf259f6c4bdba60f, type: 2}
+  - {fileID: 7400000, guid: c8bcb84243d7832c7f7d2fafe483a0a3, type: 2}
+  - {fileID: 7400000, guid: d28915ef0bec6dd90563207b58ca38ad, type: 2}
+  - {fileID: 7400000, guid: d2a35194f73ec93520efc929237c0a51, type: 2}
+  - {fileID: 7400000, guid: d31f585558012ac0ee93d14d76fbc4ae, type: 2}
+  - {fileID: 7400000, guid: d33e47c50687ed3d1e3959bde7354cbd, type: 2}
+  - {fileID: 7400000, guid: d5f83bcfdc3d90f223bfaaba0c27c667, type: 2}
+  - {fileID: 7400000, guid: dded9d7081a14f07b917d254826706c9, type: 2}
+  - {fileID: 7400000, guid: e07c498d8cb6b7682ba0cbf6c8918443, type: 2}
+  - {fileID: 7400000, guid: e192cc64a7ef99dee708fa054a344a94, type: 2}
+  - {fileID: 7400000, guid: e4f12a895c7f27ac700318a56c2af134, type: 2}
+  - {fileID: 7400000, guid: eeea3ca518f9d92a8a2dac5afc3024e2, type: 2}
+  - {fileID: 7400000, guid: ef707eeb6496f06883905a69e2c881c6, type: 2}
+  - {fileID: 7400000, guid: f19b31809363958210c7438f77aa2dbd, type: 2}
+  - {fileID: 7400000, guid: ffd11510aa38f3d44cc5ad0e5e345ea5, type: 2}
+  - {fileID: 7400000, guid: ffe8c366f7a1540991d94cd9bdec4ab5, type: 2}
+  mezclaDefecto: 0.1
+  transiciones:
+  - desde: '*'
+    hacia: BloqueoImpacto
+    segundos: 0.03
+  - desde: '*'
+    hacia: Bloqueo
+    segundos: 0.06
+  - desde: Levantada
+    hacia: '*'
+    segundos: 0.18
+  - desde: LevantadaEspalda
+    hacia: '*'
+    segundos: 0.18
+  - desde: Intro
+    hacia: '*'
+    segundos: 0.25
+  - desde: Victoria
+    hacia: '*'
+    segundos: 0.3
+  zonas:
+  - hueso: Torso
+    desde: {x: 0, y: 0.08, z: 0}
+    hasta: {x: 0, y: 0.36, z: 0.01}
+    radio: 0.21
+    pieza: Pecho
+    rol: 0
+  - hueso: Pelvis
+    desde: {x: -0.1, y: -0.02, z: 0}
+    hasta: {x: 0.1, y: -0.02, z: 0}
+    radio: 0.17
+    pieza: Cadera
+    rol: 0
+  - hueso: Cintura
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: 0.12, z: 0}
+    radio: 0.13
+    pieza: Cintura
+    rol: 0
+  - hueso: Cabeza
+    desde: {x: 0, y: 0.06, z: -0.08}
+    hasta: {x: 0, y: 0.06, z: 0.14}
+    radio: 0.12
+    pieza: Cabeza
+    rol: 0
+  - hueso: Brazo.L
+    desde: {x: 0, y: 0, z: 0}
+    hasta: {x: 0, y: -0.32, z: 0}
+    radio: 0.09
+    pieza: PlacaBrazoL
+    rol: 1
+  - hueso: Antebrazo.L
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.1
+    pieza: PlacaAntebrazoL
+    rol: 1
+  - hueso: Muslo.L
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.44, z: 0}
+    radio: 0.11
+    pieza: PlacaMuslos
+    rol: 2
+  - hueso: Pierna.L
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.46, z: 0}
+    radio: 0.1
+    pieza: PlacaEspinillas
+    rol: 2
+  - hueso: Brazo.R
+    desde: {x: 0, y: 0, z: 0}
+    hasta: {x: 0, y: -0.32, z: 0}
+    radio: 0.09
+    pieza: PlacaBrazoR
+    rol: 1
+  - hueso: Antebrazo.R
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.1
+    pieza: PlacaAntebrazoR
+    rol: 1
+  - hueso: Muslo.R
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.44, z: 0}
+    radio: 0.11
+    pieza: PlacaMuslos
+    rol: 2
+  - hueso: Pierna.R
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.46, z: 0}
+    radio: 0.1
+    pieza: PlacaEspinillas
+    rol: 2
+  prefijoSonido: Frost

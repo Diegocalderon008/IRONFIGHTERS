@@ -1,0 +1,1528 @@
+{
+ "modelos": {
+  "titan": {
+   "tris": 36256,
+   "verts": 25110,
+   "piezas": 21,
+   "degeneradas": 2952,
+   "no_finitos": 0,
+   "normales_no_unitarias": 0,
+   "caras_invertidas": 0,
+   "triangulos_duplicados": 0,
+   "piezas_separadas": [
+    [
+     "Mano.L",
+     0.09
+    ],
+    [
+     "Mano.R",
+     0.09
+    ]
+   ],
+   "altura": 2.14
+  },
+  "volt": {
+   "tris": 29072,
+   "verts": 20512,
+   "piezas": 21,
+   "degeneradas": 1956,
+   "no_finitos": 0,
+   "normales_no_unitarias": 0,
+   "caras_invertidas": 0,
+   "triangulos_duplicados": 0,
+   "piezas_separadas": [],
+   "altura": 2.34
+  },
+  "pyrax": {
+   "tris": 31488,
+   "verts": 22558,
+   "piezas": 21,
+   "degeneradas": 2144,
+   "no_finitos": 0,
+   "normales_no_unitarias": 0,
+   "caras_invertidas": 0,
+   "triangulos_duplicados": 0,
+   "piezas_separadas": [],
+   "altura": 2.1
+  },
+  "frost": {
+   "tris": 21744,
+   "verts": 16966,
+   "piezas": 21,
+   "degeneradas": 2104,
+   "no_finitos": 0,
+   "normales_no_unitarias": 612,
+   "caras_invertidas": 0,
+   "triangulos_duplicados": 0,
+   "piezas_separadas": [],
+   "altura": 2.41
+  },
+  "spectre": {
+   "tris": 22108,
+   "verts": 16376,
+   "piezas": 21,
+   "degeneradas": 1888,
+   "no_finitos": 0,
+   "normales_no_unitarias": 0,
+   "caras_invertidas": 0,
+   "triangulos_duplicados": 0,
+   "piezas_separadas": [],
+   "altura": 2.43
+  },
+  "gravitas": {
+   "tris": 40568,
+   "verts": 26666,
+   "piezas": 24,
+   "degeneradas": 2460,
+   "no_finitos": 0,
+   "normales_no_unitarias": 0,
+   "caras_invertidas": 0,
+   "triangulos_duplicados": 0,
+   "piezas_separadas": [],
+   "altura": 2.18
+  }
+ },
+ "combate": {
+  "titan": {
+   "Martinete": {
+    "vs_remache": 1.51,
+    "vs_vertice": 1.42,
+    "danio": 7,
+    "total": 0.43,
+    "energia": 0
+   },
+   "Contramartinete": {
+    "vs_remache": 1.69,
+    "vs_vertice": 1.55,
+    "danio": 9,
+    "total": 0.48,
+    "energia": 0
+   },
+   "Mazo hidráulico": {
+    "vs_remache": 1.93,
+    "vs_vertice": 1.62,
+    "danio": 18,
+    "total": 0.92,
+    "energia": 0
+   },
+   "Pisotón frontal": {
+    "vs_remache": 1.43,
+    "vs_vertice": 1.3,
+    "danio": 11,
+    "total": 0.6,
+    "energia": 0
+   },
+   "Puñetazo sísmico": {
+    "vs_remache": 2.74,
+    "vs_vertice": 2.59,
+    "danio": 17,
+    "total": 0.98,
+    "energia": 30
+   },
+   "SÚPER Cataclismo hidráulico": {
+    "vs_remache": 2.18,
+    "vs_vertice": 1.85,
+    "danio": 36,
+    "total": 1.07,
+    "energia": 0
+   }
+  },
+  "volt": {
+   "Chispa": {
+    "vs_remache": 1.5,
+    "vs_vertice": 1.44,
+    "danio": 4,
+    "total": 0.29,
+    "energia": 0
+   },
+   "Doble chispa": {
+    "vs_remache": 1.59,
+    "vs_vertice": 1.53,
+    "danio": 6,
+    "total": 0.33,
+    "energia": 0
+   },
+   "Arco voltaico": {
+    "vs_remache": 1.6,
+    "vs_vertice": 1.55,
+    "danio": 12,
+    "total": 0.61,
+    "energia": 0
+   },
+   "Patada giratoria": {
+    "vs_remache": 1.5,
+    "vs_vertice": 1.36,
+    "danio": 10,
+    "total": 0.55,
+    "energia": 0
+   },
+   "Descarga": {
+    "vs_remache": 2.91,
+    "vs_vertice": 2.72,
+    "danio": 12,
+    "total": 0.6,
+    "energia": 25
+   },
+   "SÚPER Tormenta relámpago": {
+    "vs_remache": 4.03,
+    "vs_vertice": 3.93,
+    "danio": 30,
+    "total": 0.72,
+    "energia": 0
+   }
+  },
+  "pyrax": {
+   "Brasa": {
+    "vs_remache": 1.47,
+    "vs_vertice": 1.42,
+    "danio": 6,
+    "total": 0.4,
+    "energia": 0
+   },
+   "Llamarada": {
+    "vs_remache": 1.7,
+    "vs_vertice": 1.56,
+    "danio": 8,
+    "total": 0.45,
+    "energia": 0
+   },
+   "Puño ígneo": {
+    "vs_remache": 1.84,
+    "vs_vertice": 1.66,
+    "danio": 15,
+    "total": 0.8,
+    "energia": 0
+   },
+   "Patada detonante": {
+    "vs_remache": 1.43,
+    "vs_vertice": 1.42,
+    "danio": 11,
+    "total": 0.57,
+    "energia": 0
+   },
+   "Proyectil térmico": {
+    "vs_remache": 3.14,
+    "vs_vertice": 2.95,
+    "danio": 12,
+    "total": 0.68,
+    "energia": 25
+   },
+   "SÚPER Supernova": {
+    "vs_remache": 2.28,
+    "vs_vertice": 2.1,
+    "danio": 32,
+    "total": 0.96,
+    "energia": 0
+   }
+  },
+  "frost": {
+   "Esquirla": {
+    "vs_remache": 1.53,
+    "vs_vertice": 1.46,
+    "danio": 5,
+    "total": 0.33,
+    "energia": 0
+   },
+   "Cristal": {
+    "vs_remache": 1.63,
+    "vs_vertice": 1.55,
+    "danio": 7,
+    "total": 0.37,
+    "energia": 0
+   },
+   "Témpano": {
+    "vs_remache": 1.56,
+    "vs_vertice": 1.54,
+    "danio": 14,
+    "total": 0.7,
+    "energia": 0
+   },
+   "Patada polar": {
+    "vs_remache": 1.79,
+    "vs_vertice": 1.62,
+    "danio": 10,
+    "total": 0.55,
+    "energia": 0
+   },
+   "Proyectil congelante": {
+    "vs_remache": 3.01,
+    "vs_vertice": 2.83,
+    "danio": 9,
+    "total": 0.58,
+    "energia": 25
+   },
+   "SÚPER Cero absoluto": {
+    "vs_remache": 1.81,
+    "vs_vertice": 1.7,
+    "danio": 32,
+    "total": 0.76,
+    "energia": 0
+   }
+  },
+  "spectre": {
+   "Destello": {
+    "vs_remache": 1.51,
+    "vs_vertice": 1.36,
+    "danio": 4,
+    "total": 0.3,
+    "energia": 0
+   },
+   "Reflejo": {
+    "vs_remache": 1.5,
+    "vs_vertice": 1.42,
+    "danio": 6,
+    "total": 0.35,
+    "energia": 0
+   },
+   "Guadaña": {
+    "vs_remache": 1.87,
+    "vs_vertice": 1.6,
+    "danio": 13,
+    "total": 0.68,
+    "energia": 0
+   },
+   "Patada creciente": {
+    "vs_remache": 1.65,
+    "vs_vertice": 1.45,
+    "danio": 11,
+    "total": 0.6,
+    "energia": 0
+   },
+   "Salto holográfico": {
+    "vs_remache": 3.06,
+    "vs_vertice": 2.81,
+    "danio": 10,
+    "total": 0.6,
+    "energia": 25
+   },
+   "SÚPER Legión espectral": {
+    "vs_remache": 3.84,
+    "vs_vertice": 3.7,
+    "danio": 32,
+    "total": 0.73,
+    "energia": 0
+   }
+  },
+  "gravitas": {
+   "Pulso": {
+    "vs_remache": 1.62,
+    "vs_vertice": 1.48,
+    "danio": 6,
+    "total": 0.4,
+    "energia": 0
+   },
+   "Contrapulso": {
+    "vs_remache": 1.79,
+    "vs_vertice": 1.58,
+    "danio": 8,
+    "total": 0.45,
+    "energia": 0
+   },
+   "Prensa orbital": {
+    "vs_remache": 1.76,
+    "vs_vertice": 1.32,
+    "danio": 15,
+    "total": 0.81,
+    "energia": 0
+   },
+   "Barrido de masa": {
+    "vs_remache": 1.13,
+    "vs_vertice": 1.28,
+    "danio": 9,
+    "total": 0.64,
+    "energia": 0
+   },
+   "Pozo gravitatorio": {
+    "vs_remache": 3.28,
+    "vs_vertice": 3.09,
+    "danio": 7,
+    "total": 0.7,
+    "energia": 25
+   },
+   "SÚPER Singularidad": {
+    "vs_remache": 2.9,
+    "vs_vertice": 2.69,
+    "danio": 32,
+    "total": 0.95,
+    "energia": 0
+   }
+  }
+ },
+ "super": {
+  "titan": {
+   "impactos": [
+    {
+     "victima": "Remache",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.79,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 1,
+     "t": 0.32,
+     "distancia": 0.44,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 2,
+     "t": 0.66,
+     "distancia": 0.53,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 3,
+     "t": 1.28,
+     "distancia": 0.99,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 4,
+     "t": 1.55,
+     "distancia": 0.65,
+     "remate": 1
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.74,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 1,
+     "t": 0.32,
+     "distancia": 0.44,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 2,
+     "t": 0.66,
+     "distancia": 0.52,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 3,
+     "t": 1.28,
+     "distancia": 1.06,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 4,
+     "t": 1.55,
+     "distancia": 0.75,
+     "remate": 1
+    }
+   ],
+   "camaras": [
+    {
+     "t": 0,
+     "dist_min": 3.73,
+     "altura": 0.9
+    },
+    {
+     "t": 0.3,
+     "dist_min": 2.49,
+     "altura": 1.85
+    },
+    {
+     "t": 0.98,
+     "dist_min": 3.09,
+     "altura": 0.45
+    },
+    {
+     "t": 1.46,
+     "dist_min": 4.91,
+     "altura": 1.3
+    }
+   ],
+   "danio_total": 36
+  },
+  "volt": {
+   "impactos": [
+    {
+     "victima": "Remache",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.58,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 1,
+     "t": 0.25,
+     "distancia": 0.48,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 2,
+     "t": 0.55,
+     "distancia": 0.34,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 3,
+     "t": 0.85,
+     "distancia": 0.78,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 4,
+     "t": 1.35,
+     "distancia": 0.62,
+     "remate": 1
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.43,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 1,
+     "t": 0.25,
+     "distancia": 0.38,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 2,
+     "t": 0.55,
+     "distancia": 0.36,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 3,
+     "t": 0.85,
+     "distancia": 0.62,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 4,
+     "t": 1.35,
+     "distancia": 0.55,
+     "remate": 1
+    }
+   ],
+   "camaras": [
+    {
+     "t": 0,
+     "dist_min": 4.04,
+     "altura": 1.0
+    },
+    {
+     "t": 0.1,
+     "dist_min": 1.92,
+     "altura": 4.4
+    },
+    {
+     "t": 0.98,
+     "dist_min": 2.7,
+     "altura": 1.1
+    },
+    {
+     "t": 1.42,
+     "dist_min": 4.8,
+     "altura": 1.2
+    }
+   ],
+   "danio_total": 30
+  },
+  "pyrax": {
+   "impactos": [
+    {
+     "victima": "Remache",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.5,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 1,
+     "t": 0.3,
+     "distancia": 0.42,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 2,
+     "t": 0.62,
+     "distancia": 0.62,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 3,
+     "t": 1.45,
+     "distancia": 1.31,
+     "remate": 1
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.39,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 1,
+     "t": 0.3,
+     "distancia": 0.37,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 2,
+     "t": 0.62,
+     "distancia": 0.55,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 3,
+     "t": 1.45,
+     "distancia": 1.27,
+     "remate": 1
+    }
+   ],
+   "camaras": [
+    {
+     "t": 0,
+     "dist_min": 3.83,
+     "altura": 0.9
+    },
+    {
+     "t": 0.92,
+     "dist_min": 1.1,
+     "altura": 1.0
+    },
+    {
+     "t": 1.4,
+     "dist_min": 4.71,
+     "altura": 1.0
+    }
+   ],
+   "danio_total": 32
+  },
+  "frost": {
+   "impactos": [
+    {
+     "victima": "Remache",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.72,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 1,
+     "t": 0.55,
+     "distancia": 0.49,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 2,
+     "t": 0.95,
+     "distancia": 0.46,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 3,
+     "t": 1.55,
+     "distancia": 0.62,
+     "remate": 1
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.61,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 1,
+     "t": 0.55,
+     "distancia": 0.38,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 2,
+     "t": 0.95,
+     "distancia": 0.37,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 3,
+     "t": 1.55,
+     "distancia": 0.54,
+     "remate": 1
+    }
+   ],
+   "camaras": [
+    {
+     "t": 0,
+     "dist_min": 4.03,
+     "altura": 1.0
+    },
+    {
+     "t": 0.38,
+     "dist_min": 3.44,
+     "altura": 2.5
+    },
+    {
+     "t": 1.2,
+     "dist_min": 2.25,
+     "altura": 0.9
+    },
+    {
+     "t": 1.6,
+     "dist_min": 4.6,
+     "altura": 1.2
+    }
+   ],
+   "danio_total": 32
+  },
+  "spectre": {
+   "impactos": [
+    {
+     "victima": "Remache",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.56,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 1,
+     "t": 0.35,
+     "distancia": 0.45,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 2,
+     "t": 0.65,
+     "distancia": 0.44,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 3,
+     "t": 0.95,
+     "distancia": 0.31,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 4,
+     "t": 1.45,
+     "distancia": 0.38,
+     "remate": 1
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 0.43,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 1,
+     "t": 0.35,
+     "distancia": 0.36,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 2,
+     "t": 0.65,
+     "distancia": 0.35,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 3,
+     "t": 0.95,
+     "distancia": 0.36,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 4,
+     "t": 1.45,
+     "distancia": 0.42,
+     "remate": 1
+    }
+   ],
+   "camaras": [
+    {
+     "t": 0,
+     "dist_min": 4.04,
+     "altura": 1.0
+    },
+    {
+     "t": 0.15,
+     "dist_min": 2.19,
+     "altura": 4.6
+    },
+    {
+     "t": 1.22,
+     "dist_min": 1.9,
+     "altura": 1.0
+    },
+    {
+     "t": 1.52,
+     "dist_min": 4.8,
+     "altura": 1.3
+    }
+   ],
+   "danio_total": 32
+  },
+  "gravitas": {
+   "impactos": [
+    {
+     "victima": "Remache",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 1.61,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 1,
+     "t": 0.8,
+     "distancia": 0.7,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 2,
+     "t": 1.1,
+     "distancia": 1.1,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 3,
+     "t": 1.4,
+     "distancia": 0.8,
+     "remate": 0
+    },
+    {
+     "victima": "Remache",
+     "impacto": 4,
+     "t": 1.85,
+     "distancia": 0.88,
+     "remate": 1
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 0,
+     "t": 0,
+     "distancia": 1.58,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 1,
+     "t": 0.8,
+     "distancia": 0.73,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 2,
+     "t": 1.1,
+     "distancia": 1.12,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 3,
+     "t": 1.4,
+     "distancia": 0.81,
+     "remate": 0
+    },
+    {
+     "victima": "Vertice",
+     "impacto": 4,
+     "t": 1.85,
+     "distancia": 0.87,
+     "remate": 1
+    }
+   ],
+   "camaras": [
+    {
+     "t": 0,
+     "dist_min": 4.39,
+     "altura": 1.0
+    },
+    {
+     "t": 0.45,
+     "dist_min": 2.38,
+     "altura": 0.8
+    },
+    {
+     "t": 1.2,
+     "dist_min": 3.35,
+     "altura": 1.6
+    },
+    {
+     "t": 1.8,
+     "dist_min": 5.01,
+     "altura": 1.3
+    }
+   ],
+   "danio_total": 32
+  }
+ },
+ "audio": {
+  "nuevos": 482,
+  "originales": 347,
+  "pico_max_nuevos": 0.97,
+  "rms_mediana_nuevos_db": -18.6,
+  "rms_mediana_originales_db": -17.4,
+  "mas_fuertes_que_originales": [],
+  "silenciosos": [],
+  "saturados": []
+ },
+ "render": {
+  "Remache": {
+   "renderers": 56,
+   "triangulos": 7640,
+   "draw_calls_aprox": 56
+  },
+  "Vertice": {
+   "renderers": 47,
+   "triangulos": 6476,
+   "draw_calls_aprox": 47
+  },
+  "Titan": {
+   "renderers": 21,
+   "draw_calls_aprox": 69,
+   "materiales": 5,
+   "triangulos": 33304
+  },
+  "Volt": {
+   "renderers": 21,
+   "draw_calls_aprox": 71,
+   "materiales": 5,
+   "triangulos": 27116
+  },
+  "Pyrax": {
+   "renderers": 21,
+   "draw_calls_aprox": 69,
+   "materiales": 5,
+   "triangulos": 29344
+  },
+  "Frost": {
+   "renderers": 21,
+   "draw_calls_aprox": 71,
+   "materiales": 6,
+   "triangulos": 19640
+  },
+  "Spectre": {
+   "renderers": 21,
+   "draw_calls_aprox": 64,
+   "materiales": 5,
+   "triangulos": 20220
+  },
+  "Gravitas": {
+   "renderers": 24,
+   "draw_calls_aprox": 74,
+   "materiales": 5,
+   "triangulos": 38108
+  },
+  "texturas_expansion_png_MB": 75.8,
+  "texturas_expansion_vram_estimada_MB": 106.0
+ },
+ "animaciones": {
+  "titan": {
+   "clips": 51,
+   "peor_suelo_cm": -2.5,
+   "bajo_suelo": [],
+   "manos_en_torso": [],
+   "saltos_bruscos": [
+    [
+     "Cataclismo_Fallo",
+     42.0
+    ],
+    [
+     "Cataclismo_Inicio",
+     42.0
+    ],
+    [
+     "Cataclismo_Secuencia",
+     75.8
+    ],
+    [
+     "Derribo",
+     55.1
+    ],
+    [
+     "ImpactoAltoDer",
+     41.6
+    ],
+    [
+     "ImpactoCuerpo",
+     37.8
+    ],
+    [
+     "ImpactoFuerte",
+     61.1
+    ],
+    [
+     "KO",
+     54.8
+    ],
+    [
+     "Ligero",
+     32.9
+    ],
+    [
+     "Ligero2Fallo",
+     35.4
+    ],
+    [
+     "LigeroFallo",
+     42.8
+    ],
+    [
+     "Mazo",
+     53.3
+    ],
+    [
+     "MazoFallo",
+     61.0
+    ],
+    [
+     "Pisoton",
+     33.4
+    ],
+    [
+     "PisotonFallo",
+     33.4
+    ],
+    [
+     "Recibe_Cataclismo",
+     31.5
+    ],
+    [
+     "Recibe_Fundicion",
+     85.1
+    ],
+    [
+     "Recibe_Vectorial",
+     88.4
+    ],
+    [
+     "Rotura",
+     60.2
+    ],
+    [
+     "Sismo",
+     70.9
+    ],
+    [
+     "Victoria",
+     31.9
+    ]
+   ]
+  },
+  "volt": {
+   "clips": 51,
+   "peor_suelo_cm": -0.1,
+   "bajo_suelo": [],
+   "manos_en_torso": [],
+   "saltos_bruscos": [
+    [
+     "Arco",
+     45.2
+    ],
+    [
+     "ArcoFallo",
+     48.4
+    ],
+    [
+     "Derribo",
+     55.2
+    ],
+    [
+     "Giro",
+     87.5
+    ],
+    [
+     "GiroFallo",
+     83.0
+    ],
+    [
+     "ImpactoAltoDer",
+     46.1
+    ],
+    [
+     "ImpactoCuerpo",
+     42.4
+    ],
+    [
+     "ImpactoFuerte",
+     59.8
+    ],
+    [
+     "KO",
+     55.1
+    ],
+    [
+     "Ligero",
+     33.9
+    ],
+    [
+     "Ligero2",
+     31.4
+    ],
+    [
+     "Ligero2Fallo",
+     33.5
+    ],
+    [
+     "LigeroFallo",
+     33.9
+    ],
+    [
+     "Recibe_Cataclismo",
+     33.9
+    ],
+    [
+     "Recibe_CeroAbsoluto",
+     32.5
+    ],
+    [
+     "Recibe_Fundicion",
+     85.0
+    ],
+    [
+     "Recibe_Legion",
+     32.5
+    ],
+    [
+     "Recibe_Singularidad",
+     32.3
+    ],
+    [
+     "Recibe_Supernova",
+     32.2
+    ],
+    [
+     "Recibe_Tormenta",
+     32.2
+    ],
+    [
+     "Recibe_Vectorial",
+     88.3
+    ],
+    [
+     "Rotura",
+     56.8
+    ],
+    [
+     "Tormenta_Fallo",
+     36.2
+    ],
+    [
+     "Tormenta_Inicio",
+     36.2
+    ],
+    [
+     "Tormenta_Secuencia",
+     40.5
+    ],
+    [
+     "Victoria",
+     48.6
+    ]
+   ]
+  },
+  "pyrax": {
+   "clips": 51,
+   "peor_suelo_cm": -0.3,
+   "bajo_suelo": [],
+   "manos_en_torso": [],
+   "saltos_bruscos": [
+    [
+     "Derribo",
+     55.1
+    ],
+    [
+     "Detonante",
+     30.6
+    ],
+    [
+     "DetonanteFallo",
+     30.6
+    ],
+    [
+     "Igneo",
+     58.3
+    ],
+    [
+     "IgneoFallo",
+     60.9
+    ],
+    [
+     "ImpactoAltoDer",
+     41.6
+    ],
+    [
+     "ImpactoCuerpo",
+     37.8
+    ],
+    [
+     "ImpactoFuerte",
+     61.1
+    ],
+    [
+     "KO",
+     54.8
+    ],
+    [
+     "Ligero2Fallo",
+     35.0
+    ],
+    [
+     "LigeroFallo",
+     38.6
+    ],
+    [
+     "Recibe_Cataclismo",
+     31.5
+    ],
+    [
+     "Recibe_Fundicion",
+     85.1
+    ],
+    [
+     "Recibe_Vectorial",
+     88.4
+    ],
+    [
+     "Rotura",
+     60.2
+    ],
+    [
+     "Supernova_Fallo",
+     75.8
+    ],
+    [
+     "Supernova_Inicio",
+     75.8
+    ],
+    [
+     "Supernova_Secuencia",
+     88.8
+    ],
+    [
+     "Victoria",
+     78.7
+    ]
+   ]
+  },
+  "frost": {
+   "clips": 51,
+   "peor_suelo_cm": -0.1,
+   "bajo_suelo": [],
+   "manos_en_torso": [],
+   "saltos_bruscos": [
+    [
+     "CeroAbsoluto_Secuencia",
+     32.6
+    ],
+    [
+     "Congelante",
+     34.3
+    ],
+    [
+     "Derribo",
+     55.2
+    ],
+    [
+     "ImpactoAltoDer",
+     46.1
+    ],
+    [
+     "ImpactoCuerpo",
+     42.4
+    ],
+    [
+     "ImpactoFuerte",
+     59.8
+    ],
+    [
+     "KO",
+     55.1
+    ],
+    [
+     "Ligero",
+     33.6
+    ],
+    [
+     "Ligero2",
+     35.8
+    ],
+    [
+     "Ligero2Fallo",
+     35.8
+    ],
+    [
+     "LigeroFallo",
+     39.6
+    ],
+    [
+     "Polar",
+     36.6
+    ],
+    [
+     "PolarFallo",
+     36.6
+    ],
+    [
+     "Recibe_Cataclismo",
+     33.9
+    ],
+    [
+     "Recibe_CeroAbsoluto",
+     32.5
+    ],
+    [
+     "Recibe_Fundicion",
+     85.0
+    ],
+    [
+     "Recibe_Legion",
+     32.5
+    ],
+    [
+     "Recibe_Singularidad",
+     32.3
+    ],
+    [
+     "Recibe_Supernova",
+     32.2
+    ],
+    [
+     "Recibe_Tormenta",
+     32.2
+    ],
+    [
+     "Recibe_Vectorial",
+     88.3
+    ],
+    [
+     "Rotura",
+     56.8
+    ]
+   ]
+  },
+  "spectre": {
+   "clips": 51,
+   "peor_suelo_cm": -0.1,
+   "bajo_suelo": [],
+   "manos_en_torso": [],
+   "saltos_bruscos": [
+    [
+     "Creciente",
+     57.8
+    ],
+    [
+     "CrecienteFallo",
+     55.8
+    ],
+    [
+     "Derribo",
+     55.2
+    ],
+    [
+     "Guadana",
+     52.7
+    ],
+    [
+     "GuadanaFallo",
+     87.6
+    ],
+    [
+     "Holograma",
+     84.9
+    ],
+    [
+     "ImpactoAltoDer",
+     46.1
+    ],
+    [
+     "ImpactoCuerpo",
+     42.4
+    ],
+    [
+     "ImpactoFuerte",
+     59.8
+    ],
+    [
+     "KO",
+     55.1
+    ],
+    [
+     "Legion_Fallo",
+     36.5
+    ],
+    [
+     "Legion_Inicio",
+     36.5
+    ],
+    [
+     "Legion_Secuencia",
+     52.9
+    ],
+    [
+     "Ligero",
+     30.7
+    ],
+    [
+     "Ligero2",
+     50.0
+    ],
+    [
+     "Ligero2Fallo",
+     55.4
+    ],
+    [
+     "LigeroFallo",
+     41.9
+    ],
+    [
+     "Recibe_Cataclismo",
+     33.9
+    ],
+    [
+     "Recibe_CeroAbsoluto",
+     32.5
+    ],
+    [
+     "Recibe_Fundicion",
+     85.0
+    ],
+    [
+     "Recibe_Legion",
+     32.5
+    ],
+    [
+     "Recibe_Singularidad",
+     32.3
+    ],
+    [
+     "Recibe_Supernova",
+     32.2
+    ],
+    [
+     "Recibe_Tormenta",
+     32.2
+    ],
+    [
+     "Recibe_Vectorial",
+     88.3
+    ],
+    [
+     "Rotura",
+     56.8
+    ],
+    [
+     "Victoria",
+     31.4
+    ]
+   ]
+  },
+  "gravitas": {
+   "clips": 51,
+   "peor_suelo_cm": -0.4,
+   "bajo_suelo": [],
+   "manos_en_torso": [],
+   "saltos_bruscos": [
+    [
+     "Barrido",
+     84.3
+    ],
+    [
+     "BarridoFallo",
+     84.3
+    ],
+    [
+     "Derribo",
+     55.1
+    ],
+    [
+     "ImpactoAltoDer",
+     41.6
+    ],
+    [
+     "ImpactoCuerpo",
+     37.8
+    ],
+    [
+     "ImpactoFuerte",
+     61.1
+    ],
+    [
+     "KO",
+     54.8
+    ],
+    [
+     "Prensa",
+     34.1
+    ],
+    [
+     "PrensaFallo",
+     34.1
+    ],
+    [
+     "Recibe_Cataclismo",
+     31.5
+    ],
+    [
+     "Recibe_Fundicion",
+     85.1
+    ],
+    [
+     "Recibe_Vectorial",
+     88.4
+    ],
+    [
+     "Rotura",
+     60.2
+    ],
+    [
+     "Singularidad_Secuencia",
+     85.8
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 250344640, guid: 57c9a3e5193e26c4b968cc86e528416d, type: 3}
+  m_Name: Volumen_Taller
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: ba8ef769c5b3be748b81122855812e82, type: 2}
+  - {fileID: 11400000, guid: 3da55b3b059dfae41814f70f54fc4c9a, type: 2}
+  - {fileID: 11400000, guid: ae913a34928aaee4b8e4749281e03449, type: 2}
+  - {fileID: 11400000, guid: 24a1ad14c1016cd4089dec6949e7f927, type: 2}
+  - {fileID: 11400000, guid: 258842655eeadb54aaba684464bbdebc, type: 2}
+  - {fileID: 11400000, guid: 1538d55002f31c343a85e96576f7d8b3, type: 2}
+  - {fileID: 11400000, guid: 6547f2b49e456314e9494872bfd0b32a, type: 2}
+  - {fileID: 11400000, guid: 8064cfef4fbf32b45bd9dd53a0603f37, type: 2}
+  - {fileID: 11400000, guid: a09b9e5f1d02bc644a5d11cda012f3b0, type: 2}
+  - {fileID: 11400000, guid: 1b6bc6915319fed418630a40f2fa8168, type: 2}
+  - {fileID: 11400000, guid: acc40047d1f42b2498c56dd5364c00d1, type: 2}

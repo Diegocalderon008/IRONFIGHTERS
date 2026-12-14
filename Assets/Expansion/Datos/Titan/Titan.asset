@@ -1,0 +1,224 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d51a50627a2939cccea9567cd864b82, type: 3}
+  m_Name: Titan
+  m_EditorClassIdentifier:
+  id: titan
+  nombre: Titan
+  origen: 'Martinete de demolición · serie T-9, 1977'
+  descripcion: 'Grúa de demolición blindada hasta los dientes. Placas de acero de tres dedos, puños hidráulicos del tamaño de un barril y un compresor que ruge al cargar.'
+  estilo: 'Fuerza bruta y aguante. Pega lento, pero cada golpe aplasta la guardia; su mazo absorbe golpes ligeros mientras carga. Si lo esquivas queda expuesto mucho tiempo.'
+  colorAcento: {r: 0.86, g: 0.42, b: 0.16, a: 1}
+  prefab: {fileID: 1709254077376921, guid: 566f226e4f62c1c22d3e39cf4b5c74b4, type: 3}
+  potencia: 5
+  velocidad: 1
+  alcanceUI: 3
+  resistencia: 5
+  vida: 130
+  energiaMax: 100
+  regeneracionEnergia: 9
+  radioCuerpo: 0.58
+  altura: 2.05
+  empujeRecibido: 0.6
+  vulnerabilidadBorde: 1
+  velocidadAvance: 1.7
+  velocidadRetroceso: 1.3
+  velocidadLateral: 1.4
+  aceleracion: 14
+  frenado: 22
+  giroGradosSeg: 420
+  anguloGiro: 70
+  zancadaCiclo: 0.8
+  derivaMaximaPie: 0.24
+  duracionPasoCorrectivo: 0.22
+  alturaPaso: 0.07
+  frecuenciaTorso: 2.4
+  amortiguacionTorso: 0.8
+  limiteCintura: 30
+  ligero: {fileID: 11400000, guid: 167418c0c1a3427a545d93e183e63fac, type: 2}
+  pesado: {fileID: 11400000, guid: 9c5166437c6c35f90891f3d070bbdd36, type: 2}
+  patada: {fileID: 11400000, guid: 7f31edb5d4ad73b6d589e0eae6305cf3, type: 2}
+  tecnica: {fileID: 11400000, guid: 3ff9ad288ff9fc3df405b57685af14b9, type: 2}
+  esquivaIzq: {fileID: 11400000, guid: 3678ac9369d35c245ada642d089b9e61, type: 2}
+  esquivaDer: {fileID: 11400000, guid: 3678ac9369d35c245ada642d089b9e61, type: 2}
+  esquivaAtras: {fileID: 11400000, guid: 1d63f3ddd2f7921459ab22e9155100f6, type: 2}
+  costeEsquiva: 12
+  super: {fileID: 11400000, guid: d9bdbd6e091eed2e950517ad354e3492, type: 2}
+  superMax: 100
+  superPorGolpeLigero: 7
+  superPorGolpePesado: 11
+  superPorGolpeRecibido: 5
+  superPorBloqueado: 3
+  superPorBloquear: 5
+  superPorEsquiva: 8
+  superPorContra: 6
+  cancelSuperVentana: 0.25
+  ventanaContra: 0.6
+  multiplicadorContra: 1.3
+  clips:
+  - {fileID: 7400000, guid: 069f8efbdacf706320f6417489d971ae, type: 2}
+  - {fileID: 7400000, guid: 06ba418b157e8d5d2cd4e074540e6b77, type: 2}
+  - {fileID: 7400000, guid: 180c22e09deb03ba529f305dfddf02d3, type: 2}
+  - {fileID: 7400000, guid: 1c3f4c13f384fcabd557a09d619d13ab, type: 2}
+  - {fileID: 7400000, guid: 1da939095cd637d61830ded0a6fda1bf, type: 2}
+  - {fileID: 7400000, guid: 288db665f44da5786fcbeb502251fbfe, type: 2}
+  - {fileID: 7400000, guid: 289a7b4c0dd0ad41acb0330026b03a46, type: 2}
+  - {fileID: 7400000, guid: 2bb0ac14b144c135914091dbf39a7a5c, type: 2}
+  - {fileID: 7400000, guid: 33d817092f82e12539015b566b7dc94e, type: 2}
+  - {fileID: 7400000, guid: 3ed9bde9161d8472c4a0fc4706281613, type: 2}
+  - {fileID: 7400000, guid: 44a0a12b158f4da890d3a2f811d02168, type: 2}
+  - {fileID: 7400000, guid: 45434220c90a1c5334c9319f81baff3d, type: 2}
+  - {fileID: 7400000, guid: 4611246427faf5b24ac4a75cf3f05fce, type: 2}
+  - {fileID: 7400000, guid: 472caee4c1d6079cf38373487a14deed, type: 2}
+  - {fileID: 7400000, guid: 48cc5bf1ecfafa41779d69901f5b9477, type: 2}
+  - {fileID: 7400000, guid: 4938a198c2a594dc848b3fad14f39005, type: 2}
+  - {fileID: 7400000, guid: 53f60ad9a956a5038b48e0c47c8083c8, type: 2}
+  - {fileID: 7400000, guid: 5da2b778667e290f73c6744e16631c18, type: 2}
+  - {fileID: 7400000, guid: 5de7e988e8f2af5d401caf773fb86bbd, type: 2}
+  - {fileID: 7400000, guid: 677518b31b39535a96492dd47841455a, type: 2}
+  - {fileID: 7400000, guid: 7003c75694c4d0027086fab32a6eb5f0, type: 2}
+  - {fileID: 7400000, guid: 70e3677774b5fad2ca6e4fa43c7cf1ec, type: 2}
+  - {fileID: 7400000, guid: 72911cf513b43e4b6df61a42519a7dcf, type: 2}
+  - {fileID: 7400000, guid: 730e20f836697d202e4ea15adcc335c8, type: 2}
+  - {fileID: 7400000, guid: 76c5e12e665729c29a3e7835e9cb5be0, type: 2}
+  - {fileID: 7400000, guid: 7c2b4b419a654c3831f2e559dfde0816, type: 2}
+  - {fileID: 7400000, guid: 7fd80a020c8456812dfdf53b6b68a0cb, type: 2}
+  - {fileID: 7400000, guid: 81a689a71e0048ac60f2741ccc25f83a, type: 2}
+  - {fileID: 7400000, guid: 868cd217cd5c3648d9b58da0f9c020e1, type: 2}
+  - {fileID: 7400000, guid: 8bd86dcfd4c2fb36217cccbddd88b58b, type: 2}
+  - {fileID: 7400000, guid: 8f59456537768c0c9394658ff9837e65, type: 2}
+  - {fileID: 7400000, guid: 9a8a629c20f19d2f89ef678eb7f0b669, type: 2}
+  - {fileID: 7400000, guid: 9c97bfb3aa50712c16376d9c63d314ea, type: 2}
+  - {fileID: 7400000, guid: 9dd01b4a934a193a0327c826becd61f4, type: 2}
+  - {fileID: 7400000, guid: a330c91f2e9910f923033c1ba7d5d63a, type: 2}
+  - {fileID: 7400000, guid: a839cf2e11086124732ce6a708feb3bc, type: 2}
+  - {fileID: 7400000, guid: b338f98fd71697fcb333476298b73efa, type: 2}
+  - {fileID: 7400000, guid: c64f27e03bae88a28c5ddd169aade366, type: 2}
+  - {fileID: 7400000, guid: c93c02bcd6934be96c0ae235620a0c72, type: 2}
+  - {fileID: 7400000, guid: d57fc7c8498781beb14f5330b8f0e1d1, type: 2}
+  - {fileID: 7400000, guid: dd6cff920348e38e7474701595743f38, type: 2}
+  - {fileID: 7400000, guid: e47a5820a6f82bc95f42d47ad9a483bc, type: 2}
+  - {fileID: 7400000, guid: e9d1c9ca04dad649c416f4cbe7ec7a01, type: 2}
+  - {fileID: 7400000, guid: ea751b7385b1ea7b722ea4f54638441d, type: 2}
+  - {fileID: 7400000, guid: ed0db9eef5a091e8cb967cebbc1dbe9d, type: 2}
+  - {fileID: 7400000, guid: ef928fe64194ee79e7193b7adb32d5ce, type: 2}
+  - {fileID: 7400000, guid: f246a0a38a41f1f26a34342b7b7acda7, type: 2}
+  - {fileID: 7400000, guid: f3a6d3730b4e70cc84cc59a942e646d0, type: 2}
+  - {fileID: 7400000, guid: f418c4dc953bb0d431cf2a69f8c6b3a2, type: 2}
+  - {fileID: 7400000, guid: f733701fc5b0f9625dbcfb9b7064c9c2, type: 2}
+  - {fileID: 7400000, guid: f879b79557d78e9b982a7c27e65e6f12, type: 2}
+  mezclaDefecto: 0.1
+  transiciones:
+  - desde: '*'
+    hacia: BloqueoImpacto
+    segundos: 0.03
+  - desde: '*'
+    hacia: Bloqueo
+    segundos: 0.06
+  - desde: Levantada
+    hacia: '*'
+    segundos: 0.18
+  - desde: LevantadaEspalda
+    hacia: '*'
+    segundos: 0.18
+  - desde: Intro
+    hacia: '*'
+    segundos: 0.25
+  - desde: Victoria
+    hacia: '*'
+    segundos: 0.3
+  zonas:
+  - hueso: Torso
+    desde: {x: -0.3, y: 0.22, z: 0}
+    hasta: {x: 0.3, y: 0.22, z: 0}
+    radio: 0.34
+    pieza: Pecho
+    rol: 0
+  - hueso: Torso
+    desde: {x: 0, y: 0.02, z: 0}
+    hasta: {x: 0, y: 0.02, z: 0}
+    radio: 0.3
+    pieza: Vientre
+    rol: 0
+  - hueso: Pelvis
+    desde: {x: -0.18, y: -0.02, z: 0}
+    hasta: {x: 0.18, y: -0.02, z: 0}
+    radio: 0.26
+    pieza: Cadera
+    rol: 0
+  - hueso: Cabeza
+    desde: {x: 0, y: 0.06, z: 0}
+    hasta: {x: 0, y: 0.14, z: 0.02}
+    radio: 0.19
+    pieza: Cabeza
+    rol: 0
+  - hueso: Hombro.L
+    desde: {x: -0.12, y: 0.06, z: 0}
+    hasta: {x: -0.3, y: 0.06, z: 0}
+    radio: 0.2
+    pieza: Hombrera
+    rol: 0
+  - hueso: Hombro.R
+    desde: {x: 0.1, y: 0.04, z: 0}
+    hasta: {x: 0.26, y: 0.04, z: 0}
+    radio: 0.17
+    pieza: HombroR
+    rol: 0
+  - hueso: Brazo.L
+    desde: {x: 0, y: 0, z: 0}
+    hasta: {x: 0, y: -0.34, z: 0}
+    radio: 0.13
+    pieza: BrazoL
+    rol: 1
+  - hueso: Brazo.R
+    desde: {x: 0, y: 0, z: 0}
+    hasta: {x: 0, y: -0.34, z: 0}
+    radio: 0.13
+    pieza: BrazoR
+    rol: 1
+  - hueso: Antebrazo.L
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.32, z: 0}
+    radio: 0.15
+    pieza: AntebrazoL
+    rol: 1
+  - hueso: Antebrazo.R
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.18
+    pieza: Prensa
+    rol: 1
+  - hueso: Muslo.L
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.34, z: 0}
+    radio: 0.15
+    pieza: Muslos
+    rol: 2
+  - hueso: Muslo.R
+    desde: {x: 0, y: -0.04, z: 0}
+    hasta: {x: 0, y: -0.34, z: 0}
+    radio: 0.15
+    pieza: Muslos
+    rol: 2
+  - hueso: Pierna.L
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.14
+    pieza: Espinillas
+    rol: 2
+  - hueso: Pierna.R
+    desde: {x: 0, y: -0.02, z: 0}
+    hasta: {x: 0, y: -0.3, z: 0}
+    radio: 0.14
+    pieza: Espinillas
+    rol: 2
+  prefijoSonido: Titan

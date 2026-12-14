@@ -1,0 +1,26 @@
+newmtl Pintura
+Kd 1 1 1
+map_Kd Pyrax_Pintura_Color.png
+map_Bump Pyrax_Pintura_Normal.png
+Ns 200
+
+newmtl Estructura
+Kd 0.192 0.170 0.170
+Ns 300
+
+newmtl Cromo
+Kd 0.8 0.8 0.82
+Ns 800
+
+newmtl Goma
+Kd 0.05 0.05 0.05
+Ns 20
+
+newmtl Luz
+Kd 1.000 0.420 0.080
+Ke 1.000 0.420 0.080
+
+newmtl Cristal
+Kd 1.000 0.420 0.080
+Ke 0.600 0.252 0.048
+d 0.85

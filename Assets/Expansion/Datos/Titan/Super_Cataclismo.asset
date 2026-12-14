@@ -1,0 +1,278 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 923a2c3907bfd5f4cf6fc2ab316bf8aa, type: 3}
+  m_Name: Super_Cataclismo
+  m_EditorClassIdentifier:
+  id: titan_cataclismo
+  nombre: Cataclismo hidráulico
+  descripcion: 'Abre los compresores y embiste con los dos puños. Si entra, castiga el costado con dos ganchos, levanta los puños sobre la cabeza y los clava en el suelo: la onda sísmica levanta al rival y un uppercut con toda la presión acumulada lo lanza por los aires (36 de daño).'
+  resumen: 'Dos ganchos al cuerpo, puñetazo sísmico al suelo y un uppercut que estalla.'
+  golpe: {fileID: 11400000, guid: 6464acf8da05b5e519a9cbbdd56436f9, type: 2}
+  sonidosArranque:
+  - t: 0
+    nombre: Titan_SuperActiva
+    quien: atacante
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 0.22
+    nombre: Titan_SuperCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.3
+    intensidad: 0
+  efectosArranque:
+  - t: 0.08
+    nombre: TitanCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.45
+    intensidad: 0
+  - t: 0.5
+    nombre: PolvoArranque
+    quien: atacante
+    hueso: Pie.R
+    duracion: 0
+    intensidad: 0
+  sonidosFallo:
+  - t: 0
+    nombre: Titan_SuperFallo
+    quien: atacante
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  efectosFallo:
+  - t: 0
+    nombre: PolvoPie
+    quien: atacante
+    hueso: Pie.L
+    duracion: 0
+    intensidad: 0
+  sonidosBloqueo: []
+  duracion: 2.3
+  distanciaInicial: 1.35
+  clipAtacante: Cataclismo_Secuencia
+  clipVictima: Recibe_Cataclismo
+  clipRecuperacion:
+  impactos:
+  - t: 0
+    danio: 4
+    huesoAtacante: Mano.R
+    huesoVictima: Torso
+    direccion: {x: 0, y: 0, z: 1}
+    pausa: 3
+    remate: 0
+    sonido: Golpe_Metal_Pesado
+    sacudida: 0.45
+  - t: 0.32
+    danio: 6
+    huesoAtacante: Mano.L
+    huesoVictima: Torso
+    direccion: {x: 0.500011, y: 0, z: 0.866019}
+    pausa: 3
+    remate: 0
+    sonido: Golpe_Gancho
+    sacudida: 0.4
+  - t: 0.66
+    danio: 6
+    huesoAtacante: Mano.R
+    huesoVictima: Torso
+    direccion: {x: -0.500011, y: 0, z: 0.866019}
+    pausa: 3
+    remate: 0
+    sonido: Golpe_Gancho
+    sacudida: 0.45
+  - t: 1.28
+    danio: 6
+    huesoAtacante: Mano.R
+    huesoVictima: Pelvis
+    direccion: {x: 0, y: 1, z: 0}
+    pausa: 4
+    remate: 0
+    sonido: Titan_SuperSismo
+    sacudida: 0.8
+  - t: 1.55
+    danio: 14
+    huesoAtacante: Mano.R
+    huesoVictima: Cabeza
+    direccion: {x: 0, y: 0.8, z: 0.6}
+    pausa: 7
+    remate: 1
+    sonido: Golpe_Remate
+    sacudida: 1
+  pistaAtacante:
+  - t: 0
+    pos: {x: 0, y: 0, z: 0}
+    yaw: 0
+    suave: 0
+  - t: 1.38
+    pos: {x: 0, y: 0, z: 0}
+    yaw: 0
+    suave: 0
+  - t: 1.52
+    pos: {x: 0, y: 0, z: 0.22}
+    yaw: 0
+    suave: 1
+  - t: 2.3
+    pos: {x: 0, y: 0, z: 0.22}
+    yaw: 0
+    suave: 0
+  pistaVictima:
+  - t: 0
+    pos: {x: 0, y: 0, z: 1.35}
+    yaw: 180
+    suave: 0
+  - t: 0.32
+    pos: {x: 0.06, y: 0, z: 1.42}
+    yaw: 168
+    suave: 1
+  - t: 0.5
+    pos: {x: 0.06, y: 0, z: 1.42}
+    yaw: 168
+    suave: 0
+  - t: 0.66
+    pos: {x: -0.06, y: 0, z: 1.47}
+    yaw: 194
+    suave: 1
+  - t: 1
+    pos: {x: 0, y: 0, z: 1.5}
+    yaw: 180
+    suave: 1
+  - t: 1.28
+    pos: {x: 0, y: 0, z: 1.5}
+    yaw: 180
+    suave: 0
+  - t: 1.36
+    pos: {x: 0, y: 0.42, z: 1.55}
+    yaw: 180
+    suave: 1
+  - t: 1.55
+    pos: {x: 0, y: 0.55, z: 1.62}
+    yaw: 180
+    suave: 1
+  - t: 1.78
+    pos: {x: 0, y: 1.25, z: 2.55}
+    yaw: 180
+    suave: 1
+  - t: 2.02
+    pos: {x: 0, y: 0, z: 3.3}
+    yaw: 180
+    suave: 0
+  - t: 2.3
+    pos: {x: 0, y: 0, z: 3.42}
+    yaw: 180
+    suave: 1
+  planos:
+  - t: 0
+    posicion: {x: 3.7, y: 0.9, z: 0.45}
+    mira: {x: 0, y: 1.25, z: 0.9}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 0.3
+    posicion: {x: -1.3, y: 1.85, z: 3.5}
+    mira: {x: 0, y: 1.15, z: 0.55}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 0.98
+    posicion: {x: 2.7, y: 0.45, z: -1.5}
+    mira: {x: 0, y: 1.35, z: 1}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0}
+  - t: 1.46
+    posicion: {x: 4.9, y: 1.3, z: 1.3}
+    mira: {x: 0, y: 1.5, z: 1.9}
+    fov: 40
+    corte: 1
+    mezcla: 0
+    deriva: {x: 0, y: 0, z: 0.35}
+  sonidos:
+  - t: 0.3
+    nombre: Titan_SuperGolpe
+    quien: atacante
+    hueso: Mano.L
+    duracion: 0
+    intensidad: 0
+  - t: 0.64
+    nombre: Titan_SuperGolpe
+    quien: atacante
+    hueso: Mano.R
+    duracion: 0
+    intensidad: 0
+  - t: 1
+    nombre: Titan_SuperCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.25
+    intensidad: 0
+  - t: 1.55
+    nombre: Super_Explosion_Titan
+    quien: victima
+    hueso: Cabeza
+    duracion: 0
+    intensidad: 0
+  - t: 2.02
+    nombre: Caida_Super
+    quien: victima
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  efectos:
+  - t: 0
+    nombre: OndaImpacto
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 0.32
+    nombre: TitanGolpe
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 0.66
+    nombre: TitanGolpe
+    quien: victima
+    hueso: Torso
+    duracion: 0
+    intensidad: 0
+  - t: 1
+    nombre: TitanCarga
+    quien: atacante
+    hueso: Torso
+    duracion: 0.3
+    intensidad: 0
+  - t: 1.28
+    nombre: TitanSismo
+    quien: atacante
+    hueso: Mano.R
+    duracion: 0
+    intensidad: 1.3
+  - t: 1.55
+    nombre: TitanExplosion
+    quien: victima
+    hueso: Cabeza
+    duracion: 0
+    intensidad: 0
+  - t: 2.02
+    nombre: PolvoCaida
+    quien: victima
+    hueso: Pelvis
+    duracion: 0
+    intensidad: 0
+  victimaDerribada: 1
+  vueltaCamara: 0.35

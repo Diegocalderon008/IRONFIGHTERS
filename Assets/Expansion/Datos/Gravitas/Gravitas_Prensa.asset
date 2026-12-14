@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03fe2323046f4247117b58251fb217fd, type: 3}
+  m_Name: Gravitas_Prensa
+  m_EditorClassIdentifier:
+  id: gravitas_prensa
+  nombre: Prensa orbital
+  funcion: 'Doble palma que comprime el aire y lanza al rival hacia atrás. Lenta, pero aparta a cualquiera.'
+  entrada: 2
+  tipo: 0
+  altura: 1
+  clip: Prensa
+  clipFallo: PrensaFallo
+  clipBloqueado: 
+  mezclaEntrada: 0.05
+  inicioEnlace: 0
+  anticipacion: 0.34
+  activo: 0.09
+  recuperacion: 0.38
+  recuperacionExtraFallo: 0.14
+  recuperacionExtraBloqueo: 0
+  hueso: Mano.R
+  offsetHueso: {x: 0, y: -0.1, z: 0}
+  radio: 0.22
+  alcance: 1.32
+  alcances:
+  - rival: remache
+    alcance: 1.76
+  - rival: vertice
+    alcance: 1.32
+  - rival: titan
+    alcance: 1.76
+  - rival: volt
+    alcance: 1.32
+  - rival: pyrax
+    alcance: 1.76
+  - rival: frost
+    alcance: 1.32
+  - rival: spectre
+    alcance: 1.32
+  - rival: gravitas
+    alcance: 1.76
+  avance: 0.24
+  avanceFallo: 0
+  seguimiento: 220
+  seguimientoHasta: 0.65
+  danio: 15
+  danioBloqueo: 1
+  aturdimiento: 0.46
+  aturdimientoBloqueo: 0.14
+  empuje: 0.75
+  empujeBloqueo: 0.35
+  costeEnergia: 0
+  desgasteGuardia: 12
+  pesado: 1
+  derriba: 0
+  derribaEnContra: 0
+  imparable: 0
+  armadura: 0
+  barridoLateral: 0
+  desplazamiento: {x: 0, y: 0}
+  rodear: 0
+  invulnerableDesde: 0
+  invulnerableHasta: 0
+  enlaces: []
+  cancelEsquivaDesde: -1
+  sonidoCarga: 
+  sonidoBarrido: 
+  clipAnticipacion: 0.34
+  clipActivo: 0.09

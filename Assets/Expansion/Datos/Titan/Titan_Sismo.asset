@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03fe2323046f4247117b58251fb217fd, type: 3}
+  m_Name: Titan_Sismo
+  m_EditorClassIdentifier:
+  id: titan_sismo
+  nombre: Puñetazo sísmico
+  funcion: 'Clava el puño en el suelo: la onda expansiva alcanza al rival a media distancia y lo derriba. Cuesta energía.'
+  entrada: 4
+  tipo: 0
+  altura: 1
+  clip: Sismo
+  clipFallo: 
+  clipBloqueado: 
+  mezclaEntrada: 0.05
+  inicioEnlace: 0
+  anticipacion: 0.45
+  activo: 0.08
+  recuperacion: 0.45
+  recuperacionExtraFallo: 0.12
+  recuperacionExtraBloqueo: 0
+  hueso: Mano.R
+  offsetHueso: {x: 0.965226, y: 0.170131, z: 0.113589}
+  radio: 0.5
+  alcance: 2.59
+  alcances:
+  - rival: remache
+    alcance: 2.74
+  - rival: vertice
+    alcance: 2.59
+  - rival: titan
+    alcance: 2.74
+  - rival: volt
+    alcance: 2.59
+  - rival: pyrax
+    alcance: 2.74
+  - rival: frost
+    alcance: 2.59
+  - rival: spectre
+    alcance: 2.59
+  - rival: gravitas
+    alcance: 2.74
+  avance: 0.15
+  avanceFallo: 0
+  seguimiento: 160
+  seguimientoHasta: 0.65
+  danio: 17
+  danioBloqueo: 1
+  aturdimiento: 0.6
+  aturdimientoBloqueo: 0.14
+  empuje: 0.55
+  empujeBloqueo: 0.1
+  costeEnergia: 30
+  desgasteGuardia: 12
+  pesado: 1
+  derriba: 1
+  derribaEnContra: 0
+  imparable: 0
+  armadura: 1
+  barridoLateral: 0
+  desplazamiento: {x: 0, y: 0}
+  rodear: 0
+  invulnerableDesde: 0
+  invulnerableHasta: 0
+  enlaces: []
+  cancelEsquivaDesde: -1
+  sonidoCarga: Titan_Carga
+  sonidoBarrido: 
+  clipAnticipacion: 0.45
+  clipActivo: 0.08
